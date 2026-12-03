@@ -20,10 +20,11 @@
 ## Hướng dẫn dựng lại và chạy hệ thống
 
 ### Bước 1: Cấu hình biến môi trường
-Tạo file `.env` từ `.env.example` và điền thông tin kết nối PostgreSQL (`port 6666`, `dbname pc_ai_assistant`) cùng `GEMINI_API_KEY` (không commit file `.env` lên Git).
+Tạo file `.env` từ `.env.example` và điền thông tin kết nối PostgreSQL (`port 6666`, `dbname pc_ai_assistant`) cùng `GEMINI_API_KEY`
 
 ### Bước 2: Dựng CSDL & nạp dữ liệu PostgreSQL
 1. Chạy file schema SQL để tạo bảng và index trên CSDL `pc_ai_assistant` (cổng `6666`).
-2. Nạp dữ liệu từ thư mục `data/`:
+2. Nạp dữ liệu bằng cách bấm chạy hoặc thực hiện từ thư mục `data/`:
    ```powershell
+   Nhập: 
    python database/import_data.py
