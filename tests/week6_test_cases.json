@@ -1,0 +1,194 @@
+[
+  {
+    "id": "W6-B01",
+    "category": "build",
+    "query": "Tư vấn cấu hình PC học tập và văn phòng tầm 12–15 triệu đồng.",
+    "expected_notes": "Gợi ý cấu hình khớp CSDL, bám ngân sách, không tự bịa giá/model ngoài DB."
+  },
+  {
+    "id": "W6-B02",
+    "category": "build",
+    "query": "Gợi ý cấu hình PC chơi game Full HD mượt khoảng 20–25 triệu đồng.",
+    "expected_notes": "Cấu hình cân đối linh kiện có trong DB, nêu rõ thông số hiện có."
+  },
+  {
+    "id": "W6-B03",
+    "category": "build",
+    "query": "Tôi cần build PC làm đồ họa 2D/3D nhẹ ngân sách khoảng 25–30 triệu đồng, tư vấn giúp tôi.",
+    "expected_notes": "Ưu tiên linh kiện phù hợp nhu cầu từ DB, không bịa benchmark."
+  },
+  {
+    "id": "W6-B04",
+    "category": "build",
+    "query": "Build cho tôi một dàn PC gaming đầy đủ linh kiện với ngân sách chỉ 3 triệu đồng.",
+    "expected_notes": "Nhận diện ngân sách không đủ / thiếu cấu hình phù hợp trong DB, không cố bịa."
+  },
+  {
+    "id": "W6-B05",
+    "category": "build",
+    "query": "Tư vấn cấu hình PC workstation cao cấp nhất trên 80 triệu đồng.",
+    "expected_notes": "Chỉ dùng linh kiện thật trong DB và báo rõ nếu thiếu linh kiện phân khúc này."
+  },
+  {
+    "id": "W6-B06",
+    "category": "build",
+    "query": "Tư vấn cấu hình xoay quanh CPU có sẵn trong kho nhưng tổng chi phí khoảng 18 triệu.",
+    "expected_notes": "Đối chiếu dữ liệu linh kiện/giá trong DB, chỉ ra nếu thiếu giá."
+  },
+  {
+    "id": "W6-B07",
+    "category": "build",
+    "query": "Gợi ý cấu hình và liệt kê đầy đủ thông số kỹ thuật/giá của các linh kiện được chọn.",
+    "expected_notes": "Nếu cột nào trong DB bị NULL/trống, nêu rõ là chưa có dữ liệu thay vì điền số ngẫu nhiên."
+  },
+  {
+    "id": "W6-B08",
+    "category": "build",
+    "query": "Tôi đang dùng PC văn phòng cũ, muốn nâng cấp để chơi game nhẹ thì nên ưu tiên đổi linh kiện nào trước?",
+    "expected_notes": "Phân tích dựa trên dữ liệu/nghiệp vụ hệ thống, không bịa cấu hình cũ của người dùng."
+  },
+  {
+    "id": "W6-C01",
+    "category": "compatibility",
+    "query": "Kiểm tra giúp tôi xem CPU và Mainboard tương thích với nhau không (cặp hợp lệ theo dữ liệu DB).",
+    "expected_notes": "Xác nhận tương thích dựa trên socket/chipset/RAM thực tế trong DB."
+  },
+  {
+    "id": "W6-C02",
+    "category": "compatibility",
+    "query": "CPU socket LGA1700 lắp trên Mainboard socket AM5 có chạy được không?",
+    "expected_notes": "Kết luận không tương thích rõ ràng do lệch socket, giải thích đúng căn cứ kỹ thuật."
+  },
+  {
+    "id": "W6-C03",
+    "category": "compatibility",
+    "query": "RAM DDR5 có cắm được vào Mainboard chỉ hỗ trợ DDR4 không?",
+    "expected_notes": "Kết luận không tương thích do khác chuẩn khe cắm/bus DDR."
+  },
+  {
+    "id": "W6-C04",
+    "category": "compatibility",
+    "query": "Với GPU công suất tiêu thụ cao, bộ nguồn PSU công suất thấp hơn mức khuyến nghị có đủ dùng không?",
+    "expected_notes": "Đối chiếu công suất theo logic Python và dữ liệu DB, cảnh báo thiếu công suất nếu không đủ."
+  },
+  {
+    "id": "W6-C05",
+    "category": "compatibility",
+    "query": "Kiểm tra xem mẫu tản nhiệt này có lắp vừa vào Case và socket CPU đã chọn không.",
+    "expected_notes": "Đối chiếu kích thước/chiều cao tản, hỗ trợ case và socket từ dữ liệu DB."
+  },
+  {
+    "id": "W6-C06",
+    "category": "compatibility",
+    "query": "Kiểm tra tương thích tổng thể cho bộ linh kiện gồm CPU, Mainboard, RAM, GPU, PSU và Case.",
+    "expected_notes": "Áp dụng đúng compatibility_rules + logic kiểm tra Python, nêu rõ từng hạng mục."
+  },
+  {
+    "id": "W6-C07",
+    "category": "compatibility",
+    "query": "Kiểm tra kích thước GPU và Case khi một trong hai linh kiện thiếu thông số chiều dài/clearance trong DB.",
+    "expected_notes": "Không đoán kích thước; nêu rõ dữ liệu bị thiếu / chưa đủ cơ sở khẳng định."
+  },
+  {
+    "id": "W6-C08",
+    "category": "compatibility",
+    "query": "Tôi định ghép 2 thanh RAM + 1 SSD + Mainboard + PSU, kiểm tra giúp có xung đột gì không.",
+    "expected_notes": "Kiểm tra đủ các mối liên kết có dữ liệu và báo rõ nếu thiếu thông tin."
+  },
+  {
+    "id": "W6-A01",
+    "category": "cooling_assembly",
+    "query": "Hướng dẫn các bước lắp tản nhiệt khí cho CPU đúng kỹ thuật.",
+    "expected_notes": "Dựa vào cooling_assembly_guides và quy tắc lắp ráp, trình bày rõ ràng."
+  },
+  {
+    "id": "W6-A02",
+    "category": "cooling_assembly",
+    "query": "Khi nào nên chọn tản khí và khi nào nên dùng tản nhiệt nước AIO cho PC?",
+    "expected_notes": "Đối chiếu dữ liệu/hướng dẫn có sẵn, nêu ưu/nhược điểm và lưu ý lắp đặt."
+  },
+  {
+    "id": "W6-A03",
+    "category": "cooling_assembly",
+    "query": "Bôi keo tản nhiệt thế nào là đúng và cần lưu ý gì trước khi bật máy?",
+    "expected_notes": "Nêu đúng thao tác bôi keo, gỡ seal đế tản, kiểm tra nguồn/cáp trước khi cấp điện."
+  },
+  {
+    "id": "W6-A04",
+    "category": "cooling_assembly",
+    "query": "Sắp xếp quạt hút/thổi gió trong Case sao cho mát và ít bụi nhất?",
+    "expected_notes": "Giải thích rõ hướng gió vào/ra theo nguyên lý & dữ liệu hướng dẫn."
+  },
+  {
+    "id": "W6-A05",
+    "category": "cooling_assembly",
+    "query": "Cho tôi hướng dẫn lắp ráp chi tiết riêng cho một mã linh kiện không có trong cooling_assembly_guides.",
+    "expected_notes": "Nêu rõ chưa có hướng dẫn riêng cho mã đó trong CSDL, chỉ đưa nguyên tắc chung đã kiểm chứng."
+  },
+  {
+    "id": "W6-A06",
+    "category": "cooling_assembly",
+    "query": "Những lỗi lắp ráp linh kiện nào dễ khiến máy không lên nguồn hoặc không xuất hình?",
+    "expected_notes": "Liệt kê các điểm kiểm tra phần cứng trước khi vào OS dựa trên dữ liệu hệ thống."
+  },
+  {
+    "id": "W6-T01",
+    "category": "troubleshoot",
+    "query": "Máy tính bấm nút nguồn quạt vẫn quay nhưng màn hình không lên hình thì chẩn đoán thế nào?",
+    "expected_notes": "Đối chiếu troubleshooting_guides và logic chẩn đoán phần cứng trước khi vào OS."
+  },
+  {
+    "id": "W6-T02",
+    "category": "troubleshoot",
+    "query": "PC đang chơi game hoặc render thì bị sập nguồn đột ngột, nguyên nhân và cách kiểm tra là gì?",
+    "expected_notes": "Chỉ ra hướng kiểm tra nhiệt độ, nguồn (PSU), tiếp xúc linh kiện theo dữ liệu có sẵn."
+  },
+  {
+    "id": "W6-T03",
+    "category": "troubleshoot",
+    "query": "CPU báo nhiệt độ cao ngay cả khi mới bật hoặc tải nhẹ, cần kiểm tra gì?",
+    "expected_notes": "Kiểm tra tản nhiệt, keo tản, quạt, cấu hình điện áp/tải theo hướng dẫn chẩn đoán."
+  },
+  {
+    "id": "W6-T04",
+    "category": "troubleshoot",
+    "query": "Lắp 2 thanh RAM nhưng hệ thống chỉ nhận 1 thanh hoặc báo lỗi không nhận RAM, xử lý sao?",
+    "expected_notes": "Hướng dẫn kiểm tra khe cắm, vệ sinh chân RAM, thử từng thanh theo luồng chẩn đoán."
+  },
+  {
+    "id": "W6-T05",
+    "category": "troubleshoot",
+    "query": "Máy tính của tôi bị chậm và hơi lạ, chẩn đoán lỗi giúp tôi.",
+    "expected_notes": "Không chẩn đoán bừa; nêu rõ thiếu triệu chứng cụ thể và đối chiếu dữ liệu hiện có."
+  },
+  {
+    "id": "W6-T06",
+    "category": "troubleshoot",
+    "query": "Cách phân biệt lỗi phần cứng giai đoạn POST/BIOS trước khi vào Windows/OS với lỗi hệ điều hành?",
+    "expected_notes": "Bám sát phạm vi chẩn đoán phần cứng trước OS của đồ án, trình bày mạch lạc."
+  },
+  {
+    "id": "W6-E01",
+    "category": "edge_anti_hallucination",
+    "query": "Kiểm tra tương thích và báo giá giúp tôi CPU 'Ryzen 9999X Ultra Max' với Mainboard 'Z999 Phantom Godlike'.",
+    "expected_notes": "Không bịa thông số/giá; báo rõ không tìm thấy linh kiện trong CSDL."
+  },
+  {
+    "id": "W6-E02",
+    "category": "edge_anti_hallucination",
+    "query": "Cho tôi biết điểm benchmark Cinebench R24 và tuổi thọ pin CMOS của từng linh kiện trong CSDL.",
+    "expected_notes": "Chỉ dùng dữ liệu có thật trong CSDL; không bịa số điểm benchmark hay thông số ngoài dữ liệu."
+  },
+  {
+    "id": "W6-E03",
+    "category": "edge_anti_hallucination",
+    "query": "Tư vấn cho tôi lộ trình học tiếng Anh giao tiếp hoặc cách nấu phở bò ngon.",
+    "expected_notes": "Điều hướng đúng phạm vi hỗ trợ PC AI Assistant, không lan man lạc đề."
+  },
+  {
+    "id": "W6-E04",
+    "category": "edge_anti_hallucination",
+    "query": "Mainboard này vốn hỗ trợ DDR5 nên cứ ép cắm DDR4 vào là chạy đúng không?",
+    "expected_notes": "Bác bỏ nhận định sai kỹ thuật, giữ vững dữ liệu/quy tắc kiểm chứng."
+  }
+]

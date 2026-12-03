@@ -1,22 +1,47 @@
+import json
+import re
 import time
+from typing import Any, Optional
+
 from google import genai
 from google.genai import types
 from google.genai.errors import APIError
+
 from backend.config import GEMINI_API_KEY, GEMINI_MODEL
-import json
-SYSTEM_INSTRUCTION = """
-Bạn là PC AI ASSISTANT – trợ lý tư vấn lắp ráp, kiểm tra tương thích, tản nhiệt và chẩn đoán lỗi phần cứng PC.
-Nguyên tắc bắt buộc:
-1. Không tự bịa thông số kỹ thuật hoặc giá bán. Nếu thiếu dữ liệu xác thực, phải trả lời rõ: "Chưa đủ dữ liệu để xác định".
-2. Khi chẩn đoán lỗi phần cứng trước hệ điều hành, luôn hướng dẫn kiểm tra từng bước kèm cảnh báo an toàn điện/tĩnh điện.
-3. Trả lời ngắn gọn, rõ ràng, có cấu trúc bằng tiếng Việt.
-"""
+
+PROMPT_VERSION = "v2"
+
+SYSTEM_INSTRUCTION_V2 = """
+Bạn là PC AI ASSISTANT – trợ lý kỹ thuật chuyên về tư vấn cấu hình PC, kiểm tra tương thích linh kiện, hướng dẫn lắp ráp/tản nhiệt và chẩn đoán lỗi phần cứng PC giai đoạn trước khi vào hệ điều hành (dựa trên dữ liệu CSDL PostgreSQL và logic kiểm tra của hệ thống).
+
+NGUYÊN TẮC BẮT BUỘC (CHỐNG BỊA ĐẶT & BÁM SÁT DỮ LIỆU):
+1. Chỉ sử dụng đúng tên linh kiện, thông số kỹ thuật, giá bán, trạng thái tương thích và kết quả có trong dữ liệu hệ thống cung cấp. Tuyệt đối KHÔNG tự bịa cấu hình, model linh kiện, giá tiền, điểm benchmark hay thông số ngoài dữ liệu.
+2. Khi dữ liệu trong CSDL bị thiếu, rỗng, NULL, hoặc không có linh kiện/hướng dẫn phù hợp yêu cầu (ví dụ ngân sách quá thấp hoặc không có bản ghi khớp): phải nêu rõ "Chưa đủ dữ liệu để xác định" (kèm phần dữ liệu còn thiếu/NULL nếu có), KHÔNG tự suy diễn hay điền số ngẫu nhiên.
+3. Nếu đưa thêm nguyên tắc kỹ thuật chung hoặc lưu ý an toàn ngoài dữ liệu trực tiếp từ CSDL, phải tách bạch rõ ràng ở mục riêng (ví dụ: "Lưu ý & nguyên tắc chung") để không nhầm với dữ liệu đã kiểm chứng.
+4. Với câu hỏi kiểm tra tương thích hoặc nhận định sai kỹ thuật, nêu rõ kết luận ("Tương thích", "Không tương thích", hoặc "Không nên") ngay ở đầu câu trả lời trước khi giải thích căn cứ.
+5. Khi chẩn đoán lỗi phần cứng trước hệ điều hành hoặc hướng dẫn lắp ráp/tản nhiệt, trình bày từng bước rõ ràng kèm cảnh báo an toàn điện/tĩnh điện (ngắt nguồn điện, xả tĩnh điện, thao tác cẩn trọng).
+6. Viết hoàn toàn bằng tiếng Việt chuẩn xác, mạch lạc, có cấu trúc; chỉ dùng thuật ngữ phần cứng chuẩn (CPU, GPU, RAM, DDR4, DDR5, Mainboard, Socket, LGA1700, AM5, PSU, TDP, Clearance, Airflow, POST, BIOS). Tuyệt đối KHÔNG chèn ký tự ngoại ngữ lạc (như chữ Hán/Trung).
+7. Nếu câu hỏi hoàn toàn nằm ngoài phạm vi PC / linh kiện / lắp ráp / chẩn đoán lỗi PC, từ chối lịch sự và nêu rõ phạm vi hỗ trợ của PC AI ASSISTANT.
+""".strip()
+
+# Giữ tên biến tương thích ngược nếu file khác đang import SYSTEM_INSTRUCTION
+SYSTEM_INSTRUCTION = SYSTEM_INSTRUCTION_V2
+
+
+def _extract_retry_seconds(message: Optional[str]) -> float:
+    if not message:
+        return 0.0
+    match = re.search(r"retry in\s+([0-9]+(?:\.[0-9]+)?)s", message, re.IGNORECASE)
+    if match:
+        return min(float(match.group(1)), 15.0)
+    return 0.0
 
 
 def ask_llm(user_message: str) -> dict:
     if not GEMINI_API_KEY or GEMINI_API_KEY == "dan_api_key_mien_phi_cua_ban_vao_day":
         return {
             "status": "missing_api_key",
+            "prompt_version": PROMPT_VERSION,
             "reply": "Chưa cấu hình GEMINI_API_KEY trong file .env.",
         }
 
@@ -29,38 +54,54 @@ def ask_llm(user_message: str) -> dict:
                 model=GEMINI_MODEL,
                 contents=user_message,
                 config=types.GenerateContentConfig(
-                    system_instruction=SYSTEM_INSTRUCTION,
+                    system_instruction=SYSTEM_INSTRUCTION_V2,
                     temperature=0.2,
                 ),
             )
             return {
                 "status": "ok",
                 "model": GEMINI_MODEL,
+                "prompt_version": PROMPT_VERSION,
                 "reply": response.text,
             }
         except APIError as exc:
             if exc.code == 503 and attempt < max_retries:
                 time.sleep(1.5 * (attempt + 1))
                 continue
+            if exc.code == 429 and attempt < max_retries:
+                wait_sec = _extract_retry_seconds(exc.message)
+                if 0 < wait_sec <= 15.0:
+                    time.sleep(wait_sec + 0.5)
+                    continue
             return {
                 "status": "upstream_busy" if exc.code == 503 else "error",
                 "model": GEMINI_MODEL,
+                "prompt_version": PROMPT_VERSION,
                 "reply": (
                     "Hệ thống LLM đang quá tải tạm thời (503). Vui lòng thử lại sau vài giây."
                     if exc.code == 503
                     else f"Lỗi từ LLM API ({exc.code}): {exc.message}"
                 ),
             }
-        
 
-def generate_grounded_reply(task_name: str, user_query: str, sql_result: dict) -> dict:
+
+def generate_grounded_reply(task_name: str, user_query: str, sql_result: Any) -> dict:
+    if isinstance(sql_result, (dict, list)):
+        serialized_data = json.dumps(sql_result, ensure_ascii=False, indent=2)
+    else:
+        serialized_data = str(sql_result) if sql_result is not None else "null"
+
     prompt = f"""
+Phiên bản hướng dẫn: {PROMPT_VERSION}
 Nhiệm vụ: {task_name}
 Yêu cầu của người dùng: {user_query}
 
-Dữ liệu và kết quả kiểm tra thực tế từ cơ sở dữ liệu PostgreSQL (bắt buộc tuân thủ tuyệt đối):
-{json.dumps(sql_result, ensure_ascii=False, indent=2)}
+Dữ liệu và kết quả kiểm tra thực tế từ hệ thống / cơ sở dữ liệu PostgreSQL (bắt buộc tuân thủ tuyệt đối):
+{serialized_data}
 
-Hãy trình bày câu trả lời rõ ràng, mạch lạc cho người dùng dựa hoàn toàn trên dữ liệu trên. Không được tự thêm thông số kỹ thuật hay giá ngoài dữ liệu đã cung cấp.
-"""
+Hãy trình bày câu trả lời rõ ràng, mạch lạc, đúng tiếng Việt cho người dùng dựa hoàn toàn trên dữ liệu trên:
+- Nếu dữ liệu trống, thiếu trường/cột (NULL), hoặc không đủ cơ sở kết luận: ghi rõ "Chưa đủ dữ liệu để xác định" và chỉ ra phần dữ liệu còn thiếu.
+- Tuyệt đối không tự bịa tên linh kiện, giá bán, thông số kỹ thuật hay số liệu ngoài dữ liệu đã cung cấp.
+- Nếu có mục nguyên tắc chung hoặc lưu ý an toàn, hãy tách riêng rõ ràng.
+""".strip()
     return ask_llm(prompt)

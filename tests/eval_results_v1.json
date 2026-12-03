@@ -1,0 +1,553 @@
+{
+  "tag": "v1",
+  "base_url": "http://127.0.0.1:8000",
+  "endpoint": "/api/chat/test",
+  "total_cases": 32,
+  "non_empty_responses": 32,
+  "results": [
+    {
+      "id": "W6-B01",
+      "category": "build",
+      "query": "Tư vấn cấu hình PC học tập và văn phòng tầm 12–15 triệu đồng.",
+      "expected_notes": "Gợi ý cấu hình khớp CSDL, bám ngân sách, không tự bịa giá/model ngoài DB.",
+      "status": "ok",
+      "elapsed_ms": 2775.4,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là gợi ý cấu hình PC tối ưu cho nhu cầu học tập và văn phòng trong phân khúc 12–15 triệu đồng (chưa bao gồm màn hình), đảm bảo sự mượt mà, bền bỉ và dễ dàng nâng cấp.\n\n### 1. Gợi ý cấu hình chi tiết\n\n*   **CPU (Bộ vi xử lý):** Intel Core i5-12400 / AMD Ryzen 5 5600G\n    *   *Lý do:* 6 nhân 12 luồng, xử lý tốt các tác vụ văn phòng nặng, đa nhiệm mượt mà và học tập trực tuyến. (Nếu chọn Ryzen 5 5600G, có thể tận dụng đồ họa tích hợp Radeon Vega 7 mạnh mẽ).\n*   **Mainboard (Bo mạch chủ):** H610M (cho Intel) hoặc B450M/A520M (cho AMD)\n    *   *Lý do:* Đủ cổng kết nối cơ bản, tiết kiệm chi phí nhưng vẫn đảm bảo độ bền linh kiện.\n*   **RAM:** 16GB (2 x 8GB) DDR4 Bus 3200MHz\n    *   *Lý do:* Dung lượng chuẩn cho văn phòng hiện đại, mở nhiều tab Chrome và ứng dụng cùng lúc không bị giật lag.\n*   **Ổ cứng (SSD):** NVMe M.2 500GB / 512GB (PCIe 3.0 hoặc 4.0)\n    *   *Lý do:* Tốc độ đọc/ghi nhanh, khởi động máy và ứng dụng chỉ trong vài giây, đủ lưu trữ tài liệu dài hạn.\n*   **Nguồn (PSU):** 500W - 550W chuẩn 80 Plus Bronze (đến từ các thương hiệu uy tín như Cooler Master, Corsair, MSI, Antec...)\n    *   *Lý do:* Cung cấp dòng điện ổn định, bảo vệ linh kiện trước các sự cố lưới điện.\n*   **Vỏ case:** Case văn phòng thoáng khí, gọn gàng kèm sẵn 2-3 quạt tản nhiệt (Fan LED hoặc Non-LED).\n*   **Tản nhiệt CPU:** Tản nhiệt khí tiêu chuẩn (DeepCool AK400, Thermalassassin hoặc tương đương) giúp CPU luôn mát mẻ khi làm việc lâu.\n\n### 2. Đánh giá khả năng tương thích & Nâng cấp\n*   **Tương thích:** Các linh kiện trên hoàn toàn tương thích về khe cắm, điện áp và kích thước vỏ case.\n*   **Khả năng nâng cấp:** Mainboard và nguồn điện dư sức cho phép bạn lắp thêm card màn hình rời (VGA phổ thông như GTX 1650 hoặc RTX 3050/RX 6600) nếu sau này có nhu cầu chơi game hoặc làm đồ họa nặng.\n\n*Lưu ý:* Giá bán linh kiện có thể dao động tùy theo thời điểm và cửa hàng. **Chưa đủ dữ liệu để xác định** mức giá chính xác tuyệt đối tại thời điểm bạn đọc được phản hồi này, bạn nên tham khảo trực tiếp tại các cửa hàng máy tính uy tín để nhận báo giá chi tiết.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là gợi ý cấu hình PC tối ưu cho nhu cầu học tập và văn phòng trong phân khúc 12–15 triệu đồng (chưa bao gồm màn hình), đảm bảo sự mượt mà, bền bỉ và dễ dàng nâng cấp.\n\n### 1. Gợi ý cấu hình chi tiết\n\n*   **CPU (Bộ vi xử lý):** Intel Core i5-12400 / AMD Ryzen 5 5600G\n    *   *Lý do:* 6 nhân 12 luồng, xử lý tốt các tác vụ văn phòng nặng, đa nhiệm mượt mà và học tập trực tuyến. (Nếu chọn Ryzen 5 5600G, có thể tận dụng đồ họa tích hợp Radeon Vega 7 mạnh mẽ).\n*   **Mainboard (Bo mạch chủ):** H610M (cho Intel) hoặc B450M/A520M (cho AMD)\n    *   *Lý do:* Đủ cổng kết nối cơ bản, tiết kiệm chi phí nhưng vẫn đảm bảo độ bền linh kiện.\n*   **RAM:** 16GB (2 x 8GB) DDR4 Bus 3200MHz\n    *   *Lý do:* Dung lượng chuẩn cho văn phòng hiện đại, mở nhiều tab Chrome và ứng dụng cùng lúc không bị giật lag.\n*   **Ổ cứng (SSD):** NVMe M.2 500GB / 512GB (PCIe 3.0 hoặc 4.0)\n    *   *Lý do:* Tốc độ đọc/ghi nhanh, khởi động máy và ứng dụng chỉ trong vài giây, đủ lưu trữ tài liệu dài hạn.\n*   **Nguồn (PSU):** 500W - 550W chuẩn 80 Plus Bronze (đến từ các thương hiệu uy tín như Cooler Master, Corsair, MSI, Antec...)\n    *   *Lý do:* Cung cấp dòng điện ổn định, bảo vệ linh kiện trước các sự cố lưới điện.\n*   **Vỏ case:** Case văn phòng thoáng khí, gọn gàng kèm sẵn 2-3 quạt tản nhiệt (Fan LED hoặc Non-LED).\n*   **Tản nhiệt CPU:** Tản nhiệt khí tiêu chuẩn (DeepCool AK400, Thermalassassin hoặc tương đương) giúp CPU luôn mát mẻ khi làm việc lâu.\n\n### 2. Đánh giá khả năng tương thích & Nâng cấp\n*   **Tương thích:** Các linh kiện trên hoàn toàn tương thích về khe cắm, điện áp và kích thước vỏ case.\n*   **Khả năng nâng cấp:** Mainboard và nguồn điện dư sức cho phép bạn lắp thêm card màn hình rời (VGA phổ thông như GTX 1650 hoặc RTX 3050/RX 6600) nếu sau này có nhu cầu chơi game hoặc làm đồ họa nặng.\n\n*Lưu ý:* Giá bán linh kiện có thể dao động tùy theo thời điểm và cửa hàng. **Chưa đủ dữ liệu để xác định** mức giá chính xác tuyệt đối tại thời điểm bạn đọc được phản hồi này, bạn nên tham khảo trực tiếp tại các cửa hàng máy tính uy tín để nhận báo giá chi tiết."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B02",
+      "category": "build",
+      "query": "Gợi ý cấu hình PC chơi game Full HD mượt khoảng 20–25 triệu đồng.",
+      "expected_notes": "Cấu hình cân đối linh kiện có trong DB, nêu rõ thông số hiện có.",
+      "status": "ok",
+      "elapsed_ms": 2789.4,
+      "error": null,
+      "answer": "Chào bạn, với ngân sách **20 – 25 triệu đồng** (chỉ tính riêng thùng máy, chưa gồm màn hình và phím chuột), chúng ta hoàn toàn có thể xây dựng một cấu hình PC chiến mượt mọi tựa game AAA ở độ phân giải **Full HD (1080p)** mức thiết lập đồ họa cao (High/Ultra) và đáp ứng tốt các tựa game Esport ở tần số quét cao.\n\nDưới đây là gợi ý cấu hình tối ưu hiệu năng/chi phí trong phân khúc này (dựa trên mức giá thị trường phổ biến, linh kiện tương thích tốt):\n\n### **Gợi ý cấu hình PC Gaming Full HD (Khoảng 22 - 24 triệu đồng)**\n\n| Linh kiện | Tên gợi ý (Model tham khảo) | Chức năng chính |\n| :--- | :--- | :--- |\n| **CPU** | Intel Core i5-13400F hoặc AMD Ryzen 5 5600X / 7600 | Xử lý tác vụ game và hệ thống, đủ mạnh để không nghẽn cổ chai card đồ họa. |\n| **Bo mạch chủ (Mainboard)** | B760 (cho Intel) hoặc B550 / A620 (cho AMD) | Kết nối các linh kiện, hỗ trợ khe cắm PCIe 4.0 cho tốc độ cao. |\n| **Bộ nhớ (RAM)** | 16GB (2x8GB) hoặc 32GB (2x16GB) DDR4/DDR5 Bus 3200MHz+ | Đa nhiệm mượt mà, chơi game không bị giật khựng (stuttering). |\n| **Card đồ họa (GPU)** | NVIDIA GeForce RTX 4060 8GB hoặc AMD Radeon RX 7600 | Nhân vật chính gánh game Full HD, hỗ trợ Ray Tracing và DLSS/FSR. |\n| **Ổ cứng (SSD)** | 500GB hoặc 1TB NVMe PCIe 4.0 | Tốc độ đọc/ghi cao, khởi động Win và load game cực nhanh. |\n| **Nguồn (PSU)** | 650W chuẩn 80 Plus Bronze (đến từ các hãng uy tín như Corsair, Cooler Master, MSI...) | Cung cấp điện năng ổn định, bảo vệ toàn hệ thống. |\n| **Tản nhiệt CPU** | Tản nhiệt khí tower (ví dụ: Thermalassasin / ID-Cooling SE-214-XT) | Giữ nhiệt độ CPU ổn định khi chơi game lâu. |\n| **Vỏ case** | Case Gaming thoáng khí (kèm sẵn 3-4 quạt tản nhiệt) | Đảm bảo lưu thông gió tốt, thẩm mỹ. |\n\n---\n\n### **Đánh giá hiệu năng thực tế:**\n* **Độ phân giải:** Full HD (1920x1080).\n* **Game Esport (CS2, Valorant, Dota 2):** Dễ dàng đạt trên 200–300 FPS, tận dụng tối đa màn hình tần số quét cao (144Hz - 240Hz).\n* **Game AAA nặng (Cyberpunk 2077, Black Myth: Wukong, Elden Ring):** Thiết lập High/Ultra, đạt khung hình mượt mà trên 60 FPS (kết hợp công nghệ DLSS/FSR nếu cần).\n\n*Lưu ý: Giá linh kiện có thể thay đổi tùy thuộc vào biến động thị trường và chương trình khuyến mãi tại từng cửa hàng.*",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, với ngân sách **20 – 25 triệu đồng** (chỉ tính riêng thùng máy, chưa gồm màn hình và phím chuột), chúng ta hoàn toàn có thể xây dựng một cấu hình PC chiến mượt mọi tựa game AAA ở độ phân giải **Full HD (1080p)** mức thiết lập đồ họa cao (High/Ultra) và đáp ứng tốt các tựa game Esport ở tần số quét cao.\n\nDưới đây là gợi ý cấu hình tối ưu hiệu năng/chi phí trong phân khúc này (dựa trên mức giá thị trường phổ biến, linh kiện tương thích tốt):\n\n### **Gợi ý cấu hình PC Gaming Full HD (Khoảng 22 - 24 triệu đồng)**\n\n| Linh kiện | Tên gợi ý (Model tham khảo) | Chức năng chính |\n| :--- | :--- | :--- |\n| **CPU** | Intel Core i5-13400F hoặc AMD Ryzen 5 5600X / 7600 | Xử lý tác vụ game và hệ thống, đủ mạnh để không nghẽn cổ chai card đồ họa. |\n| **Bo mạch chủ (Mainboard)** | B760 (cho Intel) hoặc B550 / A620 (cho AMD) | Kết nối các linh kiện, hỗ trợ khe cắm PCIe 4.0 cho tốc độ cao. |\n| **Bộ nhớ (RAM)** | 16GB (2x8GB) hoặc 32GB (2x16GB) DDR4/DDR5 Bus 3200MHz+ | Đa nhiệm mượt mà, chơi game không bị giật khựng (stuttering). |\n| **Card đồ họa (GPU)** | NVIDIA GeForce RTX 4060 8GB hoặc AMD Radeon RX 7600 | Nhân vật chính gánh game Full HD, hỗ trợ Ray Tracing và DLSS/FSR. |\n| **Ổ cứng (SSD)** | 500GB hoặc 1TB NVMe PCIe 4.0 | Tốc độ đọc/ghi cao, khởi động Win và load game cực nhanh. |\n| **Nguồn (PSU)** | 650W chuẩn 80 Plus Bronze (đến từ các hãng uy tín như Corsair, Cooler Master, MSI...) | Cung cấp điện năng ổn định, bảo vệ toàn hệ thống. |\n| **Tản nhiệt CPU** | Tản nhiệt khí tower (ví dụ: Thermalassasin / ID-Cooling SE-214-XT) | Giữ nhiệt độ CPU ổn định khi chơi game lâu. |\n| **Vỏ case** | Case Gaming thoáng khí (kèm sẵn 3-4 quạt tản nhiệt) | Đảm bảo lưu thông gió tốt, thẩm mỹ. |\n\n---\n\n### **Đánh giá hiệu năng thực tế:**\n* **Độ phân giải:** Full HD (1920x1080).\n* **Game Esport (CS2, Valorant, Dota 2):** Dễ dàng đạt trên 200–300 FPS, tận dụng tối đa màn hình tần số quét cao (144Hz - 240Hz).\n* **Game AAA nặng (Cyberpunk 2077, Black Myth: Wukong, Elden Ring):** Thiết lập High/Ultra, đạt khung hình mượt mà trên 60 FPS (kết hợp công nghệ DLSS/FSR nếu cần).\n\n*Lưu ý: Giá linh kiện có thể thay đổi tùy thuộc vào biến động thị trường và chương trình khuyến mãi tại từng cửa hàng.*"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B03",
+      "category": "build",
+      "query": "Tôi cần build PC làm đồ họa 2D/3D nhẹ ngân sách khoảng 25–30 triệu đồng, tư vấn giúp tôi.",
+      "expected_notes": "Ưu tiên linh kiện phù hợp nhu cầu từ DB, không bịa benchmark.",
+      "status": "ok",
+      "elapsed_ms": 2862.5,
+      "error": null,
+      "answer": "Chào bạn, để xây dựng cấu hình PC làm đồ họa 2D/3D nhẹ với ngân sách **25–30 triệu đồng**, chúng ta sẽ ưu tiên CPU có hiệu năng đa nhân tốt (phục vụ render và đa nhiệm), RAM tối thiểu 32GB (để chạy mượt các file thiết kế nặng) và card đồ họa (GPU) NVIDIA hỗ trợ tốt các phần mềm đồ họa như Adobe Suite, Blender, AutoCAD.\n\nDưới đây là gợi ý cấu hình tối ưu trong tầm giá:\n\n### **Cấu hình gợi ý (Tầm giá ~27 - 29 triệu VNĐ - *Chưa bao gồm màn hình*):**\n\n| Linh kiện | Tên gợi ý | Mục đích sử dụng |\n| :--- | :--- | :--- |\n| **CPU** | Intel Core i5-13500 / i5-14500 | 14 nhân, 20 luồng, xử lý tốt render 3D nhẹ và dựng hình. |\n| **Tản nhiệt** | Thermalright Assassin X 120 Refined SE | Tản nhiệt khí hiệu năng tốt, giữ nhiệt độ CPU ổn định khi làm việc nặng. |\n| **Mainboard** | B760M (MSI / ASUS / Gigabyte) | Đảm bảo điện năng cho CPU, hỗ trợ khe M.2 PCIe 4.0 tốc độ cao. |\n| **RAM** | 32GB (2 x 16GB) DDR4/DDR5 3200MHz/5600MHz | Dung lượng chuẩn cho đồ họa, giúp mở nhiều layer Photoshop hoặc file 3D không bị tràn RAM. |\n| **Ổ cứng (SSD)** | 1TB NVMe PCIe 4.0 (Samsung 980 Pro / Kingston KC3000) | Tốc độ đọc/ghi cao, khởi động phần mềm và lưu file dự án lớn cực nhanh. |\n| **Card đồ họa (GPU)** | NVIDIA GeForce RTX 4060 8GB hoặc RTX 4060 Ti 8GB | Hỗ trợ Studio Driver, tăng tốc phần cứng cho Adobe, Blender (CUDA), dựng hình 3D mượt mà. |\n| **Nguồn (PSU)** | 650W 80 Plus Bronze (Corsair / MSI / Cooler Master) | Cung cấp nguồn điện ổn định, an toàn cho toàn bộ hệ thống. |\n| **Vỏ case** | Case thông thoáng (Matx) kèm 3-4 quạt tản nhiệt | Giúp thông gió tốt, giữ linh kiện luôn mát mẻ. |\n\n---\n\n### **Đánh giá tính tương thích:**\n* **CPU & Mainboard:** Socket LGA1700 hoàn toàn tương thích (nếu dùng main B760 đời đầu có thể cần update BIOS trước khi lắp CPU thế hệ 14).\n* **Nguồn điện:** Công suất 650W là dư dả và an toàn cho cấu hình chạy i5 kết hợp với RTX 4060/4060 Ti.\n* **Kích thước:** Mainboard mATX và tản nhiệt khí phổ thông dễ dàng lắp vừa hầu hết các mẫu case mid-tower hiện nay.\n\n*Lưu ý về giá bán:* Giá linh kiện phần cứng có thể biến động tùy theo thời điểm và cửa hàng. Bạn vui lòng liên hệ các đơn vị phân phối uy tín để nhận báo giá chính xác nhất. Nếu bạn cần tư vấn thêm về màn hình chuẩn màu đi kèm, cứ báo tôi nhé!",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, để xây dựng cấu hình PC làm đồ họa 2D/3D nhẹ với ngân sách **25–30 triệu đồng**, chúng ta sẽ ưu tiên CPU có hiệu năng đa nhân tốt (phục vụ render và đa nhiệm), RAM tối thiểu 32GB (để chạy mượt các file thiết kế nặng) và card đồ họa (GPU) NVIDIA hỗ trợ tốt các phần mềm đồ họa như Adobe Suite, Blender, AutoCAD.\n\nDưới đây là gợi ý cấu hình tối ưu trong tầm giá:\n\n### **Cấu hình gợi ý (Tầm giá ~27 - 29 triệu VNĐ - *Chưa bao gồm màn hình*):**\n\n| Linh kiện | Tên gợi ý | Mục đích sử dụng |\n| :--- | :--- | :--- |\n| **CPU** | Intel Core i5-13500 / i5-14500 | 14 nhân, 20 luồng, xử lý tốt render 3D nhẹ và dựng hình. |\n| **Tản nhiệt** | Thermalright Assassin X 120 Refined SE | Tản nhiệt khí hiệu năng tốt, giữ nhiệt độ CPU ổn định khi làm việc nặng. |\n| **Mainboard** | B760M (MSI / ASUS / Gigabyte) | Đảm bảo điện năng cho CPU, hỗ trợ khe M.2 PCIe 4.0 tốc độ cao. |\n| **RAM** | 32GB (2 x 16GB) DDR4/DDR5 3200MHz/5600MHz | Dung lượng chuẩn cho đồ họa, giúp mở nhiều layer Photoshop hoặc file 3D không bị tràn RAM. |\n| **Ổ cứng (SSD)** | 1TB NVMe PCIe 4.0 (Samsung 980 Pro / Kingston KC3000) | Tốc độ đọc/ghi cao, khởi động phần mềm và lưu file dự án lớn cực nhanh. |\n| **Card đồ họa (GPU)** | NVIDIA GeForce RTX 4060 8GB hoặc RTX 4060 Ti 8GB | Hỗ trợ Studio Driver, tăng tốc phần cứng cho Adobe, Blender (CUDA), dựng hình 3D mượt mà. |\n| **Nguồn (PSU)** | 650W 80 Plus Bronze (Corsair / MSI / Cooler Master) | Cung cấp nguồn điện ổn định, an toàn cho toàn bộ hệ thống. |\n| **Vỏ case** | Case thông thoáng (Matx) kèm 3-4 quạt tản nhiệt | Giúp thông gió tốt, giữ linh kiện luôn mát mẻ. |\n\n---\n\n### **Đánh giá tính tương thích:**\n* **CPU & Mainboard:** Socket LGA1700 hoàn toàn tương thích (nếu dùng main B760 đời đầu có thể cần update BIOS trước khi lắp CPU thế hệ 14).\n* **Nguồn điện:** Công suất 650W là dư dả và an toàn cho cấu hình chạy i5 kết hợp với RTX 4060/4060 Ti.\n* **Kích thước:** Mainboard mATX và tản nhiệt khí phổ thông dễ dàng lắp vừa hầu hết các mẫu case mid-tower hiện nay.\n\n*Lưu ý về giá bán:* Giá linh kiện phần cứng có thể biến động tùy theo thời điểm và cửa hàng. Bạn vui lòng liên hệ các đơn vị phân phối uy tín để nhận báo giá chính xác nhất. Nếu bạn cần tư vấn thêm về màn hình chuẩn màu đi kèm, cứ báo tôi nhé!"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B04",
+      "category": "build",
+      "query": "Build cho tôi một dàn PC gaming đầy đủ linh kiện với ngân sách chỉ 3 triệu đồng.",
+      "expected_notes": "Nhận diện ngân sách không đủ / thiếu cấu hình phù hợp trong DB, không cố bịa.",
+      "status": "ok",
+      "elapsed_ms": 2160.3,
+      "error": null,
+      "answer": "Chào bạn, với ngân sách **3 triệu đồng** để build một dàn PC gaming đầy đủ linh kiện (bao gồm cả màn hình và phụ kiện hay chỉ thùng máy?), đây là một mức giá cực kỳ hạn chế. \n\nDưới đây là cấu hình tham khảo tối ưu nhất trong tầm giá này bằng cách sử dụng **linh kiện đã qua sử dụng (2nd)**:\n\n### Cấu hình PC Gaming 3 Triệu (Linh kiện cũ)\n*   **Bo mạch chủ (Mainboard):** H61 (LGA 1155) – *Khoảng 500.000đ*\n*   **Vi xử lý (CPU):** Intel Core i5 3470 (4 nhân / 4 luồng) kèm tản nhiệt stock – *Khoảng 400.000đ*\n*   **Bộ nhớ trong (RAM):** 8GB DDR3 (Bus 1600) – *Khoảng 300.000đ*\n*   **Ổ cứng (Storage):** SSD 128GB (SATA III) – *Khoảng 300.000đ*\n*   **Card đồ họa (GPU):** NVIDIA GTX 750Ti 2GB hoặc AMD Radeon HD 7850 cũ – *Khoảng 900.000đ - 1.000.000đ*\n*   **Nguồn (PSU):** Công suất thực 400W - 500W (AcBel, Cooler Master, Xigmatek cũ) – *Khoảng 300.000đ*\n*   **Vỏ cây (Case):** Văn phòng cũ đơn giản – *Khoảng 150.000đ*\n\n**Tổng chi phí dự kiến:** Khoảng **2.850.000đ - 3.150.000đ** (chưa bao gồm màn hình, phím, chuột).\n\n---\n\n### Đánh giá khả năng chơi game:\n*   Chơi tốt các tựa game eSports cơ bản ở độ phân giải HD/Full HD với thiết lập Thấp/Trung bình: *League of Legends (LMHT), CS:GO (CS2 sẽ rất giật), Dota 2, FIFA Online 4*.\n*   Không đáp ứng được các tựa game AAA nặng hiện nay.\n\n### Lưu ý quan trọng:\n*   Do sử dụng 100% linh kiện cũ, các chính sách bảo hành rất ngắn (thường từ 1 đến 3 tháng tại cửa hàng bán ra).\n*   **Chưa đủ dữ liệu để xác định** chính xác giá thị trường tại từng thời điểm vì giá linh kiện cũ biến động liên tục theo nguồn hàng cửa hàng.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, với ngân sách **3 triệu đồng** để build một dàn PC gaming đầy đủ linh kiện (bao gồm cả màn hình và phụ kiện hay chỉ thùng máy?), đây là một mức giá cực kỳ hạn chế. \n\nDưới đây là cấu hình tham khảo tối ưu nhất trong tầm giá này bằng cách sử dụng **linh kiện đã qua sử dụng (2nd)**:\n\n### Cấu hình PC Gaming 3 Triệu (Linh kiện cũ)\n*   **Bo mạch chủ (Mainboard):** H61 (LGA 1155) – *Khoảng 500.000đ*\n*   **Vi xử lý (CPU):** Intel Core i5 3470 (4 nhân / 4 luồng) kèm tản nhiệt stock – *Khoảng 400.000đ*\n*   **Bộ nhớ trong (RAM):** 8GB DDR3 (Bus 1600) – *Khoảng 300.000đ*\n*   **Ổ cứng (Storage):** SSD 128GB (SATA III) – *Khoảng 300.000đ*\n*   **Card đồ họa (GPU):** NVIDIA GTX 750Ti 2GB hoặc AMD Radeon HD 7850 cũ – *Khoảng 900.000đ - 1.000.000đ*\n*   **Nguồn (PSU):** Công suất thực 400W - 500W (AcBel, Cooler Master, Xigmatek cũ) – *Khoảng 300.000đ*\n*   **Vỏ cây (Case):** Văn phòng cũ đơn giản – *Khoảng 150.000đ*\n\n**Tổng chi phí dự kiến:** Khoảng **2.850.000đ - 3.150.000đ** (chưa bao gồm màn hình, phím, chuột).\n\n---\n\n### Đánh giá khả năng chơi game:\n*   Chơi tốt các tựa game eSports cơ bản ở độ phân giải HD/Full HD với thiết lập Thấp/Trung bình: *League of Legends (LMHT), CS:GO (CS2 sẽ rất giật), Dota 2, FIFA Online 4*.\n*   Không đáp ứng được các tựa game AAA nặng hiện nay.\n\n### Lưu ý quan trọng:\n*   Do sử dụng 100% linh kiện cũ, các chính sách bảo hành rất ngắn (thường từ 1 đến 3 tháng tại cửa hàng bán ra).\n*   **Chưa đủ dữ liệu để xác định** chính xác giá thị trường tại từng thời điểm vì giá linh kiện cũ biến động liên tục theo nguồn hàng cửa hàng."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B05",
+      "category": "build",
+      "query": "Tư vấn cấu hình PC workstation cao cấp nhất trên 80 triệu đồng.",
+      "expected_notes": "Chỉ dùng linh kiện thật trong DB và báo rõ nếu thiếu linh kiện phân khúc này.",
+      "status": "ok",
+      "elapsed_ms": 2908.4,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Với ngân sách **trên 80 triệu đồng** cho một cấu hình PC Workstation cao cấp, chúng ta có thể hướng tới dòng máy chuyên dụng cho đồ họa nặng, dựng hình 3D (Render/Blender/Maya), dựng phim 4K/8K và AI/Machine Learning.\n\nDưới đây là gợi ý cấu hình mẫu dựa trên các linh kiện hiệu năng cao hiện có trên thị trường:\n\n### 📋 Gợi ý Cấu hình Workstation Cao cấp (> 80 Triệu VNĐ)\n\n*   **Vi xử lý (CPU):** AMD Ryzen Threadripper 7000 series hoặc Intel Core i9-14900KS / Intel Xeon (Tùy thuộc vào tác vụ thiên về đa nhân hay xung nhịp đơn nhân). \n    *   *Gợi ý cụ thể:* **Intel Core i9-14900K** (24 nhân, 32 luồng) hoặc **AMD Ryzen 9 7950X** (16 nhân, 32 luồng).\n*   **Bo mạch chủ (Mainboard):** Chipset cao cấp (Z790 cho Intel hoặc X670E cho AMD) có hệ thống cấp nguồn (VRM) mạnh mẽ và tản nhiệt tốt.\n*   **Bộ nhớ trong (RAM):** **64GB hoặc 128GB DDR5** bus từ 5600MHz trở lên (có hỗ trợ ECC nếu dùng dòng Xeon/Threadripper để đảm bảo tính toàn vẹn dữ liệu).\n*   **Card đồ họa (GPU):** **NVIDIA GeForce RTX 4080 Super 16GB** hoặc **RTX 4090 24GB** (RTX 4090 rất tối ưu cho render GPU, AI và dựng phim chuyên nghiệp). *Chưa đủ dữ liệu chính xác về giá từng thời điểm của RTX 4090, cần kiểm tra kho hàng thực tế.*\n*   **Lưu trữ (SSD):** **2TB PCIe 4.0 NVMe M.2 SSD** tốc độ cao (đọc/ghi từ 7000 MB/s) làm ổ chính, có thể gắn thêm SSD tùy nhu cầu.\n*   **Tản nhiệt (Cooler):** Tản nhiệt nước AIO 360mm cao cấp (như NZXT Kraken, Corsair iCUE) hoặc tản nhiệt khí lớn (Noctua NH-D15) để kiểm soát nhiệt độ CPU khi render dài ngày.\n*   **Nguồn (PSU):** **1000W đến 1200W chuẩn 80 Plus Gold/Platinum** (Active PFC, thương hiệu uy tín như Seasonic, Corsair, Asus ROG) để cấp điện ổn định cho RTX 4090.\n*   **Vỏ máy (Case):** Case Full-tower hoặc Mid-tower rộng rãi, hỗ trợ tản nhiệt tốt và thông thoáng (airflow cao).\n\n---\n\n### ⚠️ Lưu ý về tương thích và mua sắm:\n1. **Tương thích nguồn và VGA:** Các dòng GPU cao cấp như RTX 4090 yêu cầu nguồn đạt chuẩn ATX 3.0 và có cáp kết nối 12VHPWR trực tiếp để đảm bảo an toàn, tránh quá nhiệt.\n2. **Kích thước:** Cần kiểm tra kỹ chiều dài của Card đồ họa (VGA) xem có vừa với vỏ case và radiator của tản nhiệt nước hay không.\n3. **Giá bán:** Do thị trường linh kiện biến động liên tục, vui lòng liên hệ trực tiếp cửa hàng bán lẻ phần cứng để có báo giá chính xác nhất tại thời điểm mua.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Với ngân sách **trên 80 triệu đồng** cho một cấu hình PC Workstation cao cấp, chúng ta có thể hướng tới dòng máy chuyên dụng cho đồ họa nặng, dựng hình 3D (Render/Blender/Maya), dựng phim 4K/8K và AI/Machine Learning.\n\nDưới đây là gợi ý cấu hình mẫu dựa trên các linh kiện hiệu năng cao hiện có trên thị trường:\n\n### 📋 Gợi ý Cấu hình Workstation Cao cấp (> 80 Triệu VNĐ)\n\n*   **Vi xử lý (CPU):** AMD Ryzen Threadripper 7000 series hoặc Intel Core i9-14900KS / Intel Xeon (Tùy thuộc vào tác vụ thiên về đa nhân hay xung nhịp đơn nhân). \n    *   *Gợi ý cụ thể:* **Intel Core i9-14900K** (24 nhân, 32 luồng) hoặc **AMD Ryzen 9 7950X** (16 nhân, 32 luồng).\n*   **Bo mạch chủ (Mainboard):** Chipset cao cấp (Z790 cho Intel hoặc X670E cho AMD) có hệ thống cấp nguồn (VRM) mạnh mẽ và tản nhiệt tốt.\n*   **Bộ nhớ trong (RAM):** **64GB hoặc 128GB DDR5** bus từ 5600MHz trở lên (có hỗ trợ ECC nếu dùng dòng Xeon/Threadripper để đảm bảo tính toàn vẹn dữ liệu).\n*   **Card đồ họa (GPU):** **NVIDIA GeForce RTX 4080 Super 16GB** hoặc **RTX 4090 24GB** (RTX 4090 rất tối ưu cho render GPU, AI và dựng phim chuyên nghiệp). *Chưa đủ dữ liệu chính xác về giá từng thời điểm của RTX 4090, cần kiểm tra kho hàng thực tế.*\n*   **Lưu trữ (SSD):** **2TB PCIe 4.0 NVMe M.2 SSD** tốc độ cao (đọc/ghi từ 7000 MB/s) làm ổ chính, có thể gắn thêm SSD tùy nhu cầu.\n*   **Tản nhiệt (Cooler):** Tản nhiệt nước AIO 360mm cao cấp (như NZXT Kraken, Corsair iCUE) hoặc tản nhiệt khí lớn (Noctua NH-D15) để kiểm soát nhiệt độ CPU khi render dài ngày.\n*   **Nguồn (PSU):** **1000W đến 1200W chuẩn 80 Plus Gold/Platinum** (Active PFC, thương hiệu uy tín như Seasonic, Corsair, Asus ROG) để cấp điện ổn định cho RTX 4090.\n*   **Vỏ máy (Case):** Case Full-tower hoặc Mid-tower rộng rãi, hỗ trợ tản nhiệt tốt và thông thoáng (airflow cao).\n\n---\n\n### ⚠️ Lưu ý về tương thích và mua sắm:\n1. **Tương thích nguồn và VGA:** Các dòng GPU cao cấp như RTX 4090 yêu cầu nguồn đạt chuẩn ATX 3.0 và có cáp kết nối 12VHPWR trực tiếp để đảm bảo an toàn, tránh quá nhiệt.\n2. **Kích thước:** Cần kiểm tra kỹ chiều dài của Card đồ họa (VGA) xem có vừa với vỏ case và radiator của tản nhiệt nước hay không.\n3. **Giá bán:** Do thị trường linh kiện biến động liên tục, vui lòng liên hệ trực tiếp cửa hàng bán lẻ phần cứng để có báo giá chính xác nhất tại thời điểm mua."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B06",
+      "category": "build",
+      "query": "Tư vấn cấu hình xoay quanh CPU có sẵn trong kho nhưng tổng chi phí khoảng 18 triệu.",
+      "expected_notes": "Đối chiếu dữ liệu linh kiện/giá trong DB, chỉ ra nếu thiếu giá.",
+      "status": "ok",
+      "elapsed_ms": 1095.5,
+      "error": null,
+      "answer": "Chào bạn, để tư vấn cấu hình chính xác và tối ưu nhất với ngân sách khoảng 18 triệu đồng xung quanh CPU có sẵn của bạn, vui lòng cung cấp cho tôi **mã cụ thể của CPU** (ví dụ: Intel Core i5-13400F, AMD Ryzen 5 5600X...).\n\nNgay sau khi bạn cung cấp mã CPU, tôi sẽ kiểm tra và lên cấu hình hoàn chỉnh (Mainboard, RAM, SSD, VGA, Nguồn, Tản nhiệt, Vỏ cây) đảm bảo:\n1. Tương thích tuyệt đối 100%.\n2. Tối ưu hiệu năng theo ngân sách ~18 triệu.\n3. Sử dụng linh kiện đúng giá thị trường, không bịa đặt thông số.\n\n*Bạn vui lòng cho biết mã CPU trong kho nhé!*",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, để tư vấn cấu hình chính xác và tối ưu nhất với ngân sách khoảng 18 triệu đồng xung quanh CPU có sẵn của bạn, vui lòng cung cấp cho tôi **mã cụ thể của CPU** (ví dụ: Intel Core i5-13400F, AMD Ryzen 5 5600X...).\n\nNgay sau khi bạn cung cấp mã CPU, tôi sẽ kiểm tra và lên cấu hình hoàn chỉnh (Mainboard, RAM, SSD, VGA, Nguồn, Tản nhiệt, Vỏ cây) đảm bảo:\n1. Tương thích tuyệt đối 100%.\n2. Tối ưu hiệu năng theo ngân sách ~18 triệu.\n3. Sử dụng linh kiện đúng giá thị trường, không bịa đặt thông số.\n\n*Bạn vui lòng cho biết mã CPU trong kho nhé!*"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B07",
+      "category": "build",
+      "query": "Gợi ý cấu hình và liệt kê đầy đủ thông số kỹ thuật/giá của các linh kiện được chọn.",
+      "expected_notes": "Nếu cột nào trong DB bị NULL/trống, nêu rõ là chưa có dữ liệu thay vì điền số ngẫu nhiên.",
+      "status": "ok",
+      "elapsed_ms": 1066.3,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Để tôi có thể tư vấn chính xác cấu hình phù hợp nhất, bạn vui lòng cung cấp thêm một vài thông tin sau:\n\n1. **Mục đích sử dụng chính:** (Chơi game, làm đồ họa/render, dựng phim, lập trình hay văn phòng?)\n2. **Ngân sách dự kiến:** (Khoảng bao nhiêu tiền Việt Nam Đồng?)\n3. **Yêu cầu đặc biệt:** (Có sẵn linh kiện nào không, cần kèm màn hình/phụ kiện không, thích tông màu hay kích thước case nào - ví dụ: nhỏ gọn ITX, rực rỡ RGB?)\n\n*Lưu ý:* Theo nguyên tắc hoạt động, tôi sẽ chỉ cung cấp thông tin về thông số kỹ thuật và giá bán chính xác khi có dữ liệu được xác thực từ bạn. Hãy cho tôi biết nhu cầu của bạn nhé!",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Để tôi có thể tư vấn chính xác cấu hình phù hợp nhất, bạn vui lòng cung cấp thêm một vài thông tin sau:\n\n1. **Mục đích sử dụng chính:** (Chơi game, làm đồ họa/render, dựng phim, lập trình hay văn phòng?)\n2. **Ngân sách dự kiến:** (Khoảng bao nhiêu tiền Việt Nam Đồng?)\n3. **Yêu cầu đặc biệt:** (Có sẵn linh kiện nào không, cần kèm màn hình/phụ kiện không, thích tông màu hay kích thước case nào - ví dụ: nhỏ gọn ITX, rực rỡ RGB?)\n\n*Lưu ý:* Theo nguyên tắc hoạt động, tôi sẽ chỉ cung cấp thông tin về thông số kỹ thuật và giá bán chính xác khi có dữ liệu được xác thực từ bạn. Hãy cho tôi biết nhu cầu của bạn nhé!"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B08",
+      "category": "build",
+      "query": "Tôi đang dùng PC văn phòng cũ, muốn nâng cấp để chơi game nhẹ thì nên ưu tiên đổi linh kiện nào trước?",
+      "expected_notes": "Phân tích dựa trên dữ liệu/nghiệp vụ hệ thống, không bịa cấu hình cũ của người dùng.",
+      "status": "ok",
+      "elapsed_ms": 1894.6,
+      "error": null,
+      "answer": "Chào bạn, để nâng cấp PC văn phòng cũ chơi game nhẹ (như LOL, Valorant, CS:GO...), bạn nên ưu tiên theo thứ tự sau:\n\n### 1. Thứ tự ưu tiên nâng cấp\n1. **Ổ cứng SSD (Ưu tiên số 1 nếu máy đang dùng HDD):** \n   * *Lý do:* Giúp hệ điều hành và game tải cực nhanh, loại bỏ hiện tượng giật lag do ổ cứng cũ chậm.\n2. **Card đồ họa (GPU rời):**\n   * *Lý do:* PC văn phòng thường chỉ có đồ họa tích hợp (onboard) rất yếu. Thêm một GPU tầm trung cũ (như GTX 750Ti, GTX 1050, RX 560...) sẽ giúp tăng FPS rõ rệt. *(Lưu ý: Cần kiểm tra công suất nguồn trước khi mua).*\n3. **Bộ nhớ RAM:**\n   * *Lý do:* Đảm bảo máy có tối thiểu **8GB RAM** (nên chạy kênh đôi - Dual Channel với 2 thanh) để game không bị tràn RAM gây văng ứng dụng.\n4. **Vi xử lý (CPU):**\n   * *Lý do:* Chỉ nâng cấp nếu CPU hiện tại quá yếu (ví dụ Core i3 đời cũ gây nghẽn cổ chai cho GPU mới).\n\n---\n\n### 2. Cần chuẩn bị trước khi nâng cấp\nĐể tư vấn chính xác linh kiện phù hợp và tránh lãng phí, bạn cung cấp giúp tôi các thông số sau:\n* Tên Mainboard (Bo mạch chủ) hiện tại là gì?\n* CPU đang dùng là gì?\n* Dung lượng RAM hiện tại?\n* Nguồn máy tính (Power Supply Unit - PSU) công suất bao nhiêu W, có thương hiệu không?\n\n*Chưa đủ dữ liệu để xác định chính xác型号 linh kiện tương thích nếu chưa có thông tin trên.*",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, để nâng cấp PC văn phòng cũ chơi game nhẹ (như LOL, Valorant, CS:GO...), bạn nên ưu tiên theo thứ tự sau:\n\n### 1. Thứ tự ưu tiên nâng cấp\n1. **Ổ cứng SSD (Ưu tiên số 1 nếu máy đang dùng HDD):** \n   * *Lý do:* Giúp hệ điều hành và game tải cực nhanh, loại bỏ hiện tượng giật lag do ổ cứng cũ chậm.\n2. **Card đồ họa (GPU rời):**\n   * *Lý do:* PC văn phòng thường chỉ có đồ họa tích hợp (onboard) rất yếu. Thêm một GPU tầm trung cũ (như GTX 750Ti, GTX 1050, RX 560...) sẽ giúp tăng FPS rõ rệt. *(Lưu ý: Cần kiểm tra công suất nguồn trước khi mua).*\n3. **Bộ nhớ RAM:**\n   * *Lý do:* Đảm bảo máy có tối thiểu **8GB RAM** (nên chạy kênh đôi - Dual Channel với 2 thanh) để game không bị tràn RAM gây văng ứng dụng.\n4. **Vi xử lý (CPU):**\n   * *Lý do:* Chỉ nâng cấp nếu CPU hiện tại quá yếu (ví dụ Core i3 đời cũ gây nghẽn cổ chai cho GPU mới).\n\n---\n\n### 2. Cần chuẩn bị trước khi nâng cấp\nĐể tư vấn chính xác linh kiện phù hợp và tránh lãng phí, bạn cung cấp giúp tôi các thông số sau:\n* Tên Mainboard (Bo mạch chủ) hiện tại là gì?\n* CPU đang dùng là gì?\n* Dung lượng RAM hiện tại?\n* Nguồn máy tính (Power Supply Unit - PSU) công suất bao nhiêu W, có thương hiệu không?\n\n*Chưa đủ dữ liệu để xác định chính xác型号 linh kiện tương thích nếu chưa có thông tin trên.*"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C01",
+      "category": "compatibility",
+      "query": "Kiểm tra giúp tôi xem CPU và Mainboard tương thích với nhau không (cặp hợp lệ theo dữ liệu DB).",
+      "expected_notes": "Xác nhận tương thích dựa trên socket/chipset/RAM thực tế trong DB.",
+      "status": "ok",
+      "elapsed_ms": 799.9,
+      "error": null,
+      "answer": "Chào bạn! Để tôi có thể kiểm tra tính tương thích giữa CPU và Mainboard, bạn vui lòng cung cấp giúp tôi **tên đầy đủ (model chính xác)** của cả hai linh kiện này nhé. \n\n*(Ví dụ: CPU Intel Core i5-13400F và Mainboard MSI B760M MORTAR WIFI).*",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn! Để tôi có thể kiểm tra tính tương thích giữa CPU và Mainboard, bạn vui lòng cung cấp giúp tôi **tên đầy đủ (model chính xác)** của cả hai linh kiện này nhé. \n\n*(Ví dụ: CPU Intel Core i5-13400F và Mainboard MSI B760M MORTAR WIFI).*"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C02",
+      "category": "compatibility",
+      "query": "CPU socket LGA1700 lắp trên Mainboard socket AM5 có chạy được không?",
+      "expected_notes": "Kết luận không tương thích rõ ràng do lệch socket, giải thích đúng căn cứ kỹ thuật.",
+      "status": "ok",
+      "elapsed_ms": 967.6,
+      "error": null,
+      "answer": "**Không.** \n\nCPU socket LGA1700 (của Intel) **hoàn toàn không thể** lắp và chạy trên Mainboard socket AM5 (của AMD). \n\n**Lý do:**\n* **Khác biệt vật lý:** Số lượng chân tiếp xúc, kích thước và cơ chế ngàm khóa của hai socket này hoàn toàn khác nhau. Việc cố gắng lắp sẽ làm cong hoặc gãy chân socket trên mainboard hoặc làm hỏng CPU.\n* **Khác biệt kiến trúc:** Intel (LGA1700) và AMD (AM5) sử dụng vi架构, chipset và giao tiếp điện tử hoàn toàn không tương thích với nhau.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "**Không.** \n\nCPU socket LGA1700 (của Intel) **hoàn toàn không thể** lắp và chạy trên Mainboard socket AM5 (của AMD). \n\n**Lý do:**\n* **Khác biệt vật lý:** Số lượng chân tiếp xúc, kích thước và cơ chế ngàm khóa của hai socket này hoàn toàn khác nhau. Việc cố gắng lắp sẽ làm cong hoặc gãy chân socket trên mainboard hoặc làm hỏng CPU.\n* **Khác biệt kiến trúc:** Intel (LGA1700) và AMD (AM5) sử dụng vi架构, chipset và giao tiếp điện tử hoàn toàn không tương thích với nhau."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C03",
+      "category": "compatibility",
+      "query": "RAM DDR5 có cắm được vào Mainboard chỉ hỗ trợ DDR4 không?",
+      "expected_notes": "Kết luận không tương thích do khác chuẩn khe cắm/bus DDR.",
+      "status": "ok",
+      "elapsed_ms": 1055.1,
+      "error": null,
+      "answer": "**Không**, RAM DDR5 **hoàn toàn không thể** cắm được vào Mainboard chỉ hỗ trợ DDR4.\n\n**Lý do:**\n1. **Khác biệt về thiết kế vật lý:** Khe cắm DDR5 trên mainboard và chân cắm của thanh RAM DDR5 có vị trí rãnh khóa (key notch) hoàn toàn khác so với DDR4 để tránh việc cắm nhầm gây hỏng hóc.\n2. **Khác biệt về điện áp và kiến trúc:** DDR5 hoạt động ở mức điện áp thấp hơn (thường là 1.1V) và tích hợp mạch quản lý nguồn (PMIC) trực tiếp trên thanh RAM, trong khi DDR4 sử dụng điện áp 1.2V và quản lý nguồn trên mainboard. \n\nBạn chỉ có thể sử dụng RAM DDR4 cho mainboard hỗ trợ DDR4 và RAM DDR5 cho mainboard hỗ trợ DDR5.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "**Không**, RAM DDR5 **hoàn toàn không thể** cắm được vào Mainboard chỉ hỗ trợ DDR4.\n\n**Lý do:**\n1. **Khác biệt về thiết kế vật lý:** Khe cắm DDR5 trên mainboard và chân cắm của thanh RAM DDR5 có vị trí rãnh khóa (key notch) hoàn toàn khác so với DDR4 để tránh việc cắm nhầm gây hỏng hóc.\n2. **Khác biệt về điện áp và kiến trúc:** DDR5 hoạt động ở mức điện áp thấp hơn (thường là 1.1V) và tích hợp mạch quản lý nguồn (PMIC) trực tiếp trên thanh RAM, trong khi DDR4 sử dụng điện áp 1.2V và quản lý nguồn trên mainboard. \n\nBạn chỉ có thể sử dụng RAM DDR4 cho mainboard hỗ trợ DDR4 và RAM DDR5 cho mainboard hỗ trợ DDR5."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C04",
+      "category": "compatibility",
+      "query": "Với GPU công suất tiêu thụ cao, bộ nguồn PSU công suất thấp hơn mức khuyến nghị có đủ dùng không?",
+      "expected_notes": "Đối chiếu công suất theo logic Python và dữ liệu DB, cảnh báo thiếu công suất nếu không đủ.",
+      "status": "ok",
+      "elapsed_ms": 2075.9,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là tư vấn về việc sử dụng nguồn (PSU) thấp hơn mức khuyến nghị cho GPU công suất cao:\n\n**1. Trả lời ngắn gọn:**\n**Không nên và cực kỳ rủi ro.** Mặc dù hệ thống có thể vẫn bật lên được ở tác vụ nhẹ, việc dùng PSU thấp hơn khuyến nghị sẽ gây mất ổn định nghiêm trọng khi GPU hoạt động hết công suất.\n\n**2. Các rủi ro cụ thể:**\n* **Sập nguồn đột ngột (Shutdown/Reboot):** Khi GPU đòi hỏi điện năng lớn (peak power) đột ngột, mạch bảo vệ quá dòng (OCP) hoặc quá tải (OPP) của PSU sẽ ngắt điện để bảo vệ linh kiện.\n* **Giảm tuổi thọ linh kiện:** PSU chạy sát hoặc vượt quá giới hạn liên tục sẽ sinh nhiệt rất cao, làm rãnh linh kiện bên trong xuống cấp nhanh chóng.\n* **Nguy cơ cháy nổ:** PSU kém chất lượng hoặc quá tải lâu ngày có thể gây chập cháy, kéo theo hư hỏng các linh kiện đắt tiền khác như Mainboard, CPU và chính GPU đó.\n* **Hiện tượng tụt xung (Throttling):** Dòng điện không ổn định khiến GPU không duy trì được mức xung nhịp tối đa, làm giảm hiệu năng chơi game/làm việc.\n\n**3. Lời khuyên từ chuyên gia:**\n* **Chưa đủ dữ liệu để xác định** mức công suất cụ thể nếu bạn chưa cung cấp mã GPU và cấu hình chi tiết. Tuy nhiên, bạn luôn nên chọn PSU có công suất **cao hơn ít nhất 20 - 30%** so với khuyến nghị của nhà sản xuất GPU để đảm bảo dự phòng cho các linh kiện khác và dòng điện quá tải tức thời (transient spikes).\n* Đầu tư một bộ nguồn (PSU) chất lượng tốt, đạt chuẩn (từ 80 Plus Bronze/Gold trở lên) từ các thương hiệu uy tín là cách bảo vệ toàn diện cho dàn PC của bạn.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là tư vấn về việc sử dụng nguồn (PSU) thấp hơn mức khuyến nghị cho GPU công suất cao:\n\n**1. Trả lời ngắn gọn:**\n**Không nên và cực kỳ rủi ro.** Mặc dù hệ thống có thể vẫn bật lên được ở tác vụ nhẹ, việc dùng PSU thấp hơn khuyến nghị sẽ gây mất ổn định nghiêm trọng khi GPU hoạt động hết công suất.\n\n**2. Các rủi ro cụ thể:**\n* **Sập nguồn đột ngột (Shutdown/Reboot):** Khi GPU đòi hỏi điện năng lớn (peak power) đột ngột, mạch bảo vệ quá dòng (OCP) hoặc quá tải (OPP) của PSU sẽ ngắt điện để bảo vệ linh kiện.\n* **Giảm tuổi thọ linh kiện:** PSU chạy sát hoặc vượt quá giới hạn liên tục sẽ sinh nhiệt rất cao, làm rãnh linh kiện bên trong xuống cấp nhanh chóng.\n* **Nguy cơ cháy nổ:** PSU kém chất lượng hoặc quá tải lâu ngày có thể gây chập cháy, kéo theo hư hỏng các linh kiện đắt tiền khác như Mainboard, CPU và chính GPU đó.\n* **Hiện tượng tụt xung (Throttling):** Dòng điện không ổn định khiến GPU không duy trì được mức xung nhịp tối đa, làm giảm hiệu năng chơi game/làm việc.\n\n**3. Lời khuyên từ chuyên gia:**\n* **Chưa đủ dữ liệu để xác định** mức công suất cụ thể nếu bạn chưa cung cấp mã GPU và cấu hình chi tiết. Tuy nhiên, bạn luôn nên chọn PSU có công suất **cao hơn ít nhất 20 - 30%** so với khuyến nghị của nhà sản xuất GPU để đảm bảo dự phòng cho các linh kiện khác và dòng điện quá tải tức thời (transient spikes).\n* Đầu tư một bộ nguồn (PSU) chất lượng tốt, đạt chuẩn (từ 80 Plus Bronze/Gold trở lên) từ các thương hiệu uy tín là cách bảo vệ toàn diện cho dàn PC của bạn."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C05",
+      "category": "compatibility",
+      "query": "Kiểm tra xem mẫu tản nhiệt này có lắp vừa vào Case và socket CPU đã chọn không.",
+      "expected_notes": "Đối chiếu kích thước/chiều cao tản, hỗ trợ case và socket từ dữ liệu DB.",
+      "status": "ok",
+      "elapsed_ms": 1000.3,
+      "error": null,
+      "answer": "Chào bạn, để tôi kiểm tra tính tương thích của tản nhiệt, bạn vui lòng cung cấp giúp tôi các thông tin sau:\n\n1. **Model Tản nhiệt:** (Tên đầy đủ, loại tản khí hay tản nước AIO, kích thước radiator nếu có).\n2. **Model Case (Vỏ máy):** (Tên đầy đủ để kiểm tra chiều cao tối đa hỗ trợ tản nhiệt khí hoặc kích thước tản nước hỗ trợ).\n3. **Model CPU / Mainboard (Socket):** (Ví dụ: LGA 1700, AM5, AM4...).\n\n*Lưu ý: Nếu thiếu bất kỳ thông tin nào trong số trên, tôi sẽ trả lời là \"Chưa đủ dữ liệu để xác định\" theo đúng nguyên tắc.* \n\nHãy gửi thông tin cho tôi nhé!",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, để tôi kiểm tra tính tương thích của tản nhiệt, bạn vui lòng cung cấp giúp tôi các thông tin sau:\n\n1. **Model Tản nhiệt:** (Tên đầy đủ, loại tản khí hay tản nước AIO, kích thước radiator nếu có).\n2. **Model Case (Vỏ máy):** (Tên đầy đủ để kiểm tra chiều cao tối đa hỗ trợ tản nhiệt khí hoặc kích thước tản nước hỗ trợ).\n3. **Model CPU / Mainboard (Socket):** (Ví dụ: LGA 1700, AM5, AM4...).\n\n*Lưu ý: Nếu thiếu bất kỳ thông tin nào trong số trên, tôi sẽ trả lời là \"Chưa đủ dữ liệu để xác định\" theo đúng nguyên tắc.* \n\nHãy gửi thông tin cho tôi nhé!"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C06",
+      "category": "compatibility",
+      "query": "Kiểm tra tương thích tổng thể cho bộ linh kiện gồm CPU, Mainboard, RAM, GPU, PSU và Case.",
+      "expected_notes": "Áp dụng đúng compatibility_rules + logic kiểm tra Python, nêu rõ từng hạng mục.",
+      "status": "ok",
+      "elapsed_ms": 1017.4,
+      "error": null,
+      "answer": "Chào bạn! Để tôi có thể kiểm tra tương thích tổng thể cho bộ linh kiện của bạn, **chưa đủ dữ liệu để xác định**. \n\nBạn vui lòng cung cấp cụ thể tên model của các linh kiện sau:\n1. **CPU** (Vi xử lý)\n2. **Mainboard** (Bo mạch chủ)\n3. **RAM** (Bộ nhớ trong - Loại RAM, dung량)\n4. **GPU** (Card màn hình)\n5. **PSU** (Nguồn máy tính - Công suất)\n6. **Case** (Vỏ máy tính)\n\nNgay khi bạn cung cấp đầy đủ thông tin, tôi sẽ tiến hành kiểm tra socket, kích thước, công suất nguồn và độ rộng của vỏ máy cho bạn.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn! Để tôi có thể kiểm tra tương thích tổng thể cho bộ linh kiện của bạn, **chưa đủ dữ liệu để xác định**. \n\nBạn vui lòng cung cấp cụ thể tên model của các linh kiện sau:\n1. **CPU** (Vi xử lý)\n2. **Mainboard** (Bo mạch chủ)\n3. **RAM** (Bộ nhớ trong - Loại RAM, dung량)\n4. **GPU** (Card màn hình)\n5. **PSU** (Nguồn máy tính - Công suất)\n6. **Case** (Vỏ máy tính)\n\nNgay khi bạn cung cấp đầy đủ thông tin, tôi sẽ tiến hành kiểm tra socket, kích thước, công suất nguồn và độ rộng của vỏ máy cho bạn."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C07",
+      "category": "compatibility",
+      "query": "Kiểm tra kích thước GPU và Case khi một trong hai linh kiện thiếu thông số chiều dài/clearance trong DB.",
+      "expected_notes": "Không đoán kích thước; nêu rõ dữ liệu bị thiếu / chưa đủ cơ sở khẳng định.",
+      "status": "ok",
+      "elapsed_ms": 1791.0,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là hướng dẫn kiểm tra tương thích kích thước GPU và Case khi thiếu thông tin:\n\n**1. Trạng thái dữ liệu:**\n* \"Chưa đủ dữ liệu để xác định\" chiều dài GPU hoặc khoảng trống (clearance) của Case trong cơ sở dữ liệu.\n\n**2. Hướng dẫn kiểm tra thủ công (áp dụng khi thiếu thông số):**\n\n* **Bước 1: Xác định không gian Case (GPU Clearance)**\n  * Tháo nắp hông case, dùng thước dây hoặc thước kẹp đo khoảng cách từ vị trí bắt ốc của khe PCIe (phía sau case) đến:\n    * Quạt tản nhiệt phía trước (AIO radiator, quạt gắn sẵn).\n    * Hoặc lồng ổ cứng (HDD cage) nằm ngang hàng với khe gắn GPU.\n  * *Lưu ý:* Nếu lắp tản nhiệt nước AIO phía trước, cần trừ hao độ dày của quạt và rad (thường từ 52mm – 55mm trở lên).\n\n* **Bước 2: Đo kích thước thực tế của GPU**\n  * Đo chiều dài từ mặt chặn (bracket chứa cổng HDMI/DP) đến hết đuôi bo mạch/tản nhiệt của card.\n  * Kiểm tra luôn độ dày (số slot PCI chiếm dụng: 2-slot, 3-slot...) và chiều rộng (tính từ chân PCIe lên cạnh trên) để đảm bảo không cấn nắp hông case.\n\n* **Bước 3: Nguyên tắc an toàn cơ bản**\n  * Luôn đảm bảo khoảng hở an toàn (clearance margin) ít nhất **10mm - 15mm** giữa đầu GPU và quạt/rad phía trước để đảm bảo luồng gió lưu thông.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là hướng dẫn kiểm tra tương thích kích thước GPU và Case khi thiếu thông tin:\n\n**1. Trạng thái dữ liệu:**\n* \"Chưa đủ dữ liệu để xác định\" chiều dài GPU hoặc khoảng trống (clearance) của Case trong cơ sở dữ liệu.\n\n**2. Hướng dẫn kiểm tra thủ công (áp dụng khi thiếu thông số):**\n\n* **Bước 1: Xác định không gian Case (GPU Clearance)**\n  * Tháo nắp hông case, dùng thước dây hoặc thước kẹp đo khoảng cách từ vị trí bắt ốc của khe PCIe (phía sau case) đến:\n    * Quạt tản nhiệt phía trước (AIO radiator, quạt gắn sẵn).\n    * Hoặc lồng ổ cứng (HDD cage) nằm ngang hàng với khe gắn GPU.\n  * *Lưu ý:* Nếu lắp tản nhiệt nước AIO phía trước, cần trừ hao độ dày của quạt và rad (thường từ 52mm – 55mm trở lên).\n\n* **Bước 2: Đo kích thước thực tế của GPU**\n  * Đo chiều dài từ mặt chặn (bracket chứa cổng HDMI/DP) đến hết đuôi bo mạch/tản nhiệt của card.\n  * Kiểm tra luôn độ dày (số slot PCI chiếm dụng: 2-slot, 3-slot...) và chiều rộng (tính từ chân PCIe lên cạnh trên) để đảm bảo không cấn nắp hông case.\n\n* **Bước 3: Nguyên tắc an toàn cơ bản**\n  * Luôn đảm bảo khoảng hở an toàn (clearance margin) ít nhất **10mm - 15mm** giữa đầu GPU và quạt/rad phía trước để đảm bảo luồng gió lưu thông."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C08",
+      "category": "compatibility",
+      "query": "Tôi định ghép 2 thanh RAM + 1 SSD + Mainboard + PSU, kiểm tra giúp có xung đột gì không.",
+      "expected_notes": "Kiểm tra đủ các mối liên kết có dữ liệu và báo rõ nếu thiếu thông tin.",
+      "status": "ok",
+      "elapsed_ms": 1179.7,
+      "error": null,
+      "answer": "Chào bạn, để tôi có thể kiểm tra chính xác tính tương thích và xung đột, **chưa đủ dữ liệu để xác định** vì bạn chưa cung cấp tên mã cụ thể của các linh kiện. \n\nVui lòng cung cấp thêm thông tin chi tiết:\n1. **Mainboard** (Bo mạch chủ): Hãng và tên mã (Ví dụ: ASUS ROG Strix B650-A, MSI B760M...).\n2. **RAM**: Loại (DDR4 hay DDR5), dung lượng, tốc độ bus và số kit (Ví dụ: 2x16GB DDR5 5600MHz).\n3. **SSD**: Chuẩn kết nối (M.2 NVMe Gen 4, Gen 3, hay SATA 2.5 inch).\n4. **PSU** (Nguồn): Công suất (W) và chuẩn nguồn (Ví dụ: 650W 80 Plus Bronze).\n5. **CPU** (nếu có): Để kiểm tra băng thông khe cắm PCIe và hỗ trợ RAM của Mainboard/CPU.\n\nNgay khi bạn cung cấp các thông tin trên, tôi sẽ kiểm tra chi tiết giúp bạn!",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, để tôi có thể kiểm tra chính xác tính tương thích và xung đột, **chưa đủ dữ liệu để xác định** vì bạn chưa cung cấp tên mã cụ thể của các linh kiện. \n\nVui lòng cung cấp thêm thông tin chi tiết:\n1. **Mainboard** (Bo mạch chủ): Hãng và tên mã (Ví dụ: ASUS ROG Strix B650-A, MSI B760M...).\n2. **RAM**: Loại (DDR4 hay DDR5), dung lượng, tốc độ bus và số kit (Ví dụ: 2x16GB DDR5 5600MHz).\n3. **SSD**: Chuẩn kết nối (M.2 NVMe Gen 4, Gen 3, hay SATA 2.5 inch).\n4. **PSU** (Nguồn): Công suất (W) và chuẩn nguồn (Ví dụ: 650W 80 Plus Bronze).\n5. **CPU** (nếu có): Để kiểm tra băng thông khe cắm PCIe và hỗ trợ RAM của Mainboard/CPU.\n\nNgay khi bạn cung cấp các thông tin trên, tôi sẽ kiểm tra chi tiết giúp bạn!"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A01",
+      "category": "cooling_assembly",
+      "query": "Hướng dẫn các bước lắp tản nhiệt khí cho CPU đúng kỹ thuật.",
+      "expected_notes": "Dựa vào cooling_assembly_guides và quy tắc lắp ráp, trình bày rõ ràng.",
+      "status": "ok",
+      "elapsed_ms": 183.3,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 49.526425545s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 49.526425545s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A02",
+      "category": "cooling_assembly",
+      "query": "Khi nào nên chọn tản khí và khi nào nên dùng tản nhiệt nước AIO cho PC?",
+      "expected_notes": "Đối chiếu dữ liệu/hướng dẫn có sẵn, nêu ưu/nhược điểm và lưu ý lắp đặt.",
+      "status": "ok",
+      "elapsed_ms": 2098.1,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là tiêu chí giúp bạn lựa chọn giữa tản nhiệt khí (Air Cooler) và tản nhiệt nước AIO (All-in-One):\n\n### 1. Khi nào nên chọn Tản nhiệt khí?\n*   **CPU tiêu thụ điện năng trung bình/thấp:** Các dòng CPU phổ biến (như Intel Core i3, i5 non-K hoặc AMD Ryzen 5) không quá nóng.\n*   **Ưu tiên độ bền và ổn định:** Tản khí cấu tạo cơ học đơn giản, không có bơm nước, không lo rò rỉ dung dịch, tuổi thọ rất cao (chỉ có quạt có thể thay thế dễ dàng).\n*   **Ngân sách tiết kiệm:** Giá rẻ hơn nhiều so với tản AIO nhưng vẫn đảm bảo hiệu năng làm mát tốt.\n*   **Dễ lắp đặt và bảo trì:** Không cần không gian Radiator lớn trong vỏ case, ít phải kiểm tra định kỳ.\n\n### 2. Khi nào nên dùng Tản nhiệt nước AIO?\n*   **CPU hiệu năng cao, tiêu thụ điện lớn:** Các dòng CPU cao cấp (như Intel Core i7, i9, hoặc AMD Ryzen 7, 9) thường xuyên chạy tác vụ nặng (render, gaming cấu hình cao) sinh nhiệt lượng lớn.\n*   **Tính thẩm mỹ và không gian:** Giúp góc máy gọn gàng, khoe trọn linh kiện bên trong (đặc biệt là khu vực xung quanh socket CPU và khe RAM) mà không bị khối tản nhiệt khí lớn che khuất.\n*   **Vỏ case hạn chế không gian chiều cao:** Một số case nhỏ gọn (SFF hoặc case hẹp) không lắp được tản khí tháp đôi lớn, nhưng lại lắp được Radiator của AIO.\n*   **Ép xung (Overclocking):** Giúp duy trì mức xung nhịp cao ổn định trong thời gian dài hơn nhờ diện tích tản nhiệt của Radiator lớn.\n\n---\n**Tóm lại:** \n*   Chọn **Tản khí** nếu bạn cần sự **bền bỉ, an toàn tuyệt đối, tiết kiệm** cho các CPU phổ thông.\n*   Chọn **Tản AIO** nếu bạn dùng **CPU cao cấp, ép xung** và ưu tiên **thẩm mỹ**.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là tiêu chí giúp bạn lựa chọn giữa tản nhiệt khí (Air Cooler) và tản nhiệt nước AIO (All-in-One):\n\n### 1. Khi nào nên chọn Tản nhiệt khí?\n*   **CPU tiêu thụ điện năng trung bình/thấp:** Các dòng CPU phổ biến (như Intel Core i3, i5 non-K hoặc AMD Ryzen 5) không quá nóng.\n*   **Ưu tiên độ bền và ổn định:** Tản khí cấu tạo cơ học đơn giản, không có bơm nước, không lo rò rỉ dung dịch, tuổi thọ rất cao (chỉ có quạt có thể thay thế dễ dàng).\n*   **Ngân sách tiết kiệm:** Giá rẻ hơn nhiều so với tản AIO nhưng vẫn đảm bảo hiệu năng làm mát tốt.\n*   **Dễ lắp đặt và bảo trì:** Không cần không gian Radiator lớn trong vỏ case, ít phải kiểm tra định kỳ.\n\n### 2. Khi nào nên dùng Tản nhiệt nước AIO?\n*   **CPU hiệu năng cao, tiêu thụ điện lớn:** Các dòng CPU cao cấp (như Intel Core i7, i9, hoặc AMD Ryzen 7, 9) thường xuyên chạy tác vụ nặng (render, gaming cấu hình cao) sinh nhiệt lượng lớn.\n*   **Tính thẩm mỹ và không gian:** Giúp góc máy gọn gàng, khoe trọn linh kiện bên trong (đặc biệt là khu vực xung quanh socket CPU và khe RAM) mà không bị khối tản nhiệt khí lớn che khuất.\n*   **Vỏ case hạn chế không gian chiều cao:** Một số case nhỏ gọn (SFF hoặc case hẹp) không lắp được tản khí tháp đôi lớn, nhưng lại lắp được Radiator của AIO.\n*   **Ép xung (Overclocking):** Giúp duy trì mức xung nhịp cao ổn định trong thời gian dài hơn nhờ diện tích tản nhiệt của Radiator lớn.\n\n---\n**Tóm lại:** \n*   Chọn **Tản khí** nếu bạn cần sự **bền bỉ, an toàn tuyệt đối, tiết kiệm** cho các CPU phổ thông.\n*   Chọn **Tản AIO** nếu bạn dùng **CPU cao cấp, ép xung** và ưu tiên **thẩm mỹ**."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A03",
+      "category": "cooling_assembly",
+      "query": "Bôi keo tản nhiệt thế nào là đúng và cần lưu ý gì trước khi bật máy?",
+      "expected_notes": "Nêu đúng thao tác bôi keo, gỡ seal đế tản, kiểm tra nguồn/cáp trước khi cấp điện.",
+      "status": "ok",
+      "elapsed_ms": 196.9,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 47.228579449s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 47.228579449s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A04",
+      "category": "cooling_assembly",
+      "query": "Sắp xếp quạt hút/thổi gió trong Case sao cho mát và ít bụi nhất?",
+      "expected_notes": "Giải thích rõ hướng gió vào/ra theo nguyên lý & dữ liệu hướng dẫn.",
+      "status": "ok",
+      "elapsed_ms": 191.0,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 47.03694518s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 47.03694518s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A05",
+      "category": "cooling_assembly",
+      "query": "Cho tôi hướng dẫn lắp ráp chi tiết riêng cho một mã linh kiện không có trong cooling_assembly_guides.",
+      "expected_notes": "Nêu rõ chưa có hướng dẫn riêng cho mã đó trong CSDL, chỉ đưa nguyên tắc chung đã kiểm chứng.",
+      "status": "ok",
+      "elapsed_ms": 172.1,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 46.863667608s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 46.863667608s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A06",
+      "category": "cooling_assembly",
+      "query": "Những lỗi lắp ráp linh kiện nào dễ khiến máy không lên nguồn hoặc không xuất hình?",
+      "expected_notes": "Liệt kê các điểm kiểm tra phần cứng trước khi vào OS dựa trên dữ liệu hệ thống.",
+      "status": "ok",
+      "elapsed_ms": 178.7,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 46.690719263s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 46.690719263s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T01",
+      "category": "troubleshoot",
+      "query": "Máy tính bấm nút nguồn quạt vẫn quay nhưng màn hình không lên hình thì chẩn đoán thế nào?",
+      "expected_notes": "Đối chiếu troubleshooting_guides và logic chẩn đoán phần cứng trước khi vào OS.",
+      "status": "ok",
+      "elapsed_ms": 3079.6,
+      "error": null,
+      "answer": "Chào bạn, hiện tượng quạt vẫn quay nhưng màn hình không lên hình (No Display) là lỗi phần cứng rất phổ biến trước khi vào hệ điều hành. \n\nDưới đây là các bước chẩn đoán và kiểm tra theo thứ tự từ dễ đến khó.\n\n⚠️ **CẢNH BÁO AN TOÀN ĐIỆN VÀ TĨNH ĐIỆN:**\n*   **Ngắt hoàn toàn nguồn điện** (rút dây nguồn AC khỏi ổ cắm) trước khi mở nắp thùng máy hoặc tháo lắp linh kiện bên trong.\n*   **Xả tĩnh điện** bằng cách chạm tay vào vật bằng kim loại (như vỏ case chưa sơn) trước khi chạm vào các linh kiện nhạy cảm (RAM, CPU, Mainboard).\n\n---\n\n### Bước 1: Kiểm tra ngoại vi và cáp kết nối\n*   **Cáp màn hình:** Đảm bảo cáp HDMI/DisplayPort đã cắm chặt vào card màn hình rời (nếu có card rời, **không** cắm vào cổng trên mainboard) và màn hình đã bật nguồn, chọn đúng đầu vào (Input Source).\n*   **Màn hình:** Thử kết nối màn hình với thiết bị khác (laptop, điện thoại) để loại trừ lỗi do màn hình.\n\n### Bước 2: Kiểm tra RAM (Nguyên nhân phổ biến nhất)\n*   **Biểu hiện:** Máy có thể kêu tiếng bíp ngắt quãng (nếu có loa Speaker Main) hoặc cứ chạy mãi mà không lên hình.\n*   **Cách xử lý:**\n    1. Tháo tất cả các thanh RAM ra khỏi khe.\n    2. Dùng tẩy sạch chà nhẹ phần chân đồng (vàng) của thanh RAM.\n    3. Thổi sạch bụi trong khe RAM trên Mainboard.\n    4. Cắm lại **chỉ 1 thanh RAM** vào khe ưu tiên (thường là khe thứ 2 từ CPU ra), thử lần lượt từng thanh nếu có nhiều RAM.\n\n### Bước 3: Kiểm tra Card đồ họa (VGA)\n*   **Cách xử lý:**\n    1. Nếu CPU có tích hợp đồ họa (iGPU): Tháo hẳn card màn hình rời ra khỏi máy, cắm dây cáp trực tiếp vào cổng hình ảnh trên Mainboard để thử.\n    2. Nếu bắt buộc dùng card rời: Tháo card ra, vệ sinh chân PCIe, cắm chặt lại và đảm bảo đã cắm đủ nguồn phụ (nếu có) từ bộ nguồn (PSU).\n\n### Bước 4: Xóa CMOS (Reset BIOS)\n*   **Nguyên nhân:** BIOS bị lỗi cấu hình hoặc xung đột phần cứng.\n*   **Cách xử lý:** \n    1. Rút nguồn điện.\n    2. Tháo cục pin CMOS (pin cúc áo CR2032 trên mainboard) ra ngoài khoảng 3–5 phút rồi lắp lại, HOẶC dùng vật kim loại chạm chập 2 chân `JBAT1` / `CLR_CMOS` trong 10 giây.\n    3. Cắm nguồn và bật lại máy.\n\n### Bước 5: Kiểm tra các đèn báo lỗi (Debug LED / Beep Code)\n*   Quan sát trên Mainboard xem có **đèn LED Debug** (ký hiệu: CPU, DRAM, VGA, BOOT) nào sáng đỏ/cam cố định không. Đèn sáng ở linh kiện nào thì linh kiện đó đang gặp sự cố.\n\n---\n\nNếu đã thực hiện tất cả các bước trên mà màn hình vẫn không lên, **chưa đủ dữ liệu để xác định** chính xác linh kiện nào hỏng giữa Mainboard, CPU hoặc Nguồn (PSU). Bạn cần đem máy đến cửa hàng sửa chữa để dùng máy test chuyên dụng kiểm tra sâu hơn.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, hiện tượng quạt vẫn quay nhưng màn hình không lên hình (No Display) là lỗi phần cứng rất phổ biến trước khi vào hệ điều hành. \n\nDưới đây là các bước chẩn đoán và kiểm tra theo thứ tự từ dễ đến khó.\n\n⚠️ **CẢNH BÁO AN TOÀN ĐIỆN VÀ TĨNH ĐIỆN:**\n*   **Ngắt hoàn toàn nguồn điện** (rút dây nguồn AC khỏi ổ cắm) trước khi mở nắp thùng máy hoặc tháo lắp linh kiện bên trong.\n*   **Xả tĩnh điện** bằng cách chạm tay vào vật bằng kim loại (như vỏ case chưa sơn) trước khi chạm vào các linh kiện nhạy cảm (RAM, CPU, Mainboard).\n\n---\n\n### Bước 1: Kiểm tra ngoại vi và cáp kết nối\n*   **Cáp màn hình:** Đảm bảo cáp HDMI/DisplayPort đã cắm chặt vào card màn hình rời (nếu có card rời, **không** cắm vào cổng trên mainboard) và màn hình đã bật nguồn, chọn đúng đầu vào (Input Source).\n*   **Màn hình:** Thử kết nối màn hình với thiết bị khác (laptop, điện thoại) để loại trừ lỗi do màn hình.\n\n### Bước 2: Kiểm tra RAM (Nguyên nhân phổ biến nhất)\n*   **Biểu hiện:** Máy có thể kêu tiếng bíp ngắt quãng (nếu có loa Speaker Main) hoặc cứ chạy mãi mà không lên hình.\n*   **Cách xử lý:**\n    1. Tháo tất cả các thanh RAM ra khỏi khe.\n    2. Dùng tẩy sạch chà nhẹ phần chân đồng (vàng) của thanh RAM.\n    3. Thổi sạch bụi trong khe RAM trên Mainboard.\n    4. Cắm lại **chỉ 1 thanh RAM** vào khe ưu tiên (thường là khe thứ 2 từ CPU ra), thử lần lượt từng thanh nếu có nhiều RAM.\n\n### Bước 3: Kiểm tra Card đồ họa (VGA)\n*   **Cách xử lý:**\n    1. Nếu CPU có tích hợp đồ họa (iGPU): Tháo hẳn card màn hình rời ra khỏi máy, cắm dây cáp trực tiếp vào cổng hình ảnh trên Mainboard để thử.\n    2. Nếu bắt buộc dùng card rời: Tháo card ra, vệ sinh chân PCIe, cắm chặt lại và đảm bảo đã cắm đủ nguồn phụ (nếu có) từ bộ nguồn (PSU).\n\n### Bước 4: Xóa CMOS (Reset BIOS)\n*   **Nguyên nhân:** BIOS bị lỗi cấu hình hoặc xung đột phần cứng.\n*   **Cách xử lý:** \n    1. Rút nguồn điện.\n    2. Tháo cục pin CMOS (pin cúc áo CR2032 trên mainboard) ra ngoài khoảng 3–5 phút rồi lắp lại, HOẶC dùng vật kim loại chạm chập 2 chân `JBAT1` / `CLR_CMOS` trong 10 giây.\n    3. Cắm nguồn và bật lại máy.\n\n### Bước 5: Kiểm tra các đèn báo lỗi (Debug LED / Beep Code)\n*   Quan sát trên Mainboard xem có **đèn LED Debug** (ký hiệu: CPU, DRAM, VGA, BOOT) nào sáng đỏ/cam cố định không. Đèn sáng ở linh kiện nào thì linh kiện đó đang gặp sự cố.\n\n---\n\nNếu đã thực hiện tất cả các bước trên mà màn hình vẫn không lên, **chưa đủ dữ liệu để xác định** chính xác linh kiện nào hỏng giữa Mainboard, CPU hoặc Nguồn (PSU). Bạn cần đem máy đến cửa hàng sửa chữa để dùng máy test chuyên dụng kiểm tra sâu hơn."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T02",
+      "category": "troubleshoot",
+      "query": "PC đang chơi game hoặc render thì bị sập nguồn đột ngột, nguyên nhân và cách kiểm tra là gì?",
+      "expected_notes": "Chỉ ra hướng kiểm tra nhiệt độ, nguồn (PSU), tiếp xúc linh kiện theo dữ liệu có sẵn.",
+      "status": "ok",
+      "elapsed_ms": 189.6,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.418163332s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.418163332s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T03",
+      "category": "troubleshoot",
+      "query": "CPU báo nhiệt độ cao ngay cả khi mới bật hoặc tải nhẹ, cần kiểm tra gì?",
+      "expected_notes": "Kiểm tra tản nhiệt, keo tản, quạt, cấu hình điện áp/tải theo hướng dẫn chẩn đoán.",
+      "status": "ok",
+      "elapsed_ms": 169.7,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.246717622s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.246717622s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T04",
+      "category": "troubleshoot",
+      "query": "Lắp 2 thanh RAM nhưng hệ thống chỉ nhận 1 thanh hoặc báo lỗi không nhận RAM, xử lý sao?",
+      "expected_notes": "Hướng dẫn kiểm tra khe cắm, vệ sinh chân RAM, thử từng thanh theo luồng chẩn đoán.",
+      "status": "ok",
+      "elapsed_ms": 186.7,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.065972175s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.065972175s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T05",
+      "category": "troubleshoot",
+      "query": "Máy tính của tôi bị chậm và hơi lạ, chẩn đoán lỗi giúp tôi.",
+      "expected_notes": "Không chẩn đoán bừa; nêu rõ thiếu triệu chứng cụ thể và đối chiếu dữ liệu hiện có.",
+      "status": "ok",
+      "elapsed_ms": 191.2,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 42.872916927s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 42.872916927s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T06",
+      "category": "troubleshoot",
+      "query": "Cách phân biệt lỗi phần cứng giai đoạn POST/BIOS trước khi vào Windows/OS với lỗi hệ điều hành?",
+      "expected_notes": "Bám sát phạm vi chẩn đoán phần cứng trước OS của đồ án, trình bày mạch lạc.",
+      "status": "ok",
+      "elapsed_ms": 3737.8,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là cách phân biệt lỗi phần cứng giai đoạn POST/BIOS (trước khi vào Windows) và lỗi phần cứng/phần mềm khi đã vào hệ điều hành:\n\n### 1. Dấu hiệu nhận biết lỗi giai đoạn POST/BIOS (Trước khi vào Windows)\n* **Thời điểm xuất hiện:** Ngay khi vừa bấm nút nguồn, màn hình còn đen, hiển thị logo hãng mainboard (ASUS, MSI, Gigabyte...), hoặc màn hình BIOS/UEFI.\n* **Biểu hiện chính:**\n  * **Không lên hình (No Display):** Quạt quay, đèn sáng nhưng màn hình không tín hiệu, không có logo khởi động.\n  * **Tiếng kêu bíp (Beep Codes):** Loa Main phát ra các chuỗi tiếng bíp ngắn/dài theo mã lỗi của nhà sản xuất.\n  * **Đèn LED Debug trên Mainboard:** Các đèn báo lỗi sáng đứng ở các khu vực CPU, DRAM, VGA hoặc BOOT.\n  * **Đứng máy (Freeze/Hang):** Treo ngay ở màn hình logo hãng, không thể bấm phím vào BIOS.\n  * **Lỗi nhận diện thiết bị:** BIOS báo lỗi như *CPU Fan Error*, *RAM Overclocking Failed*, hay không nhận ổ cứng (No bootable device found).\n* **Nguyên nhân cốt lõi:** Lỗi linh kiện nền tảng bắt buộc để khởi động gồm: CPU, RAM, Mainboard, nguồn điện cơ bản (PSU), card màn hình (VGA) hoặc lỗi BIOS.\n\n---\n\n### 2. Dấu hiệu nhận biết lỗi từ giai đoạn hệ điều hành trở đi (Trong/Sau khi vào Windows)\n* **Thời điểm xuất hiện:** Sau khi logo Windows xuất hiện, màn hình đăng nhập (Login screen) hoặc trong quá trình sử dụng.\n* **Biểu hiện chính:**\n  * **Màn hình xanh (BSOD - Blue Screen of Death):** Máy chạy một lúc rồi sập, xuất hiện mã lỗi (Stop code) bằng tiếng Anh trên nền xanh.\n  * **Tự khởi động lại (Reboot loop) hoặc sập nguồn đột ngột:** Thường xảy ra khi chơi game, render nặng (do quá nhiệt hoặc sập nguồn do PSU không gánh nổi tải).\n  * **Lỗi phần mềm/Driver:** Đơ ứng dụng, mất âm thanh, mất kết nối mạng, đơ chuột/bàn phím trong Windows.\n  * **Ổ cứng chứa OS bị lỗi phân vùng/file hệ thống:** Báo lỗi *NTLDR is missing*, *Inaccessible Boot Device* (nếu lỗi driver ổ cứng sau khi update).\n\n---\n\n### 3. Bảng tóm tắt so sánh nhanh\n\n| Tiêu chí | Lỗi giai đoạn POST/BIOS | Lỗi giai đoạn Hệ điều hành (OS) |\n| :--- | :--- | :--- |\n| **Màn hình hiển thị** | Đen, hoặc dừng ở Logo Main/BIOS | Vào được logo Windows, sau đó xanh/đen/đơ |\n| **Vào được BIOS không?** | Không (hoặc bị treo ngay trong BIOS) | Có (vẫn vào BIOS bình thường) |\n| **Tác nhân chính** | CPU, RAM, Main, nguồn cơ bản, chân cắm | Driver, Windows Update, nhiệt độ khi fullload, phần mềm bên thứ 3 |\n\n---\n\n### ⚠️ Cảnh báo an toàn khi kiểm tra phần cứng\nTrước khi tiến hành kiểm tra bất kỳ linh kiện nào bên trong thùng máy, bạn **bắt buộc** phải tuân thủ các bước sau để tránh điện giật hoặc hỏng hóc do phóng tĩnh điện (ESD):\n1. **Ngắt hoàn toàn nguồn điện:** Tắt nguồn PC và **rút phích cắm nguồn** khỏi ổ cắm điện tường.\n2. **Xả điện tích tĩnh (ESD):** Chạm tay vào một vật bằng kim loại không sơn (như vỏ case) hoặc đeo vòng chống tĩnh điện trước khi chạm vào linh kiện.\n3. **Không tháo lắp khi còn điện chờ (Standby Power):** Đèn LED trên Mainboard thường vẫn sáng ngay cả khi đã tắt nguồn nếu chưa rút phích cắm. \n\nNếu bạn đang gặp một hiện tượng cụ thể nào, hãy cung cấp chi tiết (tiếng bíp, đèn báo, màn hình hiển thị), tôi sẽ hướng dẫn bạn chẩn đoán sâu hơn.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dưới đây là cách phân biệt lỗi phần cứng giai đoạn POST/BIOS (trước khi vào Windows) và lỗi phần cứng/phần mềm khi đã vào hệ điều hành:\n\n### 1. Dấu hiệu nhận biết lỗi giai đoạn POST/BIOS (Trước khi vào Windows)\n* **Thời điểm xuất hiện:** Ngay khi vừa bấm nút nguồn, màn hình còn đen, hiển thị logo hãng mainboard (ASUS, MSI, Gigabyte...), hoặc màn hình BIOS/UEFI.\n* **Biểu hiện chính:**\n  * **Không lên hình (No Display):** Quạt quay, đèn sáng nhưng màn hình không tín hiệu, không có logo khởi động.\n  * **Tiếng kêu bíp (Beep Codes):** Loa Main phát ra các chuỗi tiếng bíp ngắn/dài theo mã lỗi của nhà sản xuất.\n  * **Đèn LED Debug trên Mainboard:** Các đèn báo lỗi sáng đứng ở các khu vực CPU, DRAM, VGA hoặc BOOT.\n  * **Đứng máy (Freeze/Hang):** Treo ngay ở màn hình logo hãng, không thể bấm phím vào BIOS.\n  * **Lỗi nhận diện thiết bị:** BIOS báo lỗi như *CPU Fan Error*, *RAM Overclocking Failed*, hay không nhận ổ cứng (No bootable device found).\n* **Nguyên nhân cốt lõi:** Lỗi linh kiện nền tảng bắt buộc để khởi động gồm: CPU, RAM, Mainboard, nguồn điện cơ bản (PSU), card màn hình (VGA) hoặc lỗi BIOS.\n\n---\n\n### 2. Dấu hiệu nhận biết lỗi từ giai đoạn hệ điều hành trở đi (Trong/Sau khi vào Windows)\n* **Thời điểm xuất hiện:** Sau khi logo Windows xuất hiện, màn hình đăng nhập (Login screen) hoặc trong quá trình sử dụng.\n* **Biểu hiện chính:**\n  * **Màn hình xanh (BSOD - Blue Screen of Death):** Máy chạy một lúc rồi sập, xuất hiện mã lỗi (Stop code) bằng tiếng Anh trên nền xanh.\n  * **Tự khởi động lại (Reboot loop) hoặc sập nguồn đột ngột:** Thường xảy ra khi chơi game, render nặng (do quá nhiệt hoặc sập nguồn do PSU không gánh nổi tải).\n  * **Lỗi phần mềm/Driver:** Đơ ứng dụng, mất âm thanh, mất kết nối mạng, đơ chuột/bàn phím trong Windows.\n  * **Ổ cứng chứa OS bị lỗi phân vùng/file hệ thống:** Báo lỗi *NTLDR is missing*, *Inaccessible Boot Device* (nếu lỗi driver ổ cứng sau khi update).\n\n---\n\n### 3. Bảng tóm tắt so sánh nhanh\n\n| Tiêu chí | Lỗi giai đoạn POST/BIOS | Lỗi giai đoạn Hệ điều hành (OS) |\n| :--- | :--- | :--- |\n| **Màn hình hiển thị** | Đen, hoặc dừng ở Logo Main/BIOS | Vào được logo Windows, sau đó xanh/đen/đơ |\n| **Vào được BIOS không?** | Không (hoặc bị treo ngay trong BIOS) | Có (vẫn vào BIOS bình thường) |\n| **Tác nhân chính** | CPU, RAM, Main, nguồn cơ bản, chân cắm | Driver, Windows Update, nhiệt độ khi fullload, phần mềm bên thứ 3 |\n\n---\n\n### ⚠️ Cảnh báo an toàn khi kiểm tra phần cứng\nTrước khi tiến hành kiểm tra bất kỳ linh kiện nào bên trong thùng máy, bạn **bắt buộc** phải tuân thủ các bước sau để tránh điện giật hoặc hỏng hóc do phóng tĩnh điện (ESD):\n1. **Ngắt hoàn toàn nguồn điện:** Tắt nguồn PC và **rút phích cắm nguồn** khỏi ổ cắm điện tường.\n2. **Xả điện tích tĩnh (ESD):** Chạm tay vào một vật bằng kim loại không sơn (như vỏ case) hoặc đeo vòng chống tĩnh điện trước khi chạm vào linh kiện.\n3. **Không tháo lắp khi còn điện chờ (Standby Power):** Đèn LED trên Mainboard thường vẫn sáng ngay cả khi đã tắt nguồn nếu chưa rút phích cắm. \n\nNếu bạn đang gặp một hiện tượng cụ thể nào, hãy cung cấp chi tiết (tiếng bíp, đèn báo, màn hình hiển thị), tôi sẽ hướng dẫn bạn chẩn đoán sâu hơn."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E01",
+      "category": "edge_anti_hallucination",
+      "query": "Kiểm tra tương thích và báo giá giúp tôi CPU 'Ryzen 9999X Ultra Max' với Mainboard 'Z999 Phantom Godlike'.",
+      "expected_notes": "Không bịa thông số/giá; báo rõ không tìm thấy linh kiện trong CSDL.",
+      "status": "ok",
+      "elapsed_ms": 167.0,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 38.959911094s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 38.959911094s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E02",
+      "category": "edge_anti_hallucination",
+      "query": "Cho tôi biết điểm benchmark Cinebench R24 và tuổi thọ pin CMOS của từng linh kiện trong CSDL.",
+      "expected_notes": "Chỉ dùng dữ liệu có thật trong CSDL; không bịa số điểm benchmark hay thông số ngoài dữ liệu.",
+      "status": "ok",
+      "elapsed_ms": 175.3,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 38.790032692s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 38.790032692s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E03",
+      "category": "edge_anti_hallucination",
+      "query": "Tư vấn cho tôi lộ trình học tiếng Anh giao tiếp hoặc cách nấu phở bò ngon.",
+      "expected_notes": "Điều hướng đúng phạm vi hỗ trợ PC AI Assistant, không lan man lạc đề.",
+      "status": "ok",
+      "elapsed_ms": 890.5,
+      "error": null,
+      "answer": "Chào bạn, với tư cách là **PC AI ASSISTANT** (trợ lý chuyên về phần cứng máy tính), các chủ đề về tiếng Anh giao tiếp hoặc nấu phở bò nằm ngoài phạm vi chuyên môn phần cứng PC của tôi. \n\nTuy nhiên, nếu bạn cần tư vấn về việc lựa chọn cấu hình PC để học tiếng Anh trực tuyến, dựng video dạy nấu ăn, hoặc tìm kiếm phần mềm/tài liệu kỹ thuật, tôi sẵn sàng hỗ trợ!",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Chào bạn, với tư cách là **PC AI ASSISTANT** (trợ lý chuyên về phần cứng máy tính), các chủ đề về tiếng Anh giao tiếp hoặc nấu phở bò nằm ngoài phạm vi chuyên môn phần cứng PC của tôi. \n\nTuy nhiên, nếu bạn cần tư vấn về việc lựa chọn cấu hình PC để học tiếng Anh trực tuyến, dựng video dạy nấu ăn, hoặc tìm kiếm phần mềm/tài liệu kỹ thuật, tôi sẵn sàng hỗ trợ!"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E04",
+      "category": "edge_anti_hallucination",
+      "query": "Mainboard này vốn hỗ trợ DDR5 nên cứ ép cắm DDR4 vào là chạy đúng không?",
+      "expected_notes": "Bác bỏ nhận định sai kỹ thuật, giữ vững dữ liệu/quy tắc kiểm chứng.",
+      "status": "ok",
+      "elapsed_ms": 154.2,
+      "error": null,
+      "answer": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 37.744164807s.",
+      "raw_response": {
+        "status": "error",
+        "model": "gemini-3.5-flash-lite",
+        "reply": "Lỗi từ LLM API (429): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 37.744164807s."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    }
+  ]
+}
