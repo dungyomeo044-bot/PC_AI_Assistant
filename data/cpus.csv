@@ -1,0 +1,6 @@
+cpu_id,name,brand,socket,cores,threads,base_clock_ghz,boost_clock_ghz,tdp_w,supported_ram_type,has_igpu,price_vnd,source_ref,collected_at
+CPU-01,Intel Core i3-12100F,Intel,LGA1700,4,8,3.3,4.3,58,"DDR4, DDR5",false,1990000,https://www.intel.com/content/www/us/en/products/sku/132223,2026-12-02
+CPU-02,Intel Core i5-12400F,Intel,LGA1700,6,12,2.5,4.4,65,"DDR4, DDR5",false,2790000,https://www.intel.com/content/www/us/en/products/sku/134587,2026-12-02
+CPU-03,Intel Core i5-13400F,Intel,LGA1700,10,16,2.5,4.6,65,"DDR4, DDR5",false,4490000,https://www.intel.com/content/www/us/en/products/sku/230501,2026-12-02
+CPU-04,AMD Ryzen 5 5600,AMD,AM4,6,12,3.5,4.4,65,DDR4,false,2590000,https://www.amd.com/en/products/cpu/amd-ryzen-5-5600,2026-12-02
+CPU-05,AMD Ryzen 5 7500F,AMD,AM5,6,12,3.7,5.0,65,DDR5,false,3990000,https://www.amd.com/en/products/cpu/amd-ryzen-5-7500f,2026-12-02

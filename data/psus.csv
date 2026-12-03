@@ -1,0 +1,5 @@
+psu_id,name,brand,wattage_w,efficiency_rating,form_factor,pcie_8pin_count,has_12vhpwr,price_vnd,source_ref,collected_at
+PSU-01,Cooler Master MWE 550 Bronze V2,Cooler Master,550,80 Plus Bronze,ATX,2,false,1150000,https://www.coolermaster.com,2026-12-02
+PSU-02,Corsair CX650 650W 80 Plus Bronze,Corsair,650,80 Plus Bronze,ATX,2,false,1390000,https://www.corsair.com,2026-12-02
+PSU-03,MSI MAG A750GL PCIE5 750W 80 Plus Gold,MSI,750,80 Plus Gold,ATX,4,true,2390000,https://www.msi.com,2026-12-02
+PSU-04,Corsair RM850e 850W ATX 3.0 80 Plus Gold,Corsair,850,80 Plus Gold,ATX,4,true,2990000,https://www.corsair.com,2026-12-02  

@@ -1,0 +1,437 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC AI ASSISTANT - Ứng dụng Web Chatbot</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --ok: #16a34a;
+      --warn: #d97706;
+      --err: #dc2626;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg); color: var(--text);
+      height: 100vh; display: flex; overflow: hidden;
+    }
+    /* Sidebar */
+    .sidebar {
+      width: 330px; background: var(--panel); border-right: 1px solid var(--border);
+      display: flex; flex-direction: column; padding: 16px; overflow-y: auto; gap: 14px;
+    }
+    .brand h1 { font-size: 18px; margin: 0 0 4px; color: #60a5fa; }
+    .brand p { font-size: 12px; color: var(--muted); margin: 0; }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 12px;
+      padding: 5px 10px; border-radius: 999px; background: var(--card); border: 1px solid var(--border);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--warn); }
+    .dot.online { background: var(--ok); }
+    .dot.offline { background: var(--err); }
+
+    .section-title {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); font-weight: 700; margin-bottom: 6px;
+    }
+    .quick-btn {
+      width: 100%; text-align: left; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px;
+      font-size: 13px; cursor: pointer; margin-bottom: 6px; transition: 0.15s;
+    }
+    .quick-btn:hover { border-color: #60a5fa; background: #26354d; }
+    .quick-btn small { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+
+    .form-box {
+      background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 6px; }
+    label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+    input, select {
+      width: 100%; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--border);
+      background: #0f172a; color: var(--text); font-size: 12px;
+    }
+    .action-btn {
+      width: 100%; padding: 8px; border: none; border-radius: 6px;
+      background: var(--primary); color: #fff; font-weight: 600; font-size: 12px; cursor: pointer;
+    }
+    .action-btn:hover { background: var(--primary-hover); }
+    .clear-btn {
+      background: transparent; border: 1px solid var(--border); color: var(--muted);
+      padding: 7px; border-radius: 6px; font-size: 12px; cursor: pointer;
+    }
+    .clear-btn:hover { color: var(--text); border-color: var(--muted); }
+
+    /* Main Chat Area */
+    .chat-main { flex: 1; display: flex; flex-direction: column; height: 100vh; }
+    .chat-header {
+      padding: 14px 20px; border-bottom: 1px solid var(--border); background: var(--panel);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .chat-header h2 { margin: 0; font-size: 15px; }
+    .chat-header span { font-size: 12px; color: var(--muted); }
+
+    .messages {
+      flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px;
+    }
+    .msg { max-width: 82%; padding: 12px 15px; border-radius: 12px; line-height: 1.55; font-size: 14px; }
+    .msg.user {
+      align-self: flex-end; background: var(--primary); color: #fff; border-bottom-right-radius: 3px;
+    }
+    .msg.bot {
+      align-self: flex-start; background: var(--card); border: 1px solid var(--border); border-bottom-left-radius: 3px;
+    }
+    .msg.error { border-color: var(--err); background: #2a1215; color: #fecaca; }
+    .badge {
+      display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+      border-radius: 999px; margin-bottom: 6px; background: #0f172a; color: #93c5fd; border: 1px solid #1d4ed8;
+    }
+    .msg-body { white-space: pre-wrap; }
+    details.raw-json { margin-top: 8px; font-size: 12px; color: var(--muted); }
+    details.raw-json pre {
+      background: #0f172a; padding: 8px; border-radius: 6px; overflow-x: auto; color: #cbd5e1;
+    }
+
+    .typing {
+      align-self: flex-start; font-size: 13px; color: #93c5fd; background: var(--card);
+      border: 1px solid var(--border); padding: 10px 14px; border-radius: 12px;
+    }
+
+    /* Input Bar */
+    .composer {
+      padding: 14px 20px; border-top: 1px solid var(--border); background: var(--panel);
+      display: flex; gap: 10px; align-items: center;
+    }
+    .composer select { width: 185px; padding: 10px; font-size: 13px; }
+    .composer input { flex: 1; padding: 11px 14px; font-size: 14px; }
+    .composer button {
+      padding: 11px 18px; background: var(--primary); color: #fff; border: none;
+      border-radius: 8px; font-weight: 600; cursor: pointer;
+    }
+    .composer button:disabled { opacity: 0.5; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>PC AI ASSISTANT</h1>
+      <p>Ứng dụng Web Chatbot Tư vấn & Chẩn đoán PC</p>
+    </div>
+
+    <div>
+      <div class="status-pill">
+        <span id="status-dot" class="dot"></span>
+        <span id="status-text">Đang kiểm tra Backend...</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-title">Kịch bản mẫu nhanh (Demo)</div>
+      <button class="quick-btn" onclick="quickBuild(15000000, 'gaming')">
+        1. Tư vấn cấu hình Gaming 15 triệu
+        <small>POST /api/build/recommend</small>
+      </button>
+      <button class="quick-btn" onclick="quickCompat('CPU-02','MB-01','RAM-01','GPU-02','CASE-01','COOL-01','PSU-01')">
+        2. Kiểm tra tương thích (Thiếu công suất PSU)
+        <small>POST /api/compatibility/check</small>
+      </button>
+      <button class="quick-btn" onclick="quickCompat('CPU-02','MB-01','','','CASE-03','COOL-01','')">
+        3. Kịch bản biên: Case thiếu chiều cao tản (NULL)
+        <small>Trả về "Chưa đủ dữ liệu để xác định"</small>
+      </button>
+      <button class="quick-btn" onclick="quickCooling()">
+        4. Hướng dẫn tản nhiệt, Airflow & Lắp ráp
+        <small>GET /api/cooling/guides</small>
+      </button>
+      <button class="quick-btn" onclick="quickTrouble('NO_DISPLAY')">
+        5. Chẩn đoán lỗi không xuất hình (NO_DISPLAY)
+        <small>POST /api/troubleshoot/diagnose</small>
+      </button>
+    </div>
+
+    <div class="form-box">
+      <div class="section-title">Kiểm tra tương thích tùy chỉnh</div>
+      <div class="form-row">
+        <div><label>CPU</label><input id="f-cpu" value="CPU-04" /></div>
+        <div><label>Mainboard</label><input id="f-mb" value="MB-01" /></div>
+      </div>
+      <div class="form-row">
+        <div><label>RAM</label><input id="f-ram" placeholder="VD: RAM-01" /></div>
+        <div><label>GPU</label><input id="f-gpu" placeholder="VD: GPU-02" /></div>
+      </div>
+      <div class="form-row">
+        <div><label>Case</label><input id="f-case" placeholder="VD: CASE-03" /></div>
+        <div><label>Cooler</label><input id="f-cooler" placeholder="VD: COOL-01" /></div>
+      </div>
+      <div style="margin-bottom:8px;"><label>PSU</label><input id="f-psu" placeholder="VD: PSU-01" /></div>
+      <button class="action-btn" onclick="submitCustomCompat()">Gửi kiểm tra vào Chat</button>
+    </div>
+
+    <button class="clear-btn" onclick="clearHistory()">Xóa lịch sử hội thoại</button>
+  </aside>
+
+  <main class="chat-main">
+    <div class="chat-header">
+      <div>
+        <h2>Khung Hội Thoại Trợ Lý Phần Cứng PC</h2>
+        <span>Dữ liệu xác thực từ PostgreSQL + Logic Python + Gemini API</span>
+      </div>
+      <span id="msg-count">0 tin nhắn</span>
+    </div>
+
+    <div id="messages" class="messages"></div>
+
+    <div class="composer">
+      <select id="intent-select" title="Chọn luồng nghiệp vụ">
+        <option value="auto">Tự động nhận diện ý định</option>
+        <option value="build">Tư vấn cấu hình (VNĐ)</option>
+        <option value="cooling">Tản nhiệt & Lắp ráp</option>
+        <option value="trouble">Chẩn đoán mã lỗi</option>
+      </select>
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Nhập yêu cầu... VD: Tư vấn cấu hình gaming 15000000 hoặc lỗi NO_DISPLAY"
+        onkeydown="if(event.key==='Enter') handleSend()"
+      />
+      <button id="send-btn" onclick="handleSend()">Gửi</button>
+    </div>
+  </main>
+
+  <script>
+    const API_BASE = "http://127.0.0.1:8000";
+    const STORAGE_KEY = "pc_ai_chat_history_v1";
+    let history = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+
+    async function checkHealth() {
+      const dot = document.getElementById("status-dot");
+      const txt = document.getElementById("status-text");
+      try {
+        const res = await fetch(`${API_BASE}/health`);
+        const data = await res.json();
+        if (res.ok && data.api_status === "ok") {
+          dot.className = "dot online";
+          txt.textContent = `Backend Online • DB: ${data.database.database}`;
+        } else {
+          throw new Error("API chưa sẵn sàng");
+        }
+      } catch (e) {
+        dot.className = "dot offline";
+        txt.textContent = "Mất kết nối Backend (port 8000)";
+      }
+    }
+
+    function saveAndRender() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
+      const box = document.getElementById("messages");
+      box.innerHTML = "";
+      history.forEach(item => {
+        const div = document.createElement("div");
+        div.className = `msg ${item.role}${item.isError ? " error" : ""}`;
+        let html = "";
+        if (item.badge) html += `<div class="badge">${item.badge}</div>`;
+        html += `<div class="msg-body">${escapeHtml(item.text)}</div>`;
+        if (item.rawData) {
+          html += `<details class="raw-json"><summary>Xem dữ liệu đối chiếu từ SQL/Python</summary><pre>${escapeHtml(JSON.stringify(item.rawData, null, 2))}</pre></details>`;
+        }
+        div.innerHTML = html;
+        box.appendChild(div);
+      });
+      document.getElementById("msg-count").textContent = `${history.length} tin nhắn`;
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function clearHistory() {
+      history = [{
+        role: "bot",
+        badge: "Hệ thống sẵn sàng",
+        text: "Xin chào! Tôi là PC AI ASSISTANT. Hãy chọn kịch bản bên trái hoặc nhập câu hỏi về tư vấn cấu hình, kiểm tra tương thích, tản nhiệt/lắp ráp hoặc chẩn đoán lỗi phần cứng."
+      }];
+      saveAndRender();
+    }
+
+    function setLoading(isLoading) {
+      const box = document.getElementById("messages");
+      document.getElementById("send-btn").disabled = isLoading;
+      const old = document.getElementById("typing-indicator");
+      if (old) old.remove();
+      if (isLoading) {
+        const t = document.createElement("div");
+        t.id = "typing-indicator";
+        t.className = "typing";
+        t.textContent = "PC AI ASSISTANT đang truy vấn PostgreSQL và phân tích...";
+        box.appendChild(t);
+        box.scrollTop = box.scrollHeight;
+      }
+    }
+
+    async function callApiAndPush(userText, badge, endpoint, options, formatter) {
+      history.push({ role: "user", text: userText });
+      saveAndRender();
+      setLoading(true);
+      try {
+        const res = await fetch(`${API_BASE}${endpoint}`, options);
+        const json = await res.json();
+        setLoading(false);
+        if (!res.ok) {
+          throw new Error(json.detail || `Lỗi HTTP ${res.status}`);
+        }
+        const formatted = formatter(json);
+        history.push({
+          role: "bot",
+          badge,
+          text: formatted.text,
+          rawData: formatted.rawData
+        });
+      } catch (err) {
+        setLoading(false);
+        history.push({
+          role: "bot",
+          badge: "Lỗi kết nối / Xử lý",
+          isError: true,
+          text: `Không thể hoàn tất yêu cầu: ${err.message}.\nVui lòng kiểm tra máy chủ FastAPI (uvicorn backend.main:app --reload --port 8000) và PostgreSQL.`
+        });
+      }
+      saveAndRender();
+    }
+
+    function quickBuild(budget, purpose) {
+      callApiAndPush(
+        `Tư vấn cấu hình PC mục đích ${purpose} với ngân sách ${budget.toLocaleString("vi-VN")} VNĐ.`,
+        "PC Build Advisor",
+        "/api/build/recommend",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ budget_vnd: budget, purpose, use_llm: true })
+        },
+        json => ({
+          text: (json.assistant && json.assistant.reply) || json.data.message || JSON.stringify(json.data),
+          rawData: json.data
+        })
+      );
+    }
+
+    function quickCompat(cpu, motherboard, ram, gpu, pcCase, cooler, psu) {
+      const parts = [cpu, motherboard, ram, gpu, pcCase, cooler, psu].filter(Boolean).join(", ");
+      callApiAndPush(
+        `Kiểm tra độ tương thích bộ linh kiện: ${parts}`,
+        "Compatibility Checker",
+        "/api/compatibility/check",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            cpu: cpu || null, motherboard: motherboard || null, ram: ram || null,
+            gpu: gpu || null, case: pcCase || null, cooler: cooler || null,
+            psu: psu || null, use_llm: true
+          })
+        },
+        json => ({
+          text: (json.assistant && json.assistant.reply) || JSON.stringify(json.data),
+          rawData: json.data
+        })
+      );
+    }
+
+    function submitCustomCompat() {
+      quickCompat(
+        document.getElementById("f-cpu").value.trim(),
+        document.getElementById("f-mb").value.trim(),
+        document.getElementById("f-ram").value.trim(),
+        document.getElementById("f-gpu").value.trim(),
+        document.getElementById("f-case").value.trim(),
+        document.getElementById("f-cooler").value.trim(),
+        document.getElementById("f-psu").value.trim()
+      );
+    }
+
+    function quickCooling() {
+      callApiAndPush(
+        "Cho tôi hướng dẫn chọn tản nhiệt khí/AIO, nguyên tắc luồng gió (Airflow), checklist lắp ráp và cảnh báo an toàn.",
+        "Cooling & Assembly Assistant",
+        "/api/cooling/guides",
+        { method: "GET" },
+        json => {
+          const lines = (json.guides || []).map(
+            g => `• [${g.guide_id}] ${g.title}\n  ${g.content}\n  ⚠️ Cảnh báo: ${g.safety_warning}`
+          );
+          return { text: lines.join("\n\n") || "Chưa có dữ liệu hướng dẫn.", rawData: json };
+        }
+      );
+    }
+
+    function quickTrouble(code) {
+      callApiAndPush(
+        `Chẩn đoán lỗi phần cứng trước HĐH với mã triệu chứng: ${code}`,
+        "Hardware Troubleshooter",
+        "/api/troubleshoot/diagnose",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ symptom_code: code, use_llm: true })
+        },
+        json => ({
+          text: (json.assistant && json.assistant.reply) || json.data.message || JSON.stringify(json.data),
+          rawData: json.data
+        })
+      );
+    }
+
+    function handleSend() {
+      const input = document.getElementById("chat-input");
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = "";
+
+      const mode = document.getElementById("intent-select").value;
+      const lower = text.toLowerCase();
+
+      // 1. Nhận diện mã lỗi
+      const errorCodes = ["NO_POWER", "NO_DISPLAY", "LED_CPU", "LED_DRAM", "LED_VGA", "LED_BOOT"];
+      const matchedCode = errorCodes.find(c => text.toUpperCase().includes(c));
+      if (mode === "trouble" || matchedCode || lower.includes("lỗi") || lower.includes("không xuất hình") || lower.includes("không lên nguồn")) {
+        const code = matchedCode || (lower.includes("nguồn") ? "NO_POWER" : "NO_DISPLAY");
+        quickTrouble(code);
+        return;
+      }
+
+      // 2. Nhận diện tản nhiệt / lắp ráp
+      if (mode === "cooling" || lower.includes("tản nhiệt") || lower.includes("luồng gió") || lower.includes("airflow") || lower.includes("lắp ráp")) {
+        quickCooling();
+        return;
+      }
+
+      // 3. Nhận diện tư vấn cấu hình theo ngân sách
+      const numMatch = text.replace(/\./g, "").match(/(\d{6,9})/);
+      const milMatch = lower.match(/(\d+)\s*triệu/);
+      let budget = 15000000;
+      if (numMatch) budget = Number(numMatch[1]);
+      else if (milMatch) budget = Number(milMatch[1]) * 1000000;
+
+      const purpose = lower.includes("đồ họa") || lower.includes("video") ? "workstation"
+        : (lower.includes("học") || lower.includes("văn phòng") ? "office" : "gaming");
+      quickBuild(budget, purpose);
+    }
+
+    checkHealth();
+    if (history.length === 0) clearHistory();
+    else saveAndRender();
+  </script>
+</body>
+</html>

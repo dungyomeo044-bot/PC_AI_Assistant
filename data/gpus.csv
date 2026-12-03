@@ -1,0 +1,6 @@
+gpu_id,name,chip_brand,vram_gb,length_mm,tdp_w,recommended_psu_w,power_connectors,price_vnd,source_ref,collected_at
+GPU-01,MSI GeForce GTX 1650 D6 VENTUS XS OCV3,NVIDIA,4,179.0,75,300,Không nguồn phụ,3490000,https://www.msi.com,2026-12-02
+GPU-02,ASUS Dual GeForce RTX 3060 V2 OC 12GB,NVIDIA,12,200.0,170,650,1x 8-pin,6790000,https://www.asus.com,2026-12-02
+GPU-03,ASUS Dual GeForce RTX 4060 OC 8GB,NVIDIA,8,227.2,115,550,1x 8-pin,7890000,https://www.asus.com,2026-12-02
+GPU-04,Gigabyte GeForce RTX 4070 SUPER GAMING OC 12G,NVIDIA,12,300.0,220,700,1x 16-pin (12VHPWR),16990000,https://www.gigabyte.com,2026-12-02
+GPU-05,ASUS TUF Gaming GeForce RTX 4070 Ti SUPER 16GB,NVIDIA,16,325.0,285,750,1x 16-pin (12VHPWR),22990000,https://www.asus.com,2026-12-02

@@ -1,0 +1,5 @@
+cooler_id,name,brand,cooler_type,supported_sockets,height_mm,radiator_mm,max_tdp_w,price_vnd,source_ref,collected_at
+COOL-01,Thermalright Assassin X 120 Refined SE,Thermalright,Air,"LGA1700, LGA1200, AM4, AM5",148,,225,450000,https://www.thermalright.com,2026-12-02
+COOL-02,DeepCool AK620 Dual Tower,DeepCool,Air,"LGA1700, LGA1200, AM4, AM5",165,,260,1390000,https://www.deepcool.com,2026-12-02
+COOL-03,DeepCool LE520 240mm AIO,DeepCool,AIO,"LGA1700, LGA1200, AM4, AM5",,240,220,1490000,https://www.deepcool.com,2026-12-02
+COOL-04,Thermalright Frozen Notte 360 AIO,Thermalright,AIO,"LGA1700, LGA1200, AM4, AM5",,360,300,1990000,https://www.thermalright.com,2026-12-02

@@ -1,0 +1,4 @@
+ssd_id,name,brand,interface_type,form_factor,capacity_gb,price_vnd,source_ref,collected_at
+SSD-01,Kingston NV2 500GB M.2 PCIe Gen4 NVMe,Kingston,NVMe PCIe 4.0,M.2 2280,500,990000,https://www.kingston.com,2026-12-02
+SSD-02,Kingston NV2 1TB M.2 PCIe Gen4 NVMe,Kingston,NVMe PCIe 4.0,M.2 2280,1000,1590000,https://www.kingston.com,2026-12-02
+SSD-03,Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe,Samsung,NVMe PCIe 4.0,M.2 2280,1000,2390000,https://semiconductor.samsung.com,2026-12-02

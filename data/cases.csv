@@ -1,0 +1,5 @@
+case_id,name,brand,supported_form_factors,max_gpu_length_mm,max_cooler_height_mm,supported_radiator_mm,included_fans,price_vnd,source_ref,collected_at
+CASE-01,Xigmatek NYX 3F,Xigmatek,"mATX, Mini-ITX",280,160,240,3,650000,https://www.xigmatek.com,2026-12-02
+CASE-02,DeepCool MATREXX 40 3FS,DeepCool,"mATX, Mini-ITX",320,165,"120, 240",3,890000,https://www.deepcool.com,2026-12-02
+CASE-03,Case ATX Mẫu Kiểm Thử Thiếu Thông Số Tản,Generic,"ATX, mATX, Mini-ITX",300,,"120, 240, 360",3,950000,Dữ liệu mẫu kiểm thử thiếu chiều cao tản nhiệt,2026-12-02
+CASE-04,Corsair 4000D Airflow,Corsair,"ATX, mATX, Mini-ITX",360,170,"120, 240, 280, 360",2,1990000,https://www.corsair.com,2026-12-02

@@ -1,0 +1,5 @@
+ram_id,name,brand,ram_type,capacity_gb,modules,speed_mhz,price_vnd,source_ref,collected_at
+RAM-01,Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz,Kingston,DDR4,16,2x8GB,3200,990000,https://www.kingston.com,2026-12-02
+RAM-02,Corsair Vengeance LPX 32GB (2x16GB) DDR4 3200MHz,Corsair,DDR4,32,2x16GB,3200,1790000,https://www.corsair.com,2026-12-02
+RAM-03,Kingston Fury Beast 16GB (1x16GB) DDR5 5200MHz,Kingston,DDR5,16,1x16GB,5200,1290000,https://www.kingston.com,2026-12-02
+RAM-04,Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz,Corsair,DDR5,32,2x16GB,5600,2590000,https://www.corsair.com,2026-12-02

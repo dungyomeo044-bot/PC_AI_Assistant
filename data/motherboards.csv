@@ -1,0 +1,6 @@
+mb_id,name,brand,socket,chipset,form_factor,ram_type,ram_slots,max_ram_gb,m2_slots,price_vnd,source_ref,collected_at
+MB-01,ASUS PRIME H610M-K D4,ASUS,LGA1700,H610,mATX,DDR4,2,64,1,1790000,https://www.asus.com/motherboards-components/motherboards/prime/prime-h610m-k-d4,2026-12-02
+MB-02,MSI PRO B760M-E DDR4,MSI,LGA1700,B760,mATX,DDR4,2,64,1,2190000,https://www.msi.com/Motherboard/PRO-B760M-E-DDR4,2026-12-02
+MB-03,MSI B760 GAMING PLUS WIFI,MSI,LGA1700,B760,ATX,DDR5,4,192,2,3790000,https://www.msi.com/Motherboard/B760-GAMING-PLUS-WIFI,2026-12-02
+MB-04,Gigabyte B550M DS3H,Gigabyte,AM4,B550,mATX,DDR4,4,128,2,2150000,https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-1x,2026-12-02
+MB-05,MSI PRO B650M-P,MSI,AM5,B650,mATX,DDR5,4,192,2,2990000,https://www.msi.com/Motherboard/PRO-B650M-P,2026-12-02
