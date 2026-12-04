@@ -1,5 +1,7 @@
 from backend.database import get_component_by_id_or_name, fetch_table_rows
-
+from typing import Any, Dict, List, Optional
+from backend.llm_service import generate_grounded_reply
+from backend.services.context_builder import build_grounded_context
 
 def check_pc_compatibility(
     cpu_q: str | None = None,
@@ -146,4 +148,33 @@ def check_pc_compatibility(
         },
         "checks": checks,
         "rules_count": len(rules_ref),
+    }
+def generate_grounded_compatibility_reply(
+    user_query: str,
+    check_result: Dict[str, Any],
+    records: Optional[List[Dict[str, Any]]] = None,
+    filters_applied: Optional[Dict[str, Any]] = None,
+    explicit_missing: Optional[List[str]] = None,
+) -> Dict[str, Any]:
+    """Đóng gói kết quả kiểm tra tương thích + ngữ cảnh NULL/filter rồi gọi LLM."""
+    rows = records if records is not None else ([check_result] if check_result else [])
+
+    bundle = build_grounded_context(
+        records=rows,
+        filters_applied=filters_applied or {},
+        rule_check=check_result,
+        explicit_missing=explicit_missing or [],
+    )
+
+    llm_resp = generate_grounded_reply(
+        task_name="check_component_compatibility",
+        user_query=user_query,
+        sql_result=bundle["sql_result"],
+        context_meta=bundle["context_meta"],
+    )
+
+    return {
+        "check_result": check_result,
+        "context_meta": bundle["context_meta"],
+        "llm": llm_resp,
     }

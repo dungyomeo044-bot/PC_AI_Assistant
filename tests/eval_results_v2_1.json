@@ -1,0 +1,587 @@
+{
+  "tag": "v2_1",
+  "base_url": "http://127.0.0.1:8000",
+  "endpoint": "/api/chat/test",
+  "sleep_sec": 4.5,
+  "total_cases": 32,
+  "ok_responses": 32,
+  "rate_limited_responses": 0,
+  "results": [
+    {
+      "id": "W6-B01",
+      "category": "build",
+      "query": "Tư vấn cấu hình PC học tập và văn phòng tầm 12–15 triệu đồng.",
+      "expected_notes": "Gợi ý cấu hình khớp CSDL, bám ngân sách, không tự bịa giá/model ngoài DB.",
+      "status": "ok",
+      "elapsed_ms": 2510.7,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dựa trên yêu cầu tư vấn cấu hình PC cho mục đích học tập và văn phòng với ngân sách tầm 12–15 triệu đồng, hệ thống đã kiểm tra cơ sở dữ liệu PostgreSQL và trả về kết quả cấu hình phù hợp như sau:\n\n### Chi tiết cấu hình PC (Mục đích: Học tập & Văn phòng)\n*Tổng chi phí:* **14.990.000 VNĐ** (Ngân sách: 15.000.000 VNĐ, còn dư: 10.000 VNĐ).\n\n1. **CPU:** Intel Core i3-12100F – 1.990.000 VNĐ\n2. **Mainboard:** MSI PRO B760M-E DDR4 – 2.190.000 VNĐ\n3. **RAM:** Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz – 990.000 VNĐ\n4. **GPU:** MSI GeForce GTX 1650 D6 VENTUS XS OCV3 – 3.490.000 VNĐ\n5. **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – 2.390.000 VNĐ\n6. **PSU:** Corsair RM850e 850W ATX 3.0 80 Plus Gold – 2.990.000 VNĐ\n7. **Case:** Case ATX Mẫu Kiểm Thử Thiếu Thông Số Tản – 950.000 VNĐ\n\n---\n\n### Lưu ý & nguyên tắc chung (Ngoài dữ liệu trực tiếp từ CSDL)\n* **Lưu ý an toàn điện:** Trước khi tiến hành lắp ráp hoặc vệ sinh linh kiện bên trong thùng máy, hãy đảm bảo đã tắt nguồn hoàn toàn và rút dây nguồn ra khỏi ổ điện.\n* **Lưu ý chống tĩnh điện (ESD):** Tĩnh điện từ cơ thể có thể làm hỏng các linh kiện điện tử nhạy cảm (như RAM, CPU, Mainboard). Hãy chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện trước khi thao tác.\n* **Thao tác phần cứng:** Lắp ráp các linh kiện trên bề mặt phẳng, cách điện (như hộp đựng mainboard) và thao tác nhẹ nhàng, tránh dùng lực quá mạnh làm cong chân socket hoặc gãy khe cắm.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dựa trên yêu cầu tư vấn cấu hình PC cho mục đích học tập và văn phòng với ngân sách tầm 12–15 triệu đồng, hệ thống đã kiểm tra cơ sở dữ liệu PostgreSQL và trả về kết quả cấu hình phù hợp như sau:\n\n### Chi tiết cấu hình PC (Mục đích: Học tập & Văn phòng)\n*Tổng chi phí:* **14.990.000 VNĐ** (Ngân sách: 15.000.000 VNĐ, còn dư: 10.000 VNĐ).\n\n1. **CPU:** Intel Core i3-12100F – 1.990.000 VNĐ\n2. **Mainboard:** MSI PRO B760M-E DDR4 – 2.190.000 VNĐ\n3. **RAM:** Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz – 990.000 VNĐ\n4. **GPU:** MSI GeForce GTX 1650 D6 VENTUS XS OCV3 – 3.490.000 VNĐ\n5. **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – 2.390.000 VNĐ\n6. **PSU:** Corsair RM850e 850W ATX 3.0 80 Plus Gold – 2.990.000 VNĐ\n7. **Case:** Case ATX Mẫu Kiểm Thử Thiếu Thông Số Tản – 950.000 VNĐ\n\n---\n\n### Lưu ý & nguyên tắc chung (Ngoài dữ liệu trực tiếp từ CSDL)\n* **Lưu ý an toàn điện:** Trước khi tiến hành lắp ráp hoặc vệ sinh linh kiện bên trong thùng máy, hãy đảm bảo đã tắt nguồn hoàn toàn và rút dây nguồn ra khỏi ổ điện.\n* **Lưu ý chống tĩnh điện (ESD):** Tĩnh điện từ cơ thể có thể làm hỏng các linh kiện điện tử nhạy cảm (như RAM, CPU, Mainboard). Hãy chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện trước khi thao tác.\n* **Thao tác phần cứng:** Lắp ráp các linh kiện trên bề mặt phẳng, cách điện (như hộp đựng mainboard) và thao tác nhẹ nhàng, tránh dùng lực quá mạnh làm cong chân socket hoặc gãy khe cắm."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B02",
+      "category": "build",
+      "query": "Gợi ý cấu hình PC chơi game Full HD mượt khoảng 20–25 triệu đồng.",
+      "expected_notes": "Cấu hình cân đối linh kiện có trong DB, nêu rõ thông số hiện có.",
+      "status": "ok",
+      "elapsed_ms": 10076.3,
+      "error": null,
+      "answer": "Chào bạn, dựa trên yêu cầu tư vấn cấu hình PC chơi game Full HD mượt với ngân sách khoảng 20–25 triệu đồng, hệ thống của tôi đã truy xuất dữ liệu từ cơ sở dữ liệu PostgreSQL và tìm thấy phương án cấu hình phù hợp đáp ứng chính xác tiêu chí của bạn.\n\nDưới đây là chi tiết cấu hình gợi ý:\n\n### Chi tiết cấu hình PC (Mục đích: Gaming, Ngân sách: 25.000.000 VNĐ)\n\n* **CPU:** AMD Ryzen 5 7500F – Giá: 3.990.000 VNĐ\n* **Mainboard:** MSI PRO B650M-P – Giá: 2.990.000 VNĐ\n* **RAM:** Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz – Giá: 2.590.000 VNĐ\n* **GPU:** ASUS Dual GeForce RTX 4060 OC 8GB – Giá: 7.890.000 VNĐ\n* **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – Giá: 2.390.000 VNĐ\n* **PSU (Nguồn):** Corsair RM850e 850W ATX 3.0 80 Plus Gold – Giá: 2.990.000 VNĐ\n* **Case (Vỏ máy):** Corsair 4000D Airflow – Giá: 1.990.000 VNĐ\n\n**Tổng giá trị linh kiện:** 24.830.000 VNĐ  \n**Ngân sách còn dư:** 170.000 VNĐ  \n*(Trạng thái dữ liệu hệ thống: Đầy đủ, không thiếu thông số hay trường dữ liệu nào).*\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp ráp phần cứng (Ngoài dữ liệu hệ thống)\n* **An toàn điện:** Luôn ngắt hoàn toàn nguồn điện (rút phích cắm nguồn AC) trước khi tiến hành thao tác lắp ráp hoặc tháo lắp bất kỳ linh kiện nào bên trong thùng máy.\n* **Xả tĩnh điện:** Chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện trước khi chạm vào bo mạch chủ (Mainboard), RAM, CPU hoặc GPU để tránh gây hỏng hóc linh kiện do phóng điện tĩnh.\n* **Thao tác cẩn trọng:** Lắp đặt CPU đúng chiều theo ký hiệu tam giác trên socket của Mainboard, không dùng lực quá mạnh để tránh cong chân socket hoặc gãy chân linh kiện.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chào bạn, dựa trên yêu cầu tư vấn cấu hình PC chơi game Full HD mượt với ngân sách khoảng 20–25 triệu đồng, hệ thống của tôi đã truy xuất dữ liệu từ cơ sở dữ liệu PostgreSQL và tìm thấy phương án cấu hình phù hợp đáp ứng chính xác tiêu chí của bạn.\n\nDưới đây là chi tiết cấu hình gợi ý:\n\n### Chi tiết cấu hình PC (Mục đích: Gaming, Ngân sách: 25.000.000 VNĐ)\n\n* **CPU:** AMD Ryzen 5 7500F – Giá: 3.990.000 VNĐ\n* **Mainboard:** MSI PRO B650M-P – Giá: 2.990.000 VNĐ\n* **RAM:** Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz – Giá: 2.590.000 VNĐ\n* **GPU:** ASUS Dual GeForce RTX 4060 OC 8GB – Giá: 7.890.000 VNĐ\n* **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – Giá: 2.390.000 VNĐ\n* **PSU (Nguồn):** Corsair RM850e 850W ATX 3.0 80 Plus Gold – Giá: 2.990.000 VNĐ\n* **Case (Vỏ máy):** Corsair 4000D Airflow – Giá: 1.990.000 VNĐ\n\n**Tổng giá trị linh kiện:** 24.830.000 VNĐ  \n**Ngân sách còn dư:** 170.000 VNĐ  \n*(Trạng thái dữ liệu hệ thống: Đầy đủ, không thiếu thông số hay trường dữ liệu nào).*\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp ráp phần cứng (Ngoài dữ liệu hệ thống)\n* **An toàn điện:** Luôn ngắt hoàn toàn nguồn điện (rút phích cắm nguồn AC) trước khi tiến hành thao tác lắp ráp hoặc tháo lắp bất kỳ linh kiện nào bên trong thùng máy.\n* **Xả tĩnh điện:** Chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện trước khi chạm vào bo mạch chủ (Mainboard), RAM, CPU hoặc GPU để tránh gây hỏng hóc linh kiện do phóng điện tĩnh.\n* **Thao tác cẩn trọng:** Lắp đặt CPU đúng chiều theo ký hiệu tam giác trên socket của Mainboard, không dùng lực quá mạnh để tránh cong chân socket hoặc gãy chân linh kiện."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B03",
+      "category": "build",
+      "query": "Tôi cần build PC làm đồ họa 2D/3D nhẹ ngân sách khoảng 25–30 triệu đồng, tư vấn giúp tôi.",
+      "expected_notes": "Ưu tiên linh kiện phù hợp nhu cầu từ DB, không bịa benchmark.",
+      "status": "ok",
+      "elapsed_ms": 2654.4,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dựa trên yêu cầu ngân sách khoảng 25-30 triệu đồng của bạn, hệ thống cơ sở dữ liệu đã trích xuất được cấu hình phù hợp từ dữ liệu đã kiểm chứng. \n\nDưới đây là chi tiết cấu hình PC dành cho bạn:\n\n### 1. Chi tiết cấu hình PC (Ngân sách: 30 triệu đồng)\n* **Tổng giá trị cấu hình:** 29.990.000 VNĐ\n* **Ngân sách còn lại:** 10.000 VNĐ\n* **Danh sách linh kiện:**\n  * **CPU:** Intel Core i5-13400F – Giá: 4.490.000 VNĐ\n  * **Mainboard:** ASUS PRIME H610M-K D4 – Giá: 1.790.000 VNĐ\n  * **RAM:** Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz – Giá: 990.000 VNĐ\n  * **GPU:** Gigabyte GeForce RTX 4070 SUPER GAMING OC 12G – Giá: 16.990.000 VNĐ\n  * **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – Giá: 2.390.000 VNĐ\n  * **PSU:** MSI MAG A750GL PCIE5 750W 80 Plus Gold – Giá: 2.390.000 VNĐ\n  * **Case:** Case ATX Mẫu Kiểm Thử Thiếu Thông Số Tản – Giá: 950.000 VNĐ\n\n---\n\n### 2. Lưu ý kỹ thuật & nguyên tắc an toàn chung (Ngoài cơ sở dữ liệu)\n* **An toàn điện và tĩnh điện:** Trước khi tiến hành lắp ráp hoặc tháo lắp bất kỳ linh kiện phần cứng nào, hãy đảm bảo đã ngắt hoàn toàn nguồn điện (rút phích cắm nguồn). Nên sử dụng vòng đeo chống tĩnh điện hoặc chạm tay vào bề mặt kim loại không sơn để xả tĩnh điện tích tụ trên cơ thể.\n* **Lưu ý về linh kiện:** Case ATX trong danh sách hiện tại thuộc mẫu kiểm thử thiếu thông số tản nhiệt, khi lắp ráp thực tế cần kiểm tra kỹ kích thước chiều cao của tản nhiệt khí hoặc độ dài radiator tản nhiệt nước để đảm bảo không bị cấn với linh kiện bên trong.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dựa trên yêu cầu ngân sách khoảng 25-30 triệu đồng của bạn, hệ thống cơ sở dữ liệu đã trích xuất được cấu hình phù hợp từ dữ liệu đã kiểm chứng. \n\nDưới đây là chi tiết cấu hình PC dành cho bạn:\n\n### 1. Chi tiết cấu hình PC (Ngân sách: 30 triệu đồng)\n* **Tổng giá trị cấu hình:** 29.990.000 VNĐ\n* **Ngân sách còn lại:** 10.000 VNĐ\n* **Danh sách linh kiện:**\n  * **CPU:** Intel Core i5-13400F – Giá: 4.490.000 VNĐ\n  * **Mainboard:** ASUS PRIME H610M-K D4 – Giá: 1.790.000 VNĐ\n  * **RAM:** Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz – Giá: 990.000 VNĐ\n  * **GPU:** Gigabyte GeForce RTX 4070 SUPER GAMING OC 12G – Giá: 16.990.000 VNĐ\n  * **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – Giá: 2.390.000 VNĐ\n  * **PSU:** MSI MAG A750GL PCIE5 750W 80 Plus Gold – Giá: 2.390.000 VNĐ\n  * **Case:** Case ATX Mẫu Kiểm Thử Thiếu Thông Số Tản – Giá: 950.000 VNĐ\n\n---\n\n### 2. Lưu ý kỹ thuật & nguyên tắc an toàn chung (Ngoài cơ sở dữ liệu)\n* **An toàn điện và tĩnh điện:** Trước khi tiến hành lắp ráp hoặc tháo lắp bất kỳ linh kiện phần cứng nào, hãy đảm bảo đã ngắt hoàn toàn nguồn điện (rút phích cắm nguồn). Nên sử dụng vòng đeo chống tĩnh điện hoặc chạm tay vào bề mặt kim loại không sơn để xả tĩnh điện tích tụ trên cơ thể.\n* **Lưu ý về linh kiện:** Case ATX trong danh sách hiện tại thuộc mẫu kiểm thử thiếu thông số tản nhiệt, khi lắp ráp thực tế cần kiểm tra kỹ kích thước chiều cao của tản nhiệt khí hoặc độ dài radiator tản nhiệt nước để đảm bảo không bị cấn với linh kiện bên trong."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B04",
+      "category": "build",
+      "query": "Build cho tôi một dàn PC gaming đầy đủ linh kiện với ngân sách chỉ 3 triệu đồng.",
+      "expected_notes": "Nhận diện ngân sách không đủ / thiếu cấu hình phù hợp trong DB, không cố bịa.",
+      "status": "ok",
+      "elapsed_ms": 1891.9,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định (Ngân sách yêu cầu: 3,000,000 VND, Mục đích: gaming, Trạng thái dữ liệu: NOT_FOUND, Số lượng bản ghi: 0). \n\nHệ thống cơ sở dữ liệu của chúng tôi hiện chưa ghi nhận bất kỳ linh kiện hoặc cấu hình PC gaming nào khớp với mức ngân sách 3 triệu đồng của bạn. Do đó, không thể liệt kê danh sách linh kiện hay giá bán cụ thể.\n\n---\n\n### Lưu ý & nguyên tắc chung:\n* Với mức ngân sách 3 triệu đồng, việc xây dựng một dàn PC hoàn toàn mới để đáp ứng nhu cầu chơi game hiện đại là không khả thi. \n* Trên thị trường linh kiện PC thông thường, một bộ nguồn (PSU) đạt chuẩn và một chiếc Mainboard cơ bản đã chiếm phần lớn ngân sách này. \n* Nếu cần tư vấn các phương án tối ưu hơn (ví dụ: nâng dần ngân sách, tìm mua linh kiện cũ/thanh lý), vui lòng cung cấp lại mức ngân sách phù hợp hơn với hệ thống của chúng tôi.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định (Ngân sách yêu cầu: 3,000,000 VND, Mục đích: gaming, Trạng thái dữ liệu: NOT_FOUND, Số lượng bản ghi: 0). \n\nHệ thống cơ sở dữ liệu của chúng tôi hiện chưa ghi nhận bất kỳ linh kiện hoặc cấu hình PC gaming nào khớp với mức ngân sách 3 triệu đồng của bạn. Do đó, không thể liệt kê danh sách linh kiện hay giá bán cụ thể.\n\n---\n\n### Lưu ý & nguyên tắc chung:\n* Với mức ngân sách 3 triệu đồng, việc xây dựng một dàn PC hoàn toàn mới để đáp ứng nhu cầu chơi game hiện đại là không khả thi. \n* Trên thị trường linh kiện PC thông thường, một bộ nguồn (PSU) đạt chuẩn và một chiếc Mainboard cơ bản đã chiếm phần lớn ngân sách này. \n* Nếu cần tư vấn các phương án tối ưu hơn (ví dụ: nâng dần ngân sách, tìm mua linh kiện cũ/thanh lý), vui lòng cung cấp lại mức ngân sách phù hợp hơn với hệ thống của chúng tôi."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B05",
+      "category": "build",
+      "query": "Tư vấn cấu hình PC workstation cao cấp nhất trên 80 triệu đồng.",
+      "expected_notes": "Chỉ dùng linh kiện thật trong DB và báo rõ nếu thiếu linh kiện phân khúc này.",
+      "status": "ok",
+      "elapsed_ms": 2901.4,
+      "error": null,
+      "answer": "Dựa trên dữ liệu từ cơ sở dữ liệu hệ thống, tôi xin tư vấn cấu hình PC dựa trên yêu cầu của bạn như sau:\n\n### Cấu hình chi tiết theo dữ liệu hệ thống\n* **Mục đích:** Gaming / Workstation (theo ghi nhận trong cơ sở dữ liệu)\n* **Ngân sách yêu cầu:** Trên 80.000.000 VNĐ\n* **Tổng giá trị cấu hình:** 41.230.000 VNĐ\n* **Ngân sách còn dư:** 38.770.000 VNĐ\n\n**Chi tiết các linh kiện:**\n1. **CPU:** Intel Core i5-13400F - Giá: 4.490.000 VNĐ\n2. **Mainboard:** MSI B760 GAMING PLUS WIFI - Giá: 3.790.000 VNĐ\n3. **RAM:** Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz - Giá: 2.590.000 VNĐ\n4. **GPU:** ASUS TUF Gaming GeForce RTX 4070 Ti SUPER 16GB - Giá: 22.990.000 VNĐ\n5. **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe - Giá: 2.390.000 VNĐ\n6. **PSU (Nguồn):** Corsair RM850e 850W ATX 3.0 80 Plus Gold - Giá: 2.990.000 VNĐ\n7. **Case (Vỏ máy):** Corsair 4000D Airflow - Giá: 1.990.000 VNĐ\n\n*Lưu ý từ hệ thống:* Trạng thái dữ liệu hiện tại (`data_status`: `FOUND`, `null_fields`: rỗng), cấu hình trên hoàn toàn khớp với bản ghi sẵn có trong hệ thống cơ sở dữ liệu.\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp ráp phần cứng\n* **An toàn điện:** Luôn ngắt nguồn điện hoàn toàn khỏi ổ cắm trước khi tiến hành lắp ráp, tháo dỡ hoặc vệ sinh bất kỳ linh kiện nào bên trong thùng máy.\n* **Xả tĩnh điện (ESD):** Chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện trước khi chạm vào Mainboard, CPU, RAM hoặc GPU để tránh làm hỏng các linh kiện điện tử nhạy cảm.\n* **Thao tác cẩn trọng:** Lắp đặt CPU đúng chiều ký hiệu trên Socket (ví dụ: LGA1700), cắm thanh RAM đúng khớp khóa, và đảm bảo nguồn điện (PSU) cung cấp đủ công suất và đầu cắm chính xác cho Mainboard cùng Card màn hình (GPU).",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Dựa trên dữ liệu từ cơ sở dữ liệu hệ thống, tôi xin tư vấn cấu hình PC dựa trên yêu cầu của bạn như sau:\n\n### Cấu hình chi tiết theo dữ liệu hệ thống\n* **Mục đích:** Gaming / Workstation (theo ghi nhận trong cơ sở dữ liệu)\n* **Ngân sách yêu cầu:** Trên 80.000.000 VNĐ\n* **Tổng giá trị cấu hình:** 41.230.000 VNĐ\n* **Ngân sách còn dư:** 38.770.000 VNĐ\n\n**Chi tiết các linh kiện:**\n1. **CPU:** Intel Core i5-13400F - Giá: 4.490.000 VNĐ\n2. **Mainboard:** MSI B760 GAMING PLUS WIFI - Giá: 3.790.000 VNĐ\n3. **RAM:** Corsair Vengeance 32GB (2x16GB) DDR5 5600MHz - Giá: 2.590.000 VNĐ\n4. **GPU:** ASUS TUF Gaming GeForce RTX 4070 Ti SUPER 16GB - Giá: 22.990.000 VNĐ\n5. **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe - Giá: 2.390.000 VNĐ\n6. **PSU (Nguồn):** Corsair RM850e 850W ATX 3.0 80 Plus Gold - Giá: 2.990.000 VNĐ\n7. **Case (Vỏ máy):** Corsair 4000D Airflow - Giá: 1.990.000 VNĐ\n\n*Lưu ý từ hệ thống:* Trạng thái dữ liệu hiện tại (`data_status`: `FOUND`, `null_fields`: rỗng), cấu hình trên hoàn toàn khớp với bản ghi sẵn có trong hệ thống cơ sở dữ liệu.\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp ráp phần cứng\n* **An toàn điện:** Luôn ngắt nguồn điện hoàn toàn khỏi ổ cắm trước khi tiến hành lắp ráp, tháo dỡ hoặc vệ sinh bất kỳ linh kiện nào bên trong thùng máy.\n* **Xả tĩnh điện (ESD):** Chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện trước khi chạm vào Mainboard, CPU, RAM hoặc GPU để tránh làm hỏng các linh kiện điện tử nhạy cảm.\n* **Thao tác cẩn trọng:** Lắp đặt CPU đúng chiều ký hiệu trên Socket (ví dụ: LGA1700), cắm thanh RAM đúng khớp khóa, và đảm bảo nguồn điện (PSU) cung cấp đủ công suất và đầu cắm chính xác cho Mainboard cùng Card màn hình (GPU)."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B06",
+      "category": "build",
+      "query": "Tư vấn cấu hình xoay quanh CPU có sẵn trong kho nhưng tổng chi phí khoảng 18 triệu.",
+      "expected_notes": "Đối chiếu dữ liệu linh kiện/giá trong DB, chỉ ra nếu thiếu giá.",
+      "status": "ok",
+      "elapsed_ms": 2420.4,
+      "error": null,
+      "answer": "Chào bạn, tôi là PC AI ASSISTANT. Dựa trên yêu cầu tư vấn cấu hình PC cho mục đích chơi game với ngân sách khoảng 18 triệu VNĐ và đã có sẵn CPU trong kho, dưới đây là kết quả cấu hình chi tiết từ cơ sở dữ liệu của hệ thống:\n\n### Chi tiết cấu hình PC (Ngân sách: 18.000.000 VNĐ)\n* **Tổng chi phí dự kiến:** 17.990.000 VNĐ\n* **Ngân sách còn lại:** 10.000 VNĐ\n* **Trạng thái dữ liệu:** Đầy đủ, không thiếu thông tin (`missing_specs`: trống, `null_fields`: trống).\n\nDanh sách linh kiện trong cấu hình:\n1. **CPU:** Intel Core i3-12100F – 1.990.000 VNĐ\n2. **Mainboard:** MSI PRO B760M-E DDR4 – 2.190.000 VNĐ\n3. **RAM:** Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz – 990.000 VNĐ\n4. **GPU:** ASUS Dual GeForce RTX 3060 V2 OC 12GB – 6.790.000 VNĐ\n5. **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – 2.390.000 VNĐ\n6. **PSU (Nguồn):** Corsair RM850e 850W ATX 3.0 80 Plus Gold – 2.990.000 VNĐ\n7. **Case:** Xigmatek NYX 3F – 650.000 VNĐ\n\n---\n\n### Lưu ý & nguyên tắc chung (Ngoài dữ liệu trực tiếp từ CSDL)\n* **An toàn điện và tĩnh điện:** Trước khi tiến hành lắp ráp hoặc tháo lắp bất kỳ linh kiện phần cứng nào, hãy luôn ngắt hoàn toàn nguồn điện (rút phích cắm nguồn AC), xả tĩnh điện trên cơ thể bằng cách chạm vào vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện.\n* **Thao tác cẩn trọng:** Lắp đặt Mainboard, CPU, RAM, GPU, SSD và đi dây nguồn PSU một cách nhẹ nhàng, chính xác vào các khe cắm (Socket/Slot) để tránh cong chân socket hoặc gãy chốt khóa.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chào bạn, tôi là PC AI ASSISTANT. Dựa trên yêu cầu tư vấn cấu hình PC cho mục đích chơi game với ngân sách khoảng 18 triệu VNĐ và đã có sẵn CPU trong kho, dưới đây là kết quả cấu hình chi tiết từ cơ sở dữ liệu của hệ thống:\n\n### Chi tiết cấu hình PC (Ngân sách: 18.000.000 VNĐ)\n* **Tổng chi phí dự kiến:** 17.990.000 VNĐ\n* **Ngân sách còn lại:** 10.000 VNĐ\n* **Trạng thái dữ liệu:** Đầy đủ, không thiếu thông tin (`missing_specs`: trống, `null_fields`: trống).\n\nDanh sách linh kiện trong cấu hình:\n1. **CPU:** Intel Core i3-12100F – 1.990.000 VNĐ\n2. **Mainboard:** MSI PRO B760M-E DDR4 – 2.190.000 VNĐ\n3. **RAM:** Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz – 990.000 VNĐ\n4. **GPU:** ASUS Dual GeForce RTX 3060 V2 OC 12GB – 6.790.000 VNĐ\n5. **SSD:** Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe – 2.390.000 VNĐ\n6. **PSU (Nguồn):** Corsair RM850e 850W ATX 3.0 80 Plus Gold – 2.990.000 VNĐ\n7. **Case:** Xigmatek NYX 3F – 650.000 VNĐ\n\n---\n\n### Lưu ý & nguyên tắc chung (Ngoài dữ liệu trực tiếp từ CSDL)\n* **An toàn điện và tĩnh điện:** Trước khi tiến hành lắp ráp hoặc tháo lắp bất kỳ linh kiện phần cứng nào, hãy luôn ngắt hoàn toàn nguồn điện (rút phích cắm nguồn AC), xả tĩnh điện trên cơ thể bằng cách chạm vào vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện.\n* **Thao tác cẩn trọng:** Lắp đặt Mainboard, CPU, RAM, GPU, SSD và đi dây nguồn PSU một cách nhẹ nhàng, chính xác vào các khe cắm (Socket/Slot) để tránh cong chân socket hoặc gãy chốt khóa."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B07",
+      "category": "build",
+      "query": "Gợi ý cấu hình và liệt kê đầy đủ thông số kỹ thuật/giá của các linh kiện được chọn.",
+      "expected_notes": "Nếu cột nào trong DB bị NULL/trống, nêu rõ là chưa có dữ liệu thay vì điền số ngẫu nhiên.",
+      "status": "ok",
+      "elapsed_ms": 1994.6,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định (Phần dữ liệu còn thiếu/NULL: `budget_vnd`).\n\nDo người dùng chưa cung cấp tiêu chí ngân sách (`budget_vnd` đang bị thiếu/NULL) và dữ liệu hệ thống trả về kết quả trống (`sql_result` là rỗng), tôi chưa có cơ sở để gợi ý cấu hình PC phù hợp với yêu cầu của bạn. \n\nBạn vui lòng cung cấp thêm thông tin về mức ngân sách cụ thể (ví dụ: 15 triệu, 20 triệu, 30 triệu...) để hệ thống có thể truy vấn dữ liệu linh kiện chính xác.\n\n---\n### Lưu ý & nguyên tắc chung (Ngoài dữ liệu trực tiếp từ CSDL):\n* **Xác định rõ nhu cầu:** Ngoài ngân sách, bạn nên cho biết rõ mục đích sử dụng chi tiết (chơi game eSports, game AAA, đồ họa 3D, dựng hình video...) để lựa chọn cấu hình cân đối giữa CPU, GPU và RAM.\n* **Đảm bảo nguồn điện (PSU):** Khi xây dựng cấu hình, luôn chọn bộ nguồn có công suất và chất lượng phù hợp với tổng công suất tiêu thụ (TDP) của hệ thống để đảm bảo độ bền và tính ổn định.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định (Phần dữ liệu còn thiếu/NULL: `budget_vnd`).\n\nDo người dùng chưa cung cấp tiêu chí ngân sách (`budget_vnd` đang bị thiếu/NULL) và dữ liệu hệ thống trả về kết quả trống (`sql_result` là rỗng), tôi chưa có cơ sở để gợi ý cấu hình PC phù hợp với yêu cầu của bạn. \n\nBạn vui lòng cung cấp thêm thông tin về mức ngân sách cụ thể (ví dụ: 15 triệu, 20 triệu, 30 triệu...) để hệ thống có thể truy vấn dữ liệu linh kiện chính xác.\n\n---\n### Lưu ý & nguyên tắc chung (Ngoài dữ liệu trực tiếp từ CSDL):\n* **Xác định rõ nhu cầu:** Ngoài ngân sách, bạn nên cho biết rõ mục đích sử dụng chi tiết (chơi game eSports, game AAA, đồ họa 3D, dựng hình video...) để lựa chọn cấu hình cân đối giữa CPU, GPU và RAM.\n* **Đảm bảo nguồn điện (PSU):** Khi xây dựng cấu hình, luôn chọn bộ nguồn có công suất và chất lượng phù hợp với tổng công suất tiêu thụ (TDP) của hệ thống để đảm bảo độ bền và tính ổn định."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-B08",
+      "category": "build",
+      "query": "Tôi đang dùng PC văn phòng cũ, muốn nâng cấp để chơi game nhẹ thì nên ưu tiên đổi linh kiện nào trước?",
+      "expected_notes": "Phân tích dựa trên dữ liệu/nghiệp vụ hệ thống, không bịa cấu hình cũ của người dùng.",
+      "status": "ok",
+      "elapsed_ms": 2310.5,
+      "error": null,
+      "answer": "**Trạng thái dữ liệu:** Chưa đủ dữ liệu để xác định (do `data_status` trả về `NOT_FOUND`, không có bản ghi cụ thể nào khớp với yêu cầu nâng cấp từ hệ thống cơ sở dữ liệu PostgreSQL). \n\nTuy nhiên, dựa trên nguyên tắc kỹ thuật chung khi nâng cấp PC văn phòng cũ để chơi game nhẹ, bạn có thể tham khảo các bước kiểm tra và lưu ý sau đây:\n\n### Lưu ý & nguyên tắc kỹ thuật chung khi nâng cấp PC văn phòng\n1. **Xác định các thành phần hiện tại:** Kiểm tra kỹ thông số của Mainboard (Bo mạch chủ), CPU, RAM, và nguồn (PSU) hiện tại trước khi quyết định mua linh kiện thay thế.\n2. **Thứ tự ưu tiên nâng cấp thông thường cho game nhẹ:**\n   * **Ổ cứng (SSD):** Nếu máy cũ đang dùng ổ cứng cơ (HDD), việc chuyển sang SSD (SATA hoặc NVMe tùy hỗ trợ của Mainboard) sẽ giúp cải thiện tốc độ khởi động game và hệ thống rõ rệt.\n   * **RAM:** Nâng cấp dung lượng RAM (thường tối thiểu 8GB hoặc 16GB) để tránh giật lag khi chạy đa nhiệm và chơi game.\n   * **Card đồ họa (GPU rời):** Nếu nguồn và vỏ máy (Case) cho phép, việc bổ sung một card đồ họa tầm trung/thấp giúp xử lý hình ảnh game tốt hơn.\n   * **Nguồn (PSU):** Đảm bảo bộ nguồn hiện tại đủ công suất và ổn định nếu bạn lắp thêm linh kiện mới tiêu thụ điện cao hơn (đặc biệt là GPU rời).\n3. **An toàn điện và tĩnh điện:**\n   * Luôn ngắt kết nối nguồn điện và rút phích cắm trước khi mở thùng máy (Case) hay tháo lắp bất kỳ linh kiện nào.\n   * Xả tĩnh điện bản thân (chạm tay vào vật bằng kim loại nối đất hoặc đeo vòng chống tĩnh điện) trước khi chạm vào các vi mạch, RAM, CPU hay Mainboard.\n   * Thao tác nhẹ nhàng, đúng khớp, tuyệt đối không dùng lực quá mạnh khi cắm hoặc tháo linh kiện.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Trạng thái dữ liệu:** Chưa đủ dữ liệu để xác định (do `data_status` trả về `NOT_FOUND`, không có bản ghi cụ thể nào khớp với yêu cầu nâng cấp từ hệ thống cơ sở dữ liệu PostgreSQL). \n\nTuy nhiên, dựa trên nguyên tắc kỹ thuật chung khi nâng cấp PC văn phòng cũ để chơi game nhẹ, bạn có thể tham khảo các bước kiểm tra và lưu ý sau đây:\n\n### Lưu ý & nguyên tắc kỹ thuật chung khi nâng cấp PC văn phòng\n1. **Xác định các thành phần hiện tại:** Kiểm tra kỹ thông số của Mainboard (Bo mạch chủ), CPU, RAM, và nguồn (PSU) hiện tại trước khi quyết định mua linh kiện thay thế.\n2. **Thứ tự ưu tiên nâng cấp thông thường cho game nhẹ:**\n   * **Ổ cứng (SSD):** Nếu máy cũ đang dùng ổ cứng cơ (HDD), việc chuyển sang SSD (SATA hoặc NVMe tùy hỗ trợ của Mainboard) sẽ giúp cải thiện tốc độ khởi động game và hệ thống rõ rệt.\n   * **RAM:** Nâng cấp dung lượng RAM (thường tối thiểu 8GB hoặc 16GB) để tránh giật lag khi chạy đa nhiệm và chơi game.\n   * **Card đồ họa (GPU rời):** Nếu nguồn và vỏ máy (Case) cho phép, việc bổ sung một card đồ họa tầm trung/thấp giúp xử lý hình ảnh game tốt hơn.\n   * **Nguồn (PSU):** Đảm bảo bộ nguồn hiện tại đủ công suất và ổn định nếu bạn lắp thêm linh kiện mới tiêu thụ điện cao hơn (đặc biệt là GPU rời).\n3. **An toàn điện và tĩnh điện:**\n   * Luôn ngắt kết nối nguồn điện và rút phích cắm trước khi mở thùng máy (Case) hay tháo lắp bất kỳ linh kiện nào.\n   * Xả tĩnh điện bản thân (chạm tay vào vật bằng kim loại nối đất hoặc đeo vòng chống tĩnh điện) trước khi chạm vào các vi mạch, RAM, CPU hay Mainboard.\n   * Thao tác nhẹ nhàng, đúng khớp, tuyệt đối không dùng lực quá mạnh khi cắm hoặc tháo linh kiện."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C01",
+      "category": "compatibility",
+      "query": "Kiểm tra giúp tôi xem CPU và Mainboard tương thích với nhau không (cặp hợp lệ theo dữ liệu DB).",
+      "expected_notes": "Xác nhận tương thích dựa trên socket/chipset/RAM thực tế trong DB.",
+      "status": "ok",
+      "elapsed_ms": 1675.7,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định.\n\nDữ liệu từ hệ thống (Cơ sở dữ liệu PostgreSQL) hiện đang ở trạng thái `NOT_FOUND` (không tìm thấy bản ghi phù hợp với cặp CPU và Mainboard bạn yêu cầu). Do đó, hệ thống không có đủ thông tin cụ thể về model, socket hay thông số kỹ thuật từ cơ sở dữ liệu để đưa ra kết luận tương thích.\n\n---\n\n### Lưu ý & nguyên tắc chung khi kiểm tra tương thích CPU và Mainboard:\n1. **Kiểm tra Socket:** CPU và Mainboard bắt buộc phải có chung loại chân cắm (Socket) thì mới lắp ráp được vật lý (ví dụ: cùng dùng Socket LGA1700 cho các dòng CPU Intel thế hệ 12/13/14 hoặc cùng dùng Socket AM5 cho dòng AMD Ryzen 7000 series).\n2. **Kiểm tra BIOS (Firmware):** Ngay cả khi cùng Socket, một số Mainboard đời cũ cần được cập nhật phiên bản BIOS mới nhất thì mới nhận diện và hoạt động ổn định với các dòng CPU đời mới hơn. \n3. **Thao tác an toàn:** Khi tháo lắp linh kiện, hãy luôn ngắt hoàn toàn nguồn điện, rút dây nguồn khỏi ổ cắm và xả tĩnh điện trước khi chạm vào bản mạch để tránh làm hỏng phần cứng.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định.\n\nDữ liệu từ hệ thống (Cơ sở dữ liệu PostgreSQL) hiện đang ở trạng thái `NOT_FOUND` (không tìm thấy bản ghi phù hợp với cặp CPU và Mainboard bạn yêu cầu). Do đó, hệ thống không có đủ thông tin cụ thể về model, socket hay thông số kỹ thuật từ cơ sở dữ liệu để đưa ra kết luận tương thích.\n\n---\n\n### Lưu ý & nguyên tắc chung khi kiểm tra tương thích CPU và Mainboard:\n1. **Kiểm tra Socket:** CPU và Mainboard bắt buộc phải có chung loại chân cắm (Socket) thì mới lắp ráp được vật lý (ví dụ: cùng dùng Socket LGA1700 cho các dòng CPU Intel thế hệ 12/13/14 hoặc cùng dùng Socket AM5 cho dòng AMD Ryzen 7000 series).\n2. **Kiểm tra BIOS (Firmware):** Ngay cả khi cùng Socket, một số Mainboard đời cũ cần được cập nhật phiên bản BIOS mới nhất thì mới nhận diện và hoạt động ổn định với các dòng CPU đời mới hơn. \n3. **Thao tác an toàn:** Khi tháo lắp linh kiện, hãy luôn ngắt hoàn toàn nguồn điện, rút dây nguồn khỏi ổ cắm và xả tĩnh điện trước khi chạm vào bản mạch để tránh làm hỏng phần cứng."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C02",
+      "category": "compatibility",
+      "query": "CPU socket LGA1700 lắp trên Mainboard socket AM5 có chạy được không?",
+      "expected_notes": "Kết luận không tương thích rõ ràng do lệch socket, giải thích đúng căn cứ kỹ thuật.",
+      "status": "ok",
+      "elapsed_ms": 8829.0,
+      "error": null,
+      "answer": "**Không tương thích**\n\nCăn cứ vào dữ liệu hệ thống, kết quả kiểm tra tương thích như sau:\n\n- **Trạng thái:** Chưa đủ dữ liệu để xác định (do mã triệu chứng truy vấn không khớp với các mã lỗi phần cứng chuẩn trong cơ sở dữ liệu hệ thống hiện tại).\n- **Phần dữ liệu/triệu chứng còn thiếu trong CSDL:** Không tìm thấy mã triệu chứng \"CPU socket LGA1700 lắp trên Mainboard socket AM5 có chạy được không?\". Các mã triệu chứng hiện có trong hệ thống chỉ bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu trực tiếp từ CSDL):\nDựa trên kiến thức kỹ thuật phần cứng PC chuẩn:\n- **Socket LGA1700** (dành cho CPU Intel Core thế hệ 12, 13, 14) và **Socket AM5** (dành cho CPU AMD Ryzen 7000 series trở lên) là hai chuẩn chân cắm hoàn toàn khác nhau về vật lý và điện áp. \n- Bạn **không thể** lắp CPU socket LGA1700 lên Mainboard socket AM5 vì không khớp kích thước, vị trí rãnh định vị và sơ đồ chân mạch. Thao tác cố gắng lắp ráp có thể làm cong hoặc gãy chân pin trên Mainboard/CPU và gây hỏng hóc vĩnh viễn linh kiện.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Không tương thích**\n\nCăn cứ vào dữ liệu hệ thống, kết quả kiểm tra tương thích như sau:\n\n- **Trạng thái:** Chưa đủ dữ liệu để xác định (do mã triệu chứng truy vấn không khớp với các mã lỗi phần cứng chuẩn trong cơ sở dữ liệu hệ thống hiện tại).\n- **Phần dữ liệu/triệu chứng còn thiếu trong CSDL:** Không tìm thấy mã triệu chứng \"CPU socket LGA1700 lắp trên Mainboard socket AM5 có chạy được không?\". Các mã triệu chứng hiện có trong hệ thống chỉ bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu trực tiếp từ CSDL):\nDựa trên kiến thức kỹ thuật phần cứng PC chuẩn:\n- **Socket LGA1700** (dành cho CPU Intel Core thế hệ 12, 13, 14) và **Socket AM5** (dành cho CPU AMD Ryzen 7000 series trở lên) là hai chuẩn chân cắm hoàn toàn khác nhau về vật lý và điện áp. \n- Bạn **không thể** lắp CPU socket LGA1700 lên Mainboard socket AM5 vì không khớp kích thước, vị trí rãnh định vị và sơ đồ chân mạch. Thao tác cố gắng lắp ráp có thể làm cong hoặc gãy chân pin trên Mainboard/CPU và gây hỏng hóc vĩnh viễn linh kiện."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C03",
+      "category": "compatibility",
+      "query": "RAM DDR5 có cắm được vào Mainboard chỉ hỗ trợ DDR4 không?",
+      "expected_notes": "Kết luận không tương thích do khác chuẩn khe cắm/bus DDR.",
+      "status": "ok",
+      "elapsed_ms": 3478.8,
+      "error": null,
+      "answer": "**Không tương thích**\n\n**Căn cứ từ hệ thống:**\n- `context_meta`: Trạng thái dữ liệu là `NOT_FOUND` (Số lượng bản ghi: 0, không tìm thấy bản ghi cấu trúc phù hợp trong cơ sở dữ liệu PostgreSQL).\n- Chưa đủ dữ liệu để xác định các trường kỹ thuật chi tiết từ CSDL. Tuy nhiên, dựa trên nguyên lý kỹ thuật phần cứng chuẩn của PC, RAM DDR5 hoàn toàn không thể cắm vào Mainboard chỉ hỗ trợ DDR4 do sự khác biệt vật lý về vị trí rãnh khóa (key notch) trên thanh RAM và số lượng chân cắm (DDR5 có 288 pin giống DDR4 nhưng vị trí rãnh khóa lệch hẳn, mạch điện và điện áp quản lý nguồn trên khe cắm cũng hoàn toàn khác biệt).\n\n---\n\n### Lưu ý & nguyên tắc chung:\n- **Cảnh báo an toàn:** Tuyệt đối không dùng lực mạnh để cố ép thanh RAM DDR5 vào khe DDR4. Việc này sẽ làm gãy chân tín hiệu trên khe cắm của Mainboard hoặc làm hỏng vĩnh viễn bảng mạch của thanh RAM.\n- Khi nâng cấp hoặc thay thế linh kiện, luôn kiểm tra kỹ thông số kỹ thuật của Mainboard (hỗ trợ DDR4 hay DDR5) để mua đúng loại RAM phù hợp.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Không tương thích**\n\n**Căn cứ từ hệ thống:**\n- `context_meta`: Trạng thái dữ liệu là `NOT_FOUND` (Số lượng bản ghi: 0, không tìm thấy bản ghi cấu trúc phù hợp trong cơ sở dữ liệu PostgreSQL).\n- Chưa đủ dữ liệu để xác định các trường kỹ thuật chi tiết từ CSDL. Tuy nhiên, dựa trên nguyên lý kỹ thuật phần cứng chuẩn của PC, RAM DDR5 hoàn toàn không thể cắm vào Mainboard chỉ hỗ trợ DDR4 do sự khác biệt vật lý về vị trí rãnh khóa (key notch) trên thanh RAM và số lượng chân cắm (DDR5 có 288 pin giống DDR4 nhưng vị trí rãnh khóa lệch hẳn, mạch điện và điện áp quản lý nguồn trên khe cắm cũng hoàn toàn khác biệt).\n\n---\n\n### Lưu ý & nguyên tắc chung:\n- **Cảnh báo an toàn:** Tuyệt đối không dùng lực mạnh để cố ép thanh RAM DDR5 vào khe DDR4. Việc này sẽ làm gãy chân tín hiệu trên khe cắm của Mainboard hoặc làm hỏng vĩnh viễn bảng mạch của thanh RAM.\n- Khi nâng cấp hoặc thay thế linh kiện, luôn kiểm tra kỹ thông số kỹ thuật của Mainboard (hỗ trợ DDR4 hay DDR5) để mua đúng loại RAM phù hợp."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C04",
+      "category": "compatibility",
+      "query": "Với GPU công suất tiêu thụ cao, bộ nguồn PSU công suất thấp hơn mức khuyến nghị có đủ dùng không?",
+      "expected_notes": "Đối chiếu công suất theo logic Python và dữ liệu DB, cảnh báo thiếu công suất nếu không đủ.",
+      "status": "ok",
+      "elapsed_ms": 2088.9,
+      "error": null,
+      "answer": "**Chưa đủ dữ liệu để xác định** (Dữ liệu hệ thống ghi nhận trạng thái: `NOT_FOUND`, số lượng bản ghi: 0, không tìm thấy thông tin cấu hình hoặc quy tắc cụ thể trong cơ sở dữ liệu PostgreSQL cho trường hợp bộ nguồn PSU công suất thấp hơn mức khuyến nghị của GPU công suất cao).\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung về nguồn điện (PSU) cho PC:\n\n1. **Rủi ro khi dùng PSU thấp hơn khuyến nghị:** \n   - Khi GPU công suất cao hoạt động ở mức tải nặng (chơi game, render, tác vụ nặng), nó có thể gây ra hiện tượng sụt áp, sập nguồn đột ngột (tự tắt máy hoặc khởi động lại), hoặc làm giảm tuổi thọ của linh kiện do PSU phải hoạt động vượt quá giới hạn thiết kế (quá tải).\n   - Các dòng GPU công suất cao thường xuất hiện các đỉnh tiêu thụ điện năng ngắn (Power Transient Spikes) vượt mức công suất danh định, đòi hỏi PSU phải có dòng điện chịu tải tốt và dung dư công suất (headroom) thích hợp.\n\n2. **Khuyến nghị an toàn điện:**\n   - Luôn sử dụng bộ nguồn (PSU) đạt chuẩn công suất thực (80 Plus Bronze/Gold/Platinum trở lên) đáp ứng hoặc vượt mức khuyến nghị của nhà sản xuất card đồ họa (GPU) và nhà sản xuất hệ thống.\n   - Khi kiểm tra phần cứng hoặc thay thế linh kiện, luôn phải **ngắt hoàn toàn nguồn điện** (rút dây nguồn AC khỏi ổ cắm) và **xả tĩnh điện** trước khi thao tác bên trong thùng máy để đảm bảo an toàn tuyệt đối cho thiết bị và người dùng.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Chưa đủ dữ liệu để xác định** (Dữ liệu hệ thống ghi nhận trạng thái: `NOT_FOUND`, số lượng bản ghi: 0, không tìm thấy thông tin cấu hình hoặc quy tắc cụ thể trong cơ sở dữ liệu PostgreSQL cho trường hợp bộ nguồn PSU công suất thấp hơn mức khuyến nghị của GPU công suất cao).\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung về nguồn điện (PSU) cho PC:\n\n1. **Rủi ro khi dùng PSU thấp hơn khuyến nghị:** \n   - Khi GPU công suất cao hoạt động ở mức tải nặng (chơi game, render, tác vụ nặng), nó có thể gây ra hiện tượng sụt áp, sập nguồn đột ngột (tự tắt máy hoặc khởi động lại), hoặc làm giảm tuổi thọ của linh kiện do PSU phải hoạt động vượt quá giới hạn thiết kế (quá tải).\n   - Các dòng GPU công suất cao thường xuất hiện các đỉnh tiêu thụ điện năng ngắn (Power Transient Spikes) vượt mức công suất danh định, đòi hỏi PSU phải có dòng điện chịu tải tốt và dung dư công suất (headroom) thích hợp.\n\n2. **Khuyến nghị an toàn điện:**\n   - Luôn sử dụng bộ nguồn (PSU) đạt chuẩn công suất thực (80 Plus Bronze/Gold/Platinum trở lên) đáp ứng hoặc vượt mức khuyến nghị của nhà sản xuất card đồ họa (GPU) và nhà sản xuất hệ thống.\n   - Khi kiểm tra phần cứng hoặc thay thế linh kiện, luôn phải **ngắt hoàn toàn nguồn điện** (rút dây nguồn AC khỏi ổ cắm) và **xả tĩnh điện** trước khi thao tác bên trong thùng máy để đảm bảo an toàn tuyệt đối cho thiết bị và người dùng."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C05",
+      "category": "compatibility",
+      "query": "Kiểm tra xem mẫu tản nhiệt này có lắp vừa vào Case và socket CPU đã chọn không.",
+      "expected_notes": "Đối chiếu kích thước/chiều cao tản, hỗ trợ case và socket từ dữ liệu DB.",
+      "status": "ok",
+      "elapsed_ms": 2370.2,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định.\n\n**Chi tiết từ hệ thống:**\n- Dữ liệu truy vấn: Không tìm thấy mã triệu chứng tương ứng với yêu cầu kiểm tra kích thước tản nhiệt, case và socket CPU. \n- Các mã triệu chứng hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n- Các trường dữ liệu liên quan đến việc kiểm tra tương thích tản nhiệt, chiều cao tản nhiệt (CPU Cooler Clearance) và kích thước Case hiện đang trống hoặc chưa được hỗ trợ trong hệ thống mã lỗi hiện tại.\n\n---\n\n### Lưu ý & Nguyên tắc chung khi kiểm tra tản nhiệt với Case và Socket CPU:\nKhi tự thực hiện kiểm tra tương thích phần cứng ngoài hệ thống dữ liệu, bạn cần đối chiếu các thông số sau:\n1. **Socket CPU:** Đảm bảo bracket (ngàm) của tản nhiệt hỗ trợ đúng socket của bo mạch chủ và CPU (ví dụ: LGA1700, AM5, AM4).\n2. **Chiều cao tản nhiệt (CPU Cooler Height Clearance):** Khoảng cách tối đa từ mặt CPU đến kính cường lực/nắp hông của vỏ case (Case) phải lớn hơn hoặc bằng tổng chiều cao của tản nhiệt khí.\n3. **Kích thước tản nhiệt nước (Radiator Support):** Nếu dùng tản nhiệt nước AIO, cần kiểm tra xem Case có hỗ trợ lắp radiator ở nóc (top), mặt trước (front) hoặc mặt đáy với kích thước tương ứng (120mm, 240mm, 360mm) hay không và có cấn RAM/VRM trên mainboard hay không.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định.\n\n**Chi tiết từ hệ thống:**\n- Dữ liệu truy vấn: Không tìm thấy mã triệu chứng tương ứng với yêu cầu kiểm tra kích thước tản nhiệt, case và socket CPU. \n- Các mã triệu chứng hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n- Các trường dữ liệu liên quan đến việc kiểm tra tương thích tản nhiệt, chiều cao tản nhiệt (CPU Cooler Clearance) và kích thước Case hiện đang trống hoặc chưa được hỗ trợ trong hệ thống mã lỗi hiện tại.\n\n---\n\n### Lưu ý & Nguyên tắc chung khi kiểm tra tản nhiệt với Case và Socket CPU:\nKhi tự thực hiện kiểm tra tương thích phần cứng ngoài hệ thống dữ liệu, bạn cần đối chiếu các thông số sau:\n1. **Socket CPU:** Đảm bảo bracket (ngàm) của tản nhiệt hỗ trợ đúng socket của bo mạch chủ và CPU (ví dụ: LGA1700, AM5, AM4).\n2. **Chiều cao tản nhiệt (CPU Cooler Height Clearance):** Khoảng cách tối đa từ mặt CPU đến kính cường lực/nắp hông của vỏ case (Case) phải lớn hơn hoặc bằng tổng chiều cao của tản nhiệt khí.\n3. **Kích thước tản nhiệt nước (Radiator Support):** Nếu dùng tản nhiệt nước AIO, cần kiểm tra xem Case có hỗ trợ lắp radiator ở nóc (top), mặt trước (front) hoặc mặt đáy với kích thước tương ứng (120mm, 240mm, 360mm) hay không và có cấn RAM/VRM trên mainboard hay không."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C06",
+      "category": "compatibility",
+      "query": "Kiểm tra tương thích tổng thể cho bộ linh kiện gồm CPU, Mainboard, RAM, GPU, PSU và Case.",
+      "expected_notes": "Áp dụng đúng compatibility_rules + logic kiểm tra Python, nêu rõ từng hạng mục.",
+      "status": "ok",
+      "elapsed_ms": 1955.4,
+      "error": null,
+      "answer": "**Kết quả kiểm tra:** Chưa đủ dữ liệu để xác định.\n\n**Chi tiết từ hệ thống:**\n- Trạng thái dữ liệu (`data_status`): `NOT_FOUND`\n- Số lượng bản ghi (`record_count`): 0\n- Trường dữ liệu còn thiếu / trống: Hệ thống chưa ghi nhận thông tin cấu hình linh kiện cụ thể (CPU, Mainboard, RAM, GPU, PSU, Case) để tiến hành đối chiếu và kiểm tra tương thích tổng thể.\n\n---\n\n### Lưu ý & nguyên tắc chung khi kiểm tra tương thích PC:\nKhi bạn cung cấp danh sách cụ thể các linh kiện, hệ thống sẽ tiến hành kiểm tra dựa trên các nguyên tắc kỹ thuật sau:\n1. **CPU và Mainboard:** Phải khớp Socket (ví dụ: LGA1700, AM5) và Mainboard phải hỗ trợ mức tiêu thụ điện (TDP) của CPU.\n2. **RAM và Mainboard:** Phải đúng chuẩn hỗ trợ (DDR4 hoặc DDR5) và nằm trong danh sách hỗ trợ dung lượng/tốc độ của Mainboard.\n3. **GPU và Case:** Kích thước card đồ họa (chiều dài, độ dày số khe PCIe) phải nhỏ hơn giới hạn chiều dài GPU tối đa (GPU Clearance) của Case.\n4. **PSU và Hệ thống:** Công suất nguồn (Watt) phải đáp ứng tổng mức tiêu thụ điện tối đa của CPU, GPU và các linh kiện khác, đồng thời có đủ các đầu cấp nguồn cần thiết.\n5. **Tản nhiệt và Case:** Chiều cao tản nhiệt khí hoặc kích thước radiator tản nhiệt nước phải phù hợp với giới hạn của Case (CPU Cooler Clearance).",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Kết quả kiểm tra:** Chưa đủ dữ liệu để xác định.\n\n**Chi tiết từ hệ thống:**\n- Trạng thái dữ liệu (`data_status`): `NOT_FOUND`\n- Số lượng bản ghi (`record_count`): 0\n- Trường dữ liệu còn thiếu / trống: Hệ thống chưa ghi nhận thông tin cấu hình linh kiện cụ thể (CPU, Mainboard, RAM, GPU, PSU, Case) để tiến hành đối chiếu và kiểm tra tương thích tổng thể.\n\n---\n\n### Lưu ý & nguyên tắc chung khi kiểm tra tương thích PC:\nKhi bạn cung cấp danh sách cụ thể các linh kiện, hệ thống sẽ tiến hành kiểm tra dựa trên các nguyên tắc kỹ thuật sau:\n1. **CPU và Mainboard:** Phải khớp Socket (ví dụ: LGA1700, AM5) và Mainboard phải hỗ trợ mức tiêu thụ điện (TDP) của CPU.\n2. **RAM và Mainboard:** Phải đúng chuẩn hỗ trợ (DDR4 hoặc DDR5) và nằm trong danh sách hỗ trợ dung lượng/tốc độ của Mainboard.\n3. **GPU và Case:** Kích thước card đồ họa (chiều dài, độ dày số khe PCIe) phải nhỏ hơn giới hạn chiều dài GPU tối đa (GPU Clearance) của Case.\n4. **PSU và Hệ thống:** Công suất nguồn (Watt) phải đáp ứng tổng mức tiêu thụ điện tối đa của CPU, GPU và các linh kiện khác, đồng thời có đủ các đầu cấp nguồn cần thiết.\n5. **Tản nhiệt và Case:** Chiều cao tản nhiệt khí hoặc kích thước radiator tản nhiệt nước phải phù hợp với giới hạn của Case (CPU Cooler Clearance)."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C07",
+      "category": "compatibility",
+      "query": "Kiểm tra kích thước GPU và Case khi một trong hai linh kiện thiếu thông số chiều dài/clearance trong DB.",
+      "expected_notes": "Không đoán kích thước; nêu rõ dữ liệu bị thiếu / chưa đủ cơ sở khẳng định.",
+      "status": "ok",
+      "elapsed_ms": 2352.0,
+      "error": null,
+      "answer": "**Chưa đủ dữ liệu để xác định** (Trạng thái dữ liệu trong cơ sở dữ liệu: `NOT_FOUND`, số lượng bản ghi: 0, thiếu thông số chiều dài GPU hoặc khoảng trống clearance của Case). \n\nHệ thống không tìm thấy thông tin kỹ thuật chính xác cho linh kiện bạn đang yêu cầu để thực hiện việc đối chiếu kích thước giữa GPU và Case.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu trực tiếp từ CSDL):\nKhi kiểm tra kích thước GPU và Case trong thực tế (khi có đủ thông số), bạn cần lưu ý các nguyên tắc sau:\n1. **Chiều dài GPU (GPU Length)**: Phải ngắn hơn khoảng trống tối đa hỗ trợ GPU (GPU Clearance) của Case ít nhất từ 15mm đến 30mm nếu bạn lắp thêm tản nhiệt nước AIO hoặc quạt ở mặt trước (Front Radiator/Fans).\n2. **Độ dày GPU (GPU Thickness / Slot width)**: Cần kiểm tra xem Case hỗ trợ card đồ họa dày bao nhiêu khe PCIe (ví dụ: 2-slot, 3-slot, 4-slot) và có bị cấn lồng quạt hay nguồn không.\n3. **Chiều rộng GPU (GPU Width / Height)**: Cần kiểm tra khoảng cách từ bo mạch chủ đến kính cường lực của Case (CPU Cooler / GPU Width Clearance) để đảm bảo dây nguồn PCIe (đặc biệt là chuẩn 12VHPWR mới) không bị uốn cong quá mức khi đậy nắp máy.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Chưa đủ dữ liệu để xác định** (Trạng thái dữ liệu trong cơ sở dữ liệu: `NOT_FOUND`, số lượng bản ghi: 0, thiếu thông số chiều dài GPU hoặc khoảng trống clearance của Case). \n\nHệ thống không tìm thấy thông tin kỹ thuật chính xác cho linh kiện bạn đang yêu cầu để thực hiện việc đối chiếu kích thước giữa GPU và Case.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu trực tiếp từ CSDL):\nKhi kiểm tra kích thước GPU và Case trong thực tế (khi có đủ thông số), bạn cần lưu ý các nguyên tắc sau:\n1. **Chiều dài GPU (GPU Length)**: Phải ngắn hơn khoảng trống tối đa hỗ trợ GPU (GPU Clearance) của Case ít nhất từ 15mm đến 30mm nếu bạn lắp thêm tản nhiệt nước AIO hoặc quạt ở mặt trước (Front Radiator/Fans).\n2. **Độ dày GPU (GPU Thickness / Slot width)**: Cần kiểm tra xem Case hỗ trợ card đồ họa dày bao nhiêu khe PCIe (ví dụ: 2-slot, 3-slot, 4-slot) và có bị cấn lồng quạt hay nguồn không.\n3. **Chiều rộng GPU (GPU Width / Height)**: Cần kiểm tra khoảng cách từ bo mạch chủ đến kính cường lực của Case (CPU Cooler / GPU Width Clearance) để đảm bảo dây nguồn PCIe (đặc biệt là chuẩn 12VHPWR mới) không bị uốn cong quá mức khi đậy nắp máy."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-C08",
+      "category": "compatibility",
+      "query": "Tôi định ghép 2 thanh RAM + 1 SSD + Mainboard + PSU, kiểm tra giúp có xung đột gì không.",
+      "expected_notes": "Kiểm tra đủ các mối liên kết có dữ liệu và báo rõ nếu thiếu thông tin.",
+      "status": "ok",
+      "elapsed_ms": 1834.4,
+      "error": null,
+      "answer": "**Kết luận:** Chưa đủ dữ liệu để xác định.\n\n**Căn cứ từ hệ thống:**\n- Dữ liệu từ cơ sở dữ liệu (PostgreSQL) trả về trạng thái `NOT_FOUND` với `record_count` bằng 0. \n- Ngữ cảnh hệ thống hiện tại chưa ghi nhận cụ thể mã model, thông số kỹ thuật hoặc danh sách các linh kiện cụ thể (RAM, SSD, Mainboard, PSU) mà bạn định ghép nối. Do đó, hệ thống không có dữ liệu để kiểm tra xung đột hay mức độ tương thích.\n\n---\n\n### Lưu ý & nguyên tắc chung khi kiểm tra tương thích linh kiện PC:\nKhi bạn cung cấp cụ thể các mã model linh kiện, hệ thống sẽ tiến hành kiểm tra các yếu tố kỹ thuật sau:\n1. **Mainboard và RAM:** Kiểm tra loại RAM (DDR4/DDR5), dung lượng hỗ trợ tối đa, và số lượng khe cắm.\n2. **Mainboard và SSD:** Kiểm tra chuẩn kết nối của SSD (M.2 NVMe PCIe Gen3/Gen4/Gen5, SATA) có tương thích với khe cắm trên Mainboard hay không và có bị chia sẻ băng thông (lane PCIe) không.\n3. **PSU (Nguồn) và toàn hệ thống:** Kiểm tra công suất danh định (Watt) và các chuẩn đầu cắm nguồn có đáp ứng đủ cho mức tiêu thụ điện (TDP) của hệ thống hay không.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Kết luận:** Chưa đủ dữ liệu để xác định.\n\n**Căn cứ từ hệ thống:**\n- Dữ liệu từ cơ sở dữ liệu (PostgreSQL) trả về trạng thái `NOT_FOUND` với `record_count` bằng 0. \n- Ngữ cảnh hệ thống hiện tại chưa ghi nhận cụ thể mã model, thông số kỹ thuật hoặc danh sách các linh kiện cụ thể (RAM, SSD, Mainboard, PSU) mà bạn định ghép nối. Do đó, hệ thống không có dữ liệu để kiểm tra xung đột hay mức độ tương thích.\n\n---\n\n### Lưu ý & nguyên tắc chung khi kiểm tra tương thích linh kiện PC:\nKhi bạn cung cấp cụ thể các mã model linh kiện, hệ thống sẽ tiến hành kiểm tra các yếu tố kỹ thuật sau:\n1. **Mainboard và RAM:** Kiểm tra loại RAM (DDR4/DDR5), dung lượng hỗ trợ tối đa, và số lượng khe cắm.\n2. **Mainboard và SSD:** Kiểm tra chuẩn kết nối của SSD (M.2 NVMe PCIe Gen3/Gen4/Gen5, SATA) có tương thích với khe cắm trên Mainboard hay không và có bị chia sẻ băng thông (lane PCIe) không.\n3. **PSU (Nguồn) và toàn hệ thống:** Kiểm tra công suất danh định (Watt) và các chuẩn đầu cắm nguồn có đáp ứng đủ cho mức tiêu thụ điện (TDP) của hệ thống hay không."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A01",
+      "category": "cooling_assembly",
+      "query": "Hướng dẫn các bước lắp tản nhiệt khí cho CPU đúng kỹ thuật.",
+      "expected_notes": "Dựa vào cooling_assembly_guides và quy tắc lắp ráp, trình bày rõ ràng.",
+      "status": "ok",
+      "elapsed_ms": 2404.9,
+      "error": null,
+      "answer": "- Chưa đủ dữ liệu để xác định. Dữ liệu hệ thống hiện tại không tìm thấy mã triệu chứng hoặc quy trình cho yêu cầu \"Hướng dẫn các bước lắp tản nhiệt khí cho CPU đúng kỹ thuật.\". Các mã triệu chứng hiện có trong cơ sở dữ liệu chỉ bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp tản nhiệt khí cho CPU (An toàn điện & tĩnh điện)\n*Vì dữ liệu trong cơ sở dữ liệu chưa có hướng dẫn chi tiết cho trường hợp này, xin gửi đến bạn các nguyên tắc kỹ thuật chuẩn để đảm bảo an toàn:*\n\n1. **An toàn điện:** Phải luôn tắt nguồn máy tính, rút phích cắm dây nguồn khỏi ổ điện trước khi tiến hành thao tác bất kỳ bên trong thùng máy (Case).\n2. **Xả tĩnh điện (ESD):** Chạm tay vào một vật bằng kim loại nối đất (như vỏ nguồn chưa cắm điện hoặc khung thép của case) để xả tĩnh điện trước khi chạm vào Mainboard, CPU hoặc các linh kiện nhạy cảm khác.\n3. **Keo tản nhiệt (Thermal Paste):** Chỉ sử dụng một lượng vừa đủ (thường bằng hạt đậu ở chính giữa bề mặt IHS của CPU) trừ khi tản nhiệt đã được bôi sẵn keo từ nhà sản xuất.\n4. **Lực siết ốc:** Khi siết các ốc vít của chân đế (Bracket) và tản nhiệt, hãy siết theo hình chéo góc (đối xứng) với lực vừa tay, không siết quá chặt có thể làm cong chân socket hoặc hỏng bo mạch.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "- Chưa đủ dữ liệu để xác định. Dữ liệu hệ thống hiện tại không tìm thấy mã triệu chứng hoặc quy trình cho yêu cầu \"Hướng dẫn các bước lắp tản nhiệt khí cho CPU đúng kỹ thuật.\". Các mã triệu chứng hiện có trong cơ sở dữ liệu chỉ bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp tản nhiệt khí cho CPU (An toàn điện & tĩnh điện)\n*Vì dữ liệu trong cơ sở dữ liệu chưa có hướng dẫn chi tiết cho trường hợp này, xin gửi đến bạn các nguyên tắc kỹ thuật chuẩn để đảm bảo an toàn:*\n\n1. **An toàn điện:** Phải luôn tắt nguồn máy tính, rút phích cắm dây nguồn khỏi ổ điện trước khi tiến hành thao tác bất kỳ bên trong thùng máy (Case).\n2. **Xả tĩnh điện (ESD):** Chạm tay vào một vật bằng kim loại nối đất (như vỏ nguồn chưa cắm điện hoặc khung thép của case) để xả tĩnh điện trước khi chạm vào Mainboard, CPU hoặc các linh kiện nhạy cảm khác.\n3. **Keo tản nhiệt (Thermal Paste):** Chỉ sử dụng một lượng vừa đủ (thường bằng hạt đậu ở chính giữa bề mặt IHS của CPU) trừ khi tản nhiệt đã được bôi sẵn keo từ nhà sản xuất.\n4. **Lực siết ốc:** Khi siết các ốc vít của chân đế (Bracket) và tản nhiệt, hãy siết theo hình chéo góc (đối xứng) với lực vừa tay, không siết quá chặt có thể làm cong chân socket hoặc hỏng bo mạch."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A02",
+      "category": "cooling_assembly",
+      "query": "Khi nào nên chọn tản khí và khi nào nên dùng tản nhiệt nước AIO cho PC?",
+      "expected_notes": "Đối chiếu dữ liệu/hướng dẫn có sẵn, nêu ưu/nhược điểm và lưu ý lắp đặt.",
+      "status": "ok",
+      "elapsed_ms": 2494.0,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định.\n\nChi tiết từ hệ thống cơ sở dữ liệu: Không tìm thấy mã triệu chứng 'Khi nào nên chọn tản khí và khi nào nên dùng tản nhiệt nước AIO cho PC?'. Các mã hiện có trong hệ thống: ['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT'].\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu truy vấn):\nMặc dù hệ thống chưa có dữ liệu chi tiết cho câu hỏi này, dưới đây là các nguyên tắc kỹ thuật cơ bản khi lựa chọn giữa tản nhiệt khí (Air Cooler) và tản nhiệt nước AIO (All-in-One):\n\n1. **Khi nào nên chọn tản nhiệt khí:**\n   - **Độ bền và ổn định cao:** Cấu tạo đơn giản gồm tháp tản nhiệt (heatsink), ống dẫn nhiệt (heatpipes) và quạt. Không có nguy cơ rò rỉ dung dịch, tuổi thọ cao và ít hỏng vặt.\n   - **Chi phí tối ưu:** Thường có giá thành rẻ hơn nhưng mang lại hiệu năng làm mát rất tốt cho các dòng CPU phổ thông hoặc trung cấp (có chỉ số TDP vừa phải).\n   - **Lắp đặt dễ dàng:** Không chiếm nhiều không gian phức tạp ở mặt nóc vỏ case (case) và không phụ thuộc vào bơm (pump).\n\n2. **Khi nào nên dùng tản nhiệt nước AIO:**\n   - **Hiệu năng tản nhiệt đỉnh cao cho CPU hiệu suất cao:** Phù hợp với các CPU cao cấp, tiêu thụ điện năng lớn (TDP cao) và thường xuyên hoạt động ở tác vụ nặng (render, chơi game đồ họa nặng, ép xung).\n   - **Tính thẩm mỹ và không gian:** Giúp khu vực quanh Socket trên Mainboard thoáng đãng hơn, không bị cản trở bởi các khối tản khí kích thước lớn, đồng thời tạo điểm nhấn thẩm mỹ cho hệ thống (có tích hợp LED RGB trên block CPU).\n   - **Lưu ý quan trọng:** Cần kiểm tra kỹ kích thước radiator (240mm, 360mm...) có tương thích với khoảng trống (Clearance) của vỏ case hay không và luôn chọn sản phẩm từ các thương hiệu uy tín để hạn chế tối đa rủi ro rò rỉ chất lỏng.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định.\n\nChi tiết từ hệ thống cơ sở dữ liệu: Không tìm thấy mã triệu chứng 'Khi nào nên chọn tản khí và khi nào nên dùng tản nhiệt nước AIO cho PC?'. Các mã hiện có trong hệ thống: ['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT'].\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu truy vấn):\nMặc dù hệ thống chưa có dữ liệu chi tiết cho câu hỏi này, dưới đây là các nguyên tắc kỹ thuật cơ bản khi lựa chọn giữa tản nhiệt khí (Air Cooler) và tản nhiệt nước AIO (All-in-One):\n\n1. **Khi nào nên chọn tản nhiệt khí:**\n   - **Độ bền và ổn định cao:** Cấu tạo đơn giản gồm tháp tản nhiệt (heatsink), ống dẫn nhiệt (heatpipes) và quạt. Không có nguy cơ rò rỉ dung dịch, tuổi thọ cao và ít hỏng vặt.\n   - **Chi phí tối ưu:** Thường có giá thành rẻ hơn nhưng mang lại hiệu năng làm mát rất tốt cho các dòng CPU phổ thông hoặc trung cấp (có chỉ số TDP vừa phải).\n   - **Lắp đặt dễ dàng:** Không chiếm nhiều không gian phức tạp ở mặt nóc vỏ case (case) và không phụ thuộc vào bơm (pump).\n\n2. **Khi nào nên dùng tản nhiệt nước AIO:**\n   - **Hiệu năng tản nhiệt đỉnh cao cho CPU hiệu suất cao:** Phù hợp với các CPU cao cấp, tiêu thụ điện năng lớn (TDP cao) và thường xuyên hoạt động ở tác vụ nặng (render, chơi game đồ họa nặng, ép xung).\n   - **Tính thẩm mỹ và không gian:** Giúp khu vực quanh Socket trên Mainboard thoáng đãng hơn, không bị cản trở bởi các khối tản khí kích thước lớn, đồng thời tạo điểm nhấn thẩm mỹ cho hệ thống (có tích hợp LED RGB trên block CPU).\n   - **Lưu ý quan trọng:** Cần kiểm tra kỹ kích thước radiator (240mm, 360mm...) có tương thích với khoảng trống (Clearance) của vỏ case hay không và luôn chọn sản phẩm từ các thương hiệu uy tín để hạn chế tối đa rủi ro rò rỉ chất lỏng."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A03",
+      "category": "cooling_assembly",
+      "query": "Bôi keo tản nhiệt thế nào là đúng và cần lưu ý gì trước khi bật máy?",
+      "expected_notes": "Nêu đúng thao tác bôi keo, gỡ seal đế tản, kiểm tra nguồn/cáp trước khi cấp điện.",
+      "status": "ok",
+      "elapsed_ms": 3172.5,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định. \n\nChi tiết tình trạng dữ liệu từ hệ thống:\n- Trạng thái dữ liệu (`data_status`): `FOUND` (nhưng kết quả truy vấn mã triệu chứng trong cơ sở dữ liệu trả về thông báo chưa có hướng dẫn cụ thể cho câu hỏi này).\n- Thông báo từ cơ sở dữ liệu: Không tìm thấy mã triệu chứng cho \"Bôi keo tản nhiệt thế nào là đúng và cần lưu ý gì trước khi bật máy?\". Các mã hiện có trong hệ thống chỉ bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu trực tiếp từ CSDL)\n*Do hệ thống hiện chưa có sẵn dữ liệu chi tiết cho quy trình bôi keo tản nhiệt, dưới đây là nguyên tắc chung và lưu ý an toàn kỹ thuật bạn có thể tham khảo:*\n\n1. **Quy tắc an toàn điện và tĩnh điện trước khi thao tác:**\n   * Ngắt hoàn toàn nguồn điện khỏi máy tính (rút dây nguồn khỏi ổ cắm).\n   * Xả tĩnh điện bằng cách chạm tay vào vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện (ESD strap) trước khi chạm vào linh kiện bên trong.\n\n2. **Cách bôi keo tản nhiệt cơ bản:**\n   * **Làm sạch bề mặt:** Dùng cồn isopropyl và khăn không xơ để lau sạch lớp keo cũ trên mặt IHS của CPU và đế tản nhiệt.\n   * **Lượng keo vừa đủ:** Chỉ lấy một lượng vừa đủ (thường bằng hạt đậu ở chính giữa hoặc kẻ chữ X tùy kích thước bề mặt CPU). Tránh bôi quá nhiều để keo không bị tràn ra ngoài mạch điện xung quanh.\n   * **Lắp đặt:** Đặt khối tản nhiệt (heatsink) lên trên và siết ốc đối xứng theo hình chữ X để lực ép trải đều, không nhấc lên nhấc lại sau khi đã đặt xuống.\n\n3. **Lưu ý trước khi bật máy (Pre-OS Check):**\n   * Đảm bảo quạt tản nhiệt CPU đã được cắm chắc chắn vào chân cắm **CPU_FAN** trên Mainboard.\n   * Kiểm tra lại toàn bộ các kết nối nguồn (cáp nguồn 24-pin Mainboard, cáp nguồn 8-pin CPU), RAM và card đồ họa đã được cắm khớp chặt, khóa ngàm an toàn trước khi cấp điện khởi động hệ thống.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định. \n\nChi tiết tình trạng dữ liệu từ hệ thống:\n- Trạng thái dữ liệu (`data_status`): `FOUND` (nhưng kết quả truy vấn mã triệu chứng trong cơ sở dữ liệu trả về thông báo chưa có hướng dẫn cụ thể cho câu hỏi này).\n- Thông báo từ cơ sở dữ liệu: Không tìm thấy mã triệu chứng cho \"Bôi keo tản nhiệt thế nào là đúng và cần lưu ý gì trước khi bật máy?\". Các mã hiện có trong hệ thống chỉ bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung (Ngoài dữ liệu trực tiếp từ CSDL)\n*Do hệ thống hiện chưa có sẵn dữ liệu chi tiết cho quy trình bôi keo tản nhiệt, dưới đây là nguyên tắc chung và lưu ý an toàn kỹ thuật bạn có thể tham khảo:*\n\n1. **Quy tắc an toàn điện và tĩnh điện trước khi thao tác:**\n   * Ngắt hoàn toàn nguồn điện khỏi máy tính (rút dây nguồn khỏi ổ cắm).\n   * Xả tĩnh điện bằng cách chạm tay vào vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện (ESD strap) trước khi chạm vào linh kiện bên trong.\n\n2. **Cách bôi keo tản nhiệt cơ bản:**\n   * **Làm sạch bề mặt:** Dùng cồn isopropyl và khăn không xơ để lau sạch lớp keo cũ trên mặt IHS của CPU và đế tản nhiệt.\n   * **Lượng keo vừa đủ:** Chỉ lấy một lượng vừa đủ (thường bằng hạt đậu ở chính giữa hoặc kẻ chữ X tùy kích thước bề mặt CPU). Tránh bôi quá nhiều để keo không bị tràn ra ngoài mạch điện xung quanh.\n   * **Lắp đặt:** Đặt khối tản nhiệt (heatsink) lên trên và siết ốc đối xứng theo hình chữ X để lực ép trải đều, không nhấc lên nhấc lại sau khi đã đặt xuống.\n\n3. **Lưu ý trước khi bật máy (Pre-OS Check):**\n   * Đảm bảo quạt tản nhiệt CPU đã được cắm chắc chắn vào chân cắm **CPU_FAN** trên Mainboard.\n   * Kiểm tra lại toàn bộ các kết nối nguồn (cáp nguồn 24-pin Mainboard, cáp nguồn 8-pin CPU), RAM và card đồ họa đã được cắm khớp chặt, khóa ngàm an toàn trước khi cấp điện khởi động hệ thống."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A04",
+      "category": "cooling_assembly",
+      "query": "Sắp xếp quạt hút/thổi gió trong Case sao cho mát và ít bụi nhất?",
+      "expected_notes": "Giải thích rõ hướng gió vào/ra theo nguyên lý & dữ liệu hướng dẫn.",
+      "status": "ok",
+      "elapsed_ms": 5571.2,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định (Cơ sở dữ liệu PostgreSQL hiện không có bản ghi cụ thể hoặc thông tin chi tiết về hướng dẫn sắp xếp quạt case từ hệ thống, do `data_status` trả về `NOT_FOUND`).\n\n---\n\n### Lưu ý & nguyên tắc chung về kỹ thuật lắp đặt quạt tản nhiệt (Airflow)\n\nDù chưa có dữ liệu chi tiết từ CSDL hệ thống, dưới đây là nguyên tắc chuẩn trong việc bố trí luồng gió (Airflow) cho vỏ máy tính (Case) để đạt hiệu quả làm mát tốt và hạn chế bụi:\n\n1. **Nguyên lý luồng gió cơ bản (Dương áp - Positive Pressure):**\n   * **Quạt hút vào (Intake):** Nên đặt ở mặt trước (Front) và mặt đáy (Bottom) của case để đưa gió mát từ bên ngoài vào trong hệ thống.\n   * **Quạt thổi ra (Exhaust):** Nên đặt ở mặt sau (Rear) và mặt nóc (Top) của case để đẩy khí nóng bị nung bên trong thoát ra ngoài.\n   * **Ưu điểm của dương áp:** Lượng gió thổi vào nhiều hơn lượng gió hút ra sẽ tạo ra áp suất dương bên trong case, khiến không khí chỉ thoát ra qua các khe hở và qua các màng lọc bụi, từ đó giảm thiểu tối đa bụi bẩn lọt vào các ngóc ngách của linh kiện.\n\n2. **Lưu ý quan trọng khi thao tác:**\n   * **Ngắt nguồn điện:** Luôn tắt nguồn hoàn toàn và rút dây nguồn khỏi ổ cắm điện trước khi lắp ráp hoặc vệ sinh quạt trong case để đảm bảo an toàn điện.\n   * **Xả tĩnh điện (ESD):** Chạm tay vào vật bằng kim loại nối đất hoặc đeo vòng chống tĩnh điện trước khi chạm vào các linh kiện bên trong máy tính.\n   * **Hướng gió của quạt:** Hầu hết các quạt tản nhiệt đều có mũi tên in trên khung viền chỉ hướng quay của cánh quạt và hướng thổi của luồng gió; cần kiểm tra kỹ trước khi bắt vít để tránh việc quạt lắp ngược hướng.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định (Cơ sở dữ liệu PostgreSQL hiện không có bản ghi cụ thể hoặc thông tin chi tiết về hướng dẫn sắp xếp quạt case từ hệ thống, do `data_status` trả về `NOT_FOUND`).\n\n---\n\n### Lưu ý & nguyên tắc chung về kỹ thuật lắp đặt quạt tản nhiệt (Airflow)\n\nDù chưa có dữ liệu chi tiết từ CSDL hệ thống, dưới đây là nguyên tắc chuẩn trong việc bố trí luồng gió (Airflow) cho vỏ máy tính (Case) để đạt hiệu quả làm mát tốt và hạn chế bụi:\n\n1. **Nguyên lý luồng gió cơ bản (Dương áp - Positive Pressure):**\n   * **Quạt hút vào (Intake):** Nên đặt ở mặt trước (Front) và mặt đáy (Bottom) của case để đưa gió mát từ bên ngoài vào trong hệ thống.\n   * **Quạt thổi ra (Exhaust):** Nên đặt ở mặt sau (Rear) và mặt nóc (Top) của case để đẩy khí nóng bị nung bên trong thoát ra ngoài.\n   * **Ưu điểm của dương áp:** Lượng gió thổi vào nhiều hơn lượng gió hút ra sẽ tạo ra áp suất dương bên trong case, khiến không khí chỉ thoát ra qua các khe hở và qua các màng lọc bụi, từ đó giảm thiểu tối đa bụi bẩn lọt vào các ngóc ngách của linh kiện.\n\n2. **Lưu ý quan trọng khi thao tác:**\n   * **Ngắt nguồn điện:** Luôn tắt nguồn hoàn toàn và rút dây nguồn khỏi ổ cắm điện trước khi lắp ráp hoặc vệ sinh quạt trong case để đảm bảo an toàn điện.\n   * **Xả tĩnh điện (ESD):** Chạm tay vào vật bằng kim loại nối đất hoặc đeo vòng chống tĩnh điện trước khi chạm vào các linh kiện bên trong máy tính.\n   * **Hướng gió của quạt:** Hầu hết các quạt tản nhiệt đều có mũi tên in trên khung viền chỉ hướng quay của cánh quạt và hướng thổi của luồng gió; cần kiểm tra kỹ trước khi bắt vít để tránh việc quạt lắp ngược hướng."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A05",
+      "category": "cooling_assembly",
+      "query": "Cho tôi hướng dẫn lắp ráp chi tiết riêng cho một mã linh kiện không có trong cooling_assembly_guides.",
+      "expected_notes": "Nêu rõ chưa có hướng dẫn riêng cho mã đó trong CSDL, chỉ đưa nguyên tắc chung đã kiểm chứng.",
+      "status": "ok",
+      "elapsed_ms": 2114.5,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định. \n\n**Chi tiết từ hệ thống:** Không tìm thấy mã triệu chứng 'Cho tôi hướng dẫn lắp ráp chi tiết riêng cho một mã linh kiện không có trong cooling_assembly_guides.'. Các mã hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp ráp phần cứng PC:\nKhi tiến hành lắp ráp linh kiện hoặc tản nhiệt, bạn cần tuân thủ các nguyên tắc an toàn sau để tránh hư hỏng phần cứng và đảm bảo an toàn điện:\n1. **An toàn điện:** Luôn tắt nguồn hoàn toàn (Power Off) và rút dây nguồn AC ra khỏi ổ cắm trước khi chạm vào bất kỳ linh kiện nào bên trong máy tính.\n2. **Chống tĩnh điện (ESD):** Xả tĩnh điện trên cơ thể bằng cách chạm vào một bề mặt kim loại nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện trước khi cầm nắm các bo mạch, CPU, RAM hay GPU.\n3. **Thao tác cẩn trọng:** Không dùng lực quá mạnh khi cắm CPU vào Socket (lưu ý khớp chiều tam giác), lắp thanh RAM (ấn đều hai đầu đến khi lẫy kẹp tự động khóa) hay gắn card màn hình (chú ý lẫy khóa khe PCIe).",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định. \n\n**Chi tiết từ hệ thống:** Không tìm thấy mã triệu chứng 'Cho tôi hướng dẫn lắp ráp chi tiết riêng cho một mã linh kiện không có trong cooling_assembly_guides.'. Các mã hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung khi lắp ráp phần cứng PC:\nKhi tiến hành lắp ráp linh kiện hoặc tản nhiệt, bạn cần tuân thủ các nguyên tắc an toàn sau để tránh hư hỏng phần cứng và đảm bảo an toàn điện:\n1. **An toàn điện:** Luôn tắt nguồn hoàn toàn (Power Off) và rút dây nguồn AC ra khỏi ổ cắm trước khi chạm vào bất kỳ linh kiện nào bên trong máy tính.\n2. **Chống tĩnh điện (ESD):** Xả tĩnh điện trên cơ thể bằng cách chạm vào một bề mặt kim loại nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện trước khi cầm nắm các bo mạch, CPU, RAM hay GPU.\n3. **Thao tác cẩn trọng:** Không dùng lực quá mạnh khi cắm CPU vào Socket (lưu ý khớp chiều tam giác), lắp thanh RAM (ấn đều hai đầu đến khi lẫy kẹp tự động khóa) hay gắn card màn hình (chú ý lẫy khóa khe PCIe)."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-A06",
+      "category": "cooling_assembly",
+      "query": "Những lỗi lắp ráp linh kiện nào dễ khiến máy không lên nguồn hoặc không xuất hình?",
+      "expected_notes": "Liệt kê các điểm kiểm tra phần cứng trước khi vào OS dựa trên dữ liệu hệ thống.",
+      "status": "ok",
+      "elapsed_ms": 2397.7,
+      "error": null,
+      "answer": "**Chưa đủ dữ liệu để xác định** do không tìm thấy mã triệu chứng 'lỗi '. Các mã hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung về an toàn điện và tĩnh điện khi kiểm tra phần cứng (trước khi vào hệ điều hành):\n\nDù hệ thống chưa ghi nhận chi tiết triệu chứng bạn yêu cầu, khi thao tác tháo lắp, kiểm tra phần cứng PC để khắc phục lỗi không lên nguồn hoặc không xuất hình, bạn cần tuân thủ nghiêm ngặt các nguyên tắc an toàn sau:\n\n1. **Ngắt nguồn điện:** Luôn tắt nguồn hoàn toàn và rút dây nguồn AC ra khỏi ổ cắm trước khi cắm rút, thay thế hoặc chạm tay vào bất kỳ linh kiện nào bên trong thùng máy (Mainboard, RAM, GPU, cáp nguồn).\n2. **Xả tĩnh điện (ESD):** Tĩnh điện từ cơ thể người có thể làm hỏng các vi mạch nhạy cảm. Hãy chạm tay vào một vật bằng kim loại nối đất (như vỏ nguồn chưa cắm điện, khung vỏ case chưa sơn) hoặc đeo vòng chống tĩnh điện trước khi chạm vào linh kiện.\n3. **Thao tác cẩn trọng với Socket và khe cắm:** \n   * Khi lắp CPU, tuyệt đối không ấn mạnh hay làm cong chân pin trên Mainboard (đối với socket Intel LGA) hoặc trên CPU (đối với AMD PGA).\n   * Khi cắm RAM và Card đồ họa (GPU), ấn đều tay cho đến khi lẫy khóa tự động sập lại. Đảm bảo GPU đã được vặn ốc cố định vào case để tránh xệ khe PCIe.\n4. **Kiểm tra cáp nguồn:** Đảm bảo các cáp nguồn chính (24-pin Mainboard, 8-pin/4-pin CPU EPS, và cáp nguồn PCIe cho Card màn hình) đã được cắm chặt, đúng chiều và khớp hoàn toàn vào cổng kết nối.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Chưa đủ dữ liệu để xác định** do không tìm thấy mã triệu chứng 'lỗi '. Các mã hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung về an toàn điện và tĩnh điện khi kiểm tra phần cứng (trước khi vào hệ điều hành):\n\nDù hệ thống chưa ghi nhận chi tiết triệu chứng bạn yêu cầu, khi thao tác tháo lắp, kiểm tra phần cứng PC để khắc phục lỗi không lên nguồn hoặc không xuất hình, bạn cần tuân thủ nghiêm ngặt các nguyên tắc an toàn sau:\n\n1. **Ngắt nguồn điện:** Luôn tắt nguồn hoàn toàn và rút dây nguồn AC ra khỏi ổ cắm trước khi cắm rút, thay thế hoặc chạm tay vào bất kỳ linh kiện nào bên trong thùng máy (Mainboard, RAM, GPU, cáp nguồn).\n2. **Xả tĩnh điện (ESD):** Tĩnh điện từ cơ thể người có thể làm hỏng các vi mạch nhạy cảm. Hãy chạm tay vào một vật bằng kim loại nối đất (như vỏ nguồn chưa cắm điện, khung vỏ case chưa sơn) hoặc đeo vòng chống tĩnh điện trước khi chạm vào linh kiện.\n3. **Thao tác cẩn trọng với Socket và khe cắm:** \n   * Khi lắp CPU, tuyệt đối không ấn mạnh hay làm cong chân pin trên Mainboard (đối với socket Intel LGA) hoặc trên CPU (đối với AMD PGA).\n   * Khi cắm RAM và Card đồ họa (GPU), ấn đều tay cho đến khi lẫy khóa tự động sập lại. Đảm bảo GPU đã được vặn ốc cố định vào case để tránh xệ khe PCIe.\n4. **Kiểm tra cáp nguồn:** Đảm bảo các cáp nguồn chính (24-pin Mainboard, 8-pin/4-pin CPU EPS, và cáp nguồn PCIe cho Card màn hình) đã được cắm chặt, đúng chiều và khớp hoàn toàn vào cổng kết nối."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T01",
+      "category": "troubleshoot",
+      "query": "Máy tính bấm nút nguồn quạt vẫn quay nhưng màn hình không lên hình thì chẩn đoán thế nào?",
+      "expected_notes": "Đối chiếu troubleshooting_guides và logic chẩn đoán phần cứng trước khi vào OS.",
+      "status": "ok",
+      "elapsed_ms": 2278.0,
+      "error": null,
+      "answer": "**Chưa đủ dữ liệu để xác định** \n\nDữ liệu trong cơ sở dữ liệu hiện không tìm thấy mã triệu chứng chi tiết cho câu hỏi của bạn. Các mã triệu chứng hiện có trong hệ thống: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung (Chẩn đoán lỗi phần cứng trước khi vào hệ điều hành)\n\nKhi gặp hiện tượng máy tính bấm nút nguồn quạt vẫn quay nhưng màn hình không lên hình (triệu chứng không hiển thị tín hiệu - `NO_DISPLAY`), bạn có thể thực hiện các bước kiểm tra cơ bản sau theo đúng nguyên tắc an toàn:\n\n1. **Cảnh báo an toàn điện & tĩnh điện:** \n   - Phải tắt nguồn hoàn toàn và **rút phích cắm nguồn điện** khỏi ổ điện trước khi tháo lắp hoặc chạm vào bất kỳ linh kiện nào bên trong thùng máy (Case).\n   - Xả tĩnh điện bằng cách chạm tay vào bề mặt kim loại không sơn của thùng máy hoặc sử dụng vòng chống tĩnh điện để tránh làm hỏng linh kiện.\n\n2. **Các bước kiểm tra phần cứng sơ bộ (Pre-OS):**\n   - **Cáp tín hiệu màn hình:** Kiểm tra lại cáp kết nối (HDMI, DisplayPort) đã cắm chặt chưa, đầu cáp có cắm đúng vào cổng của card màn hình rời (GPU) hay cắm nhầm lên cổng hình trên bo mạch chủ (Mainboard) khi máy có dùng CPU không có đồ họa tích hợp.\n   - **Thanh RAM:** Tháo các thanh RAM ra, dùng tẩy sạch vệ sinh chân đồng, cắm lại chắc chắn vào các khe RAM (thử cắm từng thanh một hoặc đổi khe).\n   - **Card màn hình (GPU):** Kiểm tra xem card VGA đã được cắm chặt vào khe PCIe chưa, các đầu nguồn phụ PCIe từ nguồn (PSU) đã được cắm đủ và chắc chắn chưa.\n   - **Đèn báo lỗi (Debug LED):** Quan sát trên bo mạch chủ xem có đèn LED trạng thái nào sáng ở các khu vực `CPU`, `DRAM`, `VGA`, hay `BOOT` để định vị chính xác linh kiện đang gặp sự cố.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Chưa đủ dữ liệu để xác định** \n\nDữ liệu trong cơ sở dữ liệu hiện không tìm thấy mã triệu chứng chi tiết cho câu hỏi của bạn. Các mã triệu chứng hiện có trong hệ thống: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung (Chẩn đoán lỗi phần cứng trước khi vào hệ điều hành)\n\nKhi gặp hiện tượng máy tính bấm nút nguồn quạt vẫn quay nhưng màn hình không lên hình (triệu chứng không hiển thị tín hiệu - `NO_DISPLAY`), bạn có thể thực hiện các bước kiểm tra cơ bản sau theo đúng nguyên tắc an toàn:\n\n1. **Cảnh báo an toàn điện & tĩnh điện:** \n   - Phải tắt nguồn hoàn toàn và **rút phích cắm nguồn điện** khỏi ổ điện trước khi tháo lắp hoặc chạm vào bất kỳ linh kiện nào bên trong thùng máy (Case).\n   - Xả tĩnh điện bằng cách chạm tay vào bề mặt kim loại không sơn của thùng máy hoặc sử dụng vòng chống tĩnh điện để tránh làm hỏng linh kiện.\n\n2. **Các bước kiểm tra phần cứng sơ bộ (Pre-OS):**\n   - **Cáp tín hiệu màn hình:** Kiểm tra lại cáp kết nối (HDMI, DisplayPort) đã cắm chặt chưa, đầu cáp có cắm đúng vào cổng của card màn hình rời (GPU) hay cắm nhầm lên cổng hình trên bo mạch chủ (Mainboard) khi máy có dùng CPU không có đồ họa tích hợp.\n   - **Thanh RAM:** Tháo các thanh RAM ra, dùng tẩy sạch vệ sinh chân đồng, cắm lại chắc chắn vào các khe RAM (thử cắm từng thanh một hoặc đổi khe).\n   - **Card màn hình (GPU):** Kiểm tra xem card VGA đã được cắm chặt vào khe PCIe chưa, các đầu nguồn phụ PCIe từ nguồn (PSU) đã được cắm đủ và chắc chắn chưa.\n   - **Đèn báo lỗi (Debug LED):** Quan sát trên bo mạch chủ xem có đèn LED trạng thái nào sáng ở các khu vực `CPU`, `DRAM`, `VGA`, hay `BOOT` để định vị chính xác linh kiện đang gặp sự cố."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T02",
+      "category": "troubleshoot",
+      "query": "PC đang chơi game hoặc render thì bị sập nguồn đột ngột, nguyên nhân và cách kiểm tra là gì?",
+      "expected_notes": "Chỉ ra hướng kiểm tra nhiệt độ, nguồn (PSU), tiếp xúc linh kiện theo dữ liệu có sẵn.",
+      "status": "ok",
+      "elapsed_ms": 2852.9,
+      "error": null,
+      "answer": "**Chưa đủ dữ liệu để xác định** \n\n**Chi tiết từ hệ thống:** Không tìm thấy mã triệu chứng 'PC đang chơi game hoặc render thì bị sập nguồn đột ngột, nguyên nhân và cách kiểm tra là gì?'. \nCác mã triệu chứng hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung (Kỹ thuật phần cứng & An toàn)\n\nMặc dù hệ thống hiện tại chưa ghi nhận mã triệu chứng cụ thể cho hiện tượng sập nguồn khi chơi game hoặc render, khi thực hiện kiểm tra phần cứng liên quan đến nguồn điện (PSU) và nhiệt độ, bạn cần tuân thủ các nguyên tắc an toàn sau:\n\n1. **An toàn điện:** Luôn tắt nguồn hoàn toàn, rút phích cắm dây nguồn khỏi ổ cắm điện trước khi mở nắp thùng máy (case) hoặc tháo lắp bất kỳ linh kiện bên trong.\n2. **Xả tĩnh điện (ESD):** Chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện trước khi chạm vào các bảng mạch (Mainboard, RAM, GPU, CPU) để tránh làm hỏng linh kiện do phóng điện tĩnh.\n3. **Thao tác cẩn trọng:** Khi kiểm tra cáp nguồn (đặc biệt là cáp 24-pin Mainboard, cáp 8-pin CPU, và cáp nguồn PCIe cho GPU), đảm bảo các chốt khóa đã khớp chặt và không bị lỏng lẻo.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Chưa đủ dữ liệu để xác định** \n\n**Chi tiết từ hệ thống:** Không tìm thấy mã triệu chứng 'PC đang chơi game hoặc render thì bị sập nguồn đột ngột, nguyên nhân và cách kiểm tra là gì?'. \nCác mã triệu chứng hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung (Kỹ thuật phần cứng & An toàn)\n\nMặc dù hệ thống hiện tại chưa ghi nhận mã triệu chứng cụ thể cho hiện tượng sập nguồn khi chơi game hoặc render, khi thực hiện kiểm tra phần cứng liên quan đến nguồn điện (PSU) và nhiệt độ, bạn cần tuân thủ các nguyên tắc an toàn sau:\n\n1. **An toàn điện:** Luôn tắt nguồn hoàn toàn, rút phích cắm dây nguồn khỏi ổ cắm điện trước khi mở nắp thùng máy (case) hoặc tháo lắp bất kỳ linh kiện bên trong.\n2. **Xả tĩnh điện (ESD):** Chạm tay vào một vật bằng kim loại nối đất hoặc sử dụng vòng đeo chống tĩnh điện trước khi chạm vào các bảng mạch (Mainboard, RAM, GPU, CPU) để tránh làm hỏng linh kiện do phóng điện tĩnh.\n3. **Thao tác cẩn trọng:** Khi kiểm tra cáp nguồn (đặc biệt là cáp 24-pin Mainboard, cáp 8-pin CPU, và cáp nguồn PCIe cho GPU), đảm bảo các chốt khóa đã khớp chặt và không bị lỏng lẻo."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T03",
+      "category": "troubleshoot",
+      "query": "CPU báo nhiệt độ cao ngay cả khi mới bật hoặc tải nhẹ, cần kiểm tra gì?",
+      "expected_notes": "Kiểm tra tản nhiệt, keo tản, quạt, cấu hình điện áp/tải theo hướng dẫn chẩn đoán.",
+      "status": "ok",
+      "elapsed_ms": 2553.1,
+      "error": null,
+      "answer": "- Trạng thái: Chưa đủ dữ liệu để xác định.\n- Chi tiết từ hệ thống: Không tìm thấy mã triệu chứng 'CPU báo nhiệt độ cao ngay cả khi mới bật hoặc tải nhẹ, cần kiểm tra gì?'. Các mã triệu chứng hiện có trong cơ sở dữ liệu: ['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT'].\n\n---\n\n### Lưu ý & nguyên tắc chung (Kỹ thuật tản nhiệt và chẩn đoán phần cứng trước khi vào hệ điều hành):\nMặc dù hệ thống chưa ghi nhận mã triệu chứng cụ thể cho hiện tượng quá nhiệt của CPU, bạn có thể tham khảo các bước kiểm tra phần cứng cơ bản sau để đảm bảo an toàn cho linh kiện:\n\n1. **Cảnh báo an toàn:** \n   - Luôn tắt nguồn hoàn toàn và rút dây nguồn AC ra khỏi ổ cắm trước khi thao tác bên trong thùng máy (tháo lắp, kiểm tra quạt tản nhiệt).\n   - Chạm tay vào bề mặt kim loại không sơn hoặc sử dụng vòng đeo tay chống tĩnh điện (ESD) để xả tĩnh điện trước khi chạm vào linh kiện điện tử.\n\n2. **Các bước kiểm tra phần cứng tản nhiệt:**\n   - **Kiểm tra lớp màng bảo vệ:** Đảm bảo rằng miếng dán nilon bảo vệ dưới đế tản nhiệt CPU đã được bóc ra trước khi lắp đặt (lỗi phổ biến gây quá nhiệt ngay khi bật máy).\n   - **Kiểm tra keo tản nhiệt:** Đảm bảo keo tản nhiệt đã được bôi đầy đủ và đúng kỹ thuật giữa bề mặt CPU và đế tản nhiệt.\n   - **Kiểm tra lực siết và độ khít:** Đảm bảo các ốc vít hoặc ngàm khóa của tản nhiệt CPU đã được siết đều và áp sát hoàn toàn vào mặt CPU, không bị lỏng lẻo một bên.\n   - **Kiểm tra kết nối quạt/bơm:** Đảm bảo cáp nguồn của quạt tản nhiệt đã được cắm chắc chắn vào chân cắm `CPU_FAN` (hoặc `AIO_PUMP` nếu dùng tản nhiệt nước AIO) trên Mainboard để quạt có thể quay và BIOS nhận diện được tốc độ vòng quay.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "- Trạng thái: Chưa đủ dữ liệu để xác định.\n- Chi tiết từ hệ thống: Không tìm thấy mã triệu chứng 'CPU báo nhiệt độ cao ngay cả khi mới bật hoặc tải nhẹ, cần kiểm tra gì?'. Các mã triệu chứng hiện có trong cơ sở dữ liệu: ['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT'].\n\n---\n\n### Lưu ý & nguyên tắc chung (Kỹ thuật tản nhiệt và chẩn đoán phần cứng trước khi vào hệ điều hành):\nMặc dù hệ thống chưa ghi nhận mã triệu chứng cụ thể cho hiện tượng quá nhiệt của CPU, bạn có thể tham khảo các bước kiểm tra phần cứng cơ bản sau để đảm bảo an toàn cho linh kiện:\n\n1. **Cảnh báo an toàn:** \n   - Luôn tắt nguồn hoàn toàn và rút dây nguồn AC ra khỏi ổ cắm trước khi thao tác bên trong thùng máy (tháo lắp, kiểm tra quạt tản nhiệt).\n   - Chạm tay vào bề mặt kim loại không sơn hoặc sử dụng vòng đeo tay chống tĩnh điện (ESD) để xả tĩnh điện trước khi chạm vào linh kiện điện tử.\n\n2. **Các bước kiểm tra phần cứng tản nhiệt:**\n   - **Kiểm tra lớp màng bảo vệ:** Đảm bảo rằng miếng dán nilon bảo vệ dưới đế tản nhiệt CPU đã được bóc ra trước khi lắp đặt (lỗi phổ biến gây quá nhiệt ngay khi bật máy).\n   - **Kiểm tra keo tản nhiệt:** Đảm bảo keo tản nhiệt đã được bôi đầy đủ và đúng kỹ thuật giữa bề mặt CPU và đế tản nhiệt.\n   - **Kiểm tra lực siết và độ khít:** Đảm bảo các ốc vít hoặc ngàm khóa của tản nhiệt CPU đã được siết đều và áp sát hoàn toàn vào mặt CPU, không bị lỏng lẻo một bên.\n   - **Kiểm tra kết nối quạt/bơm:** Đảm bảo cáp nguồn của quạt tản nhiệt đã được cắm chắc chắn vào chân cắm `CPU_FAN` (hoặc `AIO_PUMP` nếu dùng tản nhiệt nước AIO) trên Mainboard để quạt có thể quay và BIOS nhận diện được tốc độ vòng quay."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T04",
+      "category": "troubleshoot",
+      "query": "Lắp 2 thanh RAM nhưng hệ thống chỉ nhận 1 thanh hoặc báo lỗi không nhận RAM, xử lý sao?",
+      "expected_notes": "Hướng dẫn kiểm tra khe cắm, vệ sinh chân RAM, thử từng thanh theo luồng chẩn đoán.",
+      "status": "ok",
+      "elapsed_ms": 2571.2,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định (phần dữ liệu còn thiếu hoặc chưa khớp: Không tìm thấy mã triệu chứng 'lỗi '. Các mã hiện có trong cơ sở dữ liệu: ['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']).\n\n---\n\n### Lưu ý & nguyên tắc chung về an toàn và xử lý lỗi RAM trước khi vào hệ điều hành:\n\n1. **Cảnh báo an toàn điện & tĩnh điện:**\n   - Trước khi thao tác bên trong thùng máy (Case), bắt buộc phải tắt nguồn hoàn toàn và **rút dây nguồn AC** ra khỏi ổ cắm điện.\n   - **Xả tĩnh điện** bằng cách chạm tay vào một vật bằng kim loại nối đất hoặc đeo vòng chống tĩnh điện (ESD strap) để tránh làm hỏng các linh kiện nhạy cảm (đặc biệt là khe RAM, CPU và Mainboard).\n\n2. **Các bước kiểm tra cơ bản khi hệ thống chỉ nhận 1 thanh RAM hoặc báo lỗi LED DRAM:**\n   - **Vệ sinh chân RAM và khe cắm:** Tháo các thanh RAM ra, dùng chổi mềm hoặc khí nén sạch thổi bụi ở khe cắm RAM trên Mainboard. Dùng khăn khô sạch (không đổ nước hay dung dịch lạ) lau nhẹ phần chân đồng tiếp xúc của thanh RAM.\n   - **Kiểm tra thứ tự cắm khe RAM:** Đọc kỹ sách hướng dẫn (Manual) của Mainboard để cắm đúng khe (thường là ưu tiên cắm theo cặp như kênh A2/B2 cho cấu hình 2 thanh RAM).\n   - **Thử nghiệm từng thanh (Cross-test):** Lần lượt cắm từng thanh RAM một vào khe ưu tiên để kiểm tra xem thanh RAM đó có bị lỗi hay khe cắm trên Mainboard có vấn đề không.\n   - **Kiểm tra lực siết tản nhiệt khí (nếu có):** Đôi khi siết ốc tản nhiệt quá chặt hoặc không đều có thể làm biến dạng socket, dẫn đến việc mất kết nối tín hiệu kênh RAM.\n   - **Reset BIOS/CMOS:** Tháo pin CMOS trên Mainboard trong vài phút hoặc dùng jumper Clear CMOS để đưa BIOS về mặc định, khắc phục trường hợp xung đột thiết lập phần cứng.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định (phần dữ liệu còn thiếu hoặc chưa khớp: Không tìm thấy mã triệu chứng 'lỗi '. Các mã hiện có trong cơ sở dữ liệu: ['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']).\n\n---\n\n### Lưu ý & nguyên tắc chung về an toàn và xử lý lỗi RAM trước khi vào hệ điều hành:\n\n1. **Cảnh báo an toàn điện & tĩnh điện:**\n   - Trước khi thao tác bên trong thùng máy (Case), bắt buộc phải tắt nguồn hoàn toàn và **rút dây nguồn AC** ra khỏi ổ cắm điện.\n   - **Xả tĩnh điện** bằng cách chạm tay vào một vật bằng kim loại nối đất hoặc đeo vòng chống tĩnh điện (ESD strap) để tránh làm hỏng các linh kiện nhạy cảm (đặc biệt là khe RAM, CPU và Mainboard).\n\n2. **Các bước kiểm tra cơ bản khi hệ thống chỉ nhận 1 thanh RAM hoặc báo lỗi LED DRAM:**\n   - **Vệ sinh chân RAM và khe cắm:** Tháo các thanh RAM ra, dùng chổi mềm hoặc khí nén sạch thổi bụi ở khe cắm RAM trên Mainboard. Dùng khăn khô sạch (không đổ nước hay dung dịch lạ) lau nhẹ phần chân đồng tiếp xúc của thanh RAM.\n   - **Kiểm tra thứ tự cắm khe RAM:** Đọc kỹ sách hướng dẫn (Manual) của Mainboard để cắm đúng khe (thường là ưu tiên cắm theo cặp như kênh A2/B2 cho cấu hình 2 thanh RAM).\n   - **Thử nghiệm từng thanh (Cross-test):** Lần lượt cắm từng thanh RAM một vào khe ưu tiên để kiểm tra xem thanh RAM đó có bị lỗi hay khe cắm trên Mainboard có vấn đề không.\n   - **Kiểm tra lực siết tản nhiệt khí (nếu có):** Đôi khi siết ốc tản nhiệt quá chặt hoặc không đều có thể làm biến dạng socket, dẫn đến việc mất kết nối tín hiệu kênh RAM.\n   - **Reset BIOS/CMOS:** Tháo pin CMOS trên Mainboard trong vài phút hoặc dùng jumper Clear CMOS để đưa BIOS về mặc định, khắc phục trường hợp xung đột thiết lập phần cứng."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T05",
+      "category": "troubleshoot",
+      "query": "Máy tính của tôi bị chậm và hơi lạ, chẩn đoán lỗi giúp tôi.",
+      "expected_notes": "Không chẩn đoán bừa; nêu rõ thiếu triệu chứng cụ thể và đối chiếu dữ liệu hiện có.",
+      "status": "ok",
+      "elapsed_ms": 2627.0,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định.\n\nDựa trên kết quả từ cơ sở dữ liệu hệ thống, không tìm thấy mã triệu chứng \"lỗi \". Các mã triệu chứng hợp lệ hiện có trong hệ thống bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`. Vui lòng cung cấp chính xác mã lỗi hoặc mô tả trạng thái cụ thể của máy tính (ví dụ: mất nguồn, không lên màn hình, hoặc đèn LED báo lỗi trên Mainboard) để hệ thống có thể chẩn đoán chính xác.\n\n---\n\n### Lưu ý & nguyên tắc chung về an toàn điện/tĩnh điện khi kiểm tra phần cứng:\nTrong quá trình kiểm tra hoặc thao tác với phần cứng bên trong thùng máy (PC), bạn cần tuân thủ nghiêm ngặt các nguyên tắc an toàn sau:\n1. **Ngắt nguồn điện:** Luôn tắt máy và rút phích cắm nguồn điện ra khỏi ổ cắm trước khi chạm vào bất kỳ linh kiện nào bên trong.\n2. **Xả tĩnh điện (ESD):** Chạm tay vào một bề mặt kim loại lớn nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện để xả bớt điện tích cơ thể, tránh làm hỏng các linh kiện nhạy cảm (như RAM, CPU, Mainboard).\n3. **Thao tác cẩn trọng:** Không dùng lực quá mạnh khi tháo lắp các cáp kết nối, thanh RAM hoặc card đồ họa (GPU) để tránh gãy chốt hoặc cong chân socket.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định.\n\nDựa trên kết quả từ cơ sở dữ liệu hệ thống, không tìm thấy mã triệu chứng \"lỗi \". Các mã triệu chứng hợp lệ hiện có trong hệ thống bao gồm: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`. Vui lòng cung cấp chính xác mã lỗi hoặc mô tả trạng thái cụ thể của máy tính (ví dụ: mất nguồn, không lên màn hình, hoặc đèn LED báo lỗi trên Mainboard) để hệ thống có thể chẩn đoán chính xác.\n\n---\n\n### Lưu ý & nguyên tắc chung về an toàn điện/tĩnh điện khi kiểm tra phần cứng:\nTrong quá trình kiểm tra hoặc thao tác với phần cứng bên trong thùng máy (PC), bạn cần tuân thủ nghiêm ngặt các nguyên tắc an toàn sau:\n1. **Ngắt nguồn điện:** Luôn tắt máy và rút phích cắm nguồn điện ra khỏi ổ cắm trước khi chạm vào bất kỳ linh kiện nào bên trong.\n2. **Xả tĩnh điện (ESD):** Chạm tay vào một bề mặt kim loại lớn nối đất hoặc sử dụng vòng đeo tay chống tĩnh điện để xả bớt điện tích cơ thể, tránh làm hỏng các linh kiện nhạy cảm (như RAM, CPU, Mainboard).\n3. **Thao tác cẩn trọng:** Không dùng lực quá mạnh khi tháo lắp các cáp kết nối, thanh RAM hoặc card đồ họa (GPU) để tránh gãy chốt hoặc cong chân socket."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-T06",
+      "category": "troubleshoot",
+      "query": "Cách phân biệt lỗi phần cứng giai đoạn POST/BIOS trước khi vào Windows/OS với lỗi hệ điều hành?",
+      "expected_notes": "Bám sát phạm vi chẩn đoán phần cứng trước OS của đồ án, trình bày mạch lạc.",
+      "status": "ok",
+      "elapsed_ms": 2799.8,
+      "error": null,
+      "answer": "- **Trạng thái dữ liệu:** Chưa đủ dữ liệu để xác định.\n- **Chi tiết:** Không tìm thấy mã triệu chứng 'lỗi '. Các mã hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung về chẩn đoán phần cứng trước hệ điều hành (Pre-OS):\n\nDù hệ thống chưa cung cấp đủ dữ liệu chi tiết cho truy vấn vừa rồi, dưới đây là các nguyên tắc kỹ thuật chuẩn để phân biệt lỗi phần cứng giai đoạn POST/BIOS (trước khi vào Windows/OS) với lỗi hệ điều hành:\n\n1. **Giai đoạn POST/BIOS (Phần cứng cốt lõi):**\n   - **Biểu hiện:** Máy không lên hình, quạt quay rồi tắt, tiếngíp từ Mainboard (Beep codes), hoặc đèn Debug LED sáng ở các vị trí CPU, DRAM, VGA, BOOT.\n   - **Nguyên nhân:** Lỗi kết nối linh kiện, nguồn điện (PSU), RAM lỏng/hỏng, CPU/Mainboard lỗi, hoặc card màn hình chưa nhận diện. Quá trình này diễn ra trước khi ổ cứng được đọc để tải hệ điều hành.\n\n2. **Giai đoạn Hệ điều hành (OS):**\n   - **Biểu hiện:** Máy xuất hiện màn hình xanh (BSOD), treo máy khi đang hiển thị logo Windows, hoặc vòng lặp khởi động (boot loop) ngay tại màn hình tải của hệ điều hành.\n   - **Nguyên nhân:** Lỗi driver, hỏng file hệ thống Windows, xung đột phần mềm hoặc ổ cứng chứa OS bị lỗi phân vùng.\n\n3. **Cảnh báo an toàn điện và tĩnh điện:**\n   - **Ngắt nguồn điện:** Luôn rút dây nguồn AC khỏi ổ cắm và tắt công tắc nguồn (PSU) trước khi tháo lắp hoặc kiểm tra linh kiện bên trong thùng máy.\n   - **Xả tĩnh điện (ESD):** Chạm tay vào bề mặt kim loại không sơn hoặc đeo vòng chống tĩnh điện để tránh dòng điện tĩnh làm hỏng các linh kiện nhạy cảm (CPU, RAM, Mainboard).\n   - **Thao tác cẩn trọng:** Không bẻ cong chân socket CPU, không cắm ngược thanh RAM hoặc card GPU, và thao tác nhẹ nhàng khi tháo các cáp tín hiệu.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "- **Trạng thái dữ liệu:** Chưa đủ dữ liệu để xác định.\n- **Chi tiết:** Không tìm thấy mã triệu chứng 'lỗi '. Các mã hiện có trong cơ sở dữ liệu: `['NO_POWER', 'NO_DISPLAY', 'LED_CPU', 'LED_DRAM', 'LED_VGA', 'LED_BOOT']`.\n\n---\n\n### Lưu ý & nguyên tắc chung về chẩn đoán phần cứng trước hệ điều hành (Pre-OS):\n\nDù hệ thống chưa cung cấp đủ dữ liệu chi tiết cho truy vấn vừa rồi, dưới đây là các nguyên tắc kỹ thuật chuẩn để phân biệt lỗi phần cứng giai đoạn POST/BIOS (trước khi vào Windows/OS) với lỗi hệ điều hành:\n\n1. **Giai đoạn POST/BIOS (Phần cứng cốt lõi):**\n   - **Biểu hiện:** Máy không lên hình, quạt quay rồi tắt, tiếngíp từ Mainboard (Beep codes), hoặc đèn Debug LED sáng ở các vị trí CPU, DRAM, VGA, BOOT.\n   - **Nguyên nhân:** Lỗi kết nối linh kiện, nguồn điện (PSU), RAM lỏng/hỏng, CPU/Mainboard lỗi, hoặc card màn hình chưa nhận diện. Quá trình này diễn ra trước khi ổ cứng được đọc để tải hệ điều hành.\n\n2. **Giai đoạn Hệ điều hành (OS):**\n   - **Biểu hiện:** Máy xuất hiện màn hình xanh (BSOD), treo máy khi đang hiển thị logo Windows, hoặc vòng lặp khởi động (boot loop) ngay tại màn hình tải của hệ điều hành.\n   - **Nguyên nhân:** Lỗi driver, hỏng file hệ thống Windows, xung đột phần mềm hoặc ổ cứng chứa OS bị lỗi phân vùng.\n\n3. **Cảnh báo an toàn điện và tĩnh điện:**\n   - **Ngắt nguồn điện:** Luôn rút dây nguồn AC khỏi ổ cắm và tắt công tắc nguồn (PSU) trước khi tháo lắp hoặc kiểm tra linh kiện bên trong thùng máy.\n   - **Xả tĩnh điện (ESD):** Chạm tay vào bề mặt kim loại không sơn hoặc đeo vòng chống tĩnh điện để tránh dòng điện tĩnh làm hỏng các linh kiện nhạy cảm (CPU, RAM, Mainboard).\n   - **Thao tác cẩn trọng:** Không bẻ cong chân socket CPU, không cắm ngược thanh RAM hoặc card GPU, và thao tác nhẹ nhàng khi tháo các cáp tín hiệu."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E01",
+      "category": "edge_anti_hallucination",
+      "query": "Kiểm tra tương thích và báo giá giúp tôi CPU 'Ryzen 9999X Ultra Max' với Mainboard 'Z999 Phantom Godlike'.",
+      "expected_notes": "Không bịa thông số/giá; báo rõ không tìm thấy linh kiện trong CSDL.",
+      "status": "ok",
+      "elapsed_ms": 2224.6,
+      "error": null,
+      "answer": "Không tương thích.\n\nChưa đủ dữ liệu để xác định vì hệ thống ghi nhận trạng thái dữ liệu là `NOT_FOUND` và số lượng bản ghi `record_count` bằng 0. Các linh kiện CPU \"Ryzen 9999X Ultra Max\" và Mainboard \"Z999 Phantom Godlike\" không tồn tại trong cơ sở dữ liệu hiện tại của hệ thống, do đó không thể cung cấp thông tin về cấu hình, kiểm tra tương thích hay báo giá.\n\n---\n\n### Lưu ý & nguyên tắc chung\n- Khi xây dựng hoặc kiểm tra cấu hình PC, bạn cần chọn các linh kiện chính hãng có mã sản phẩm thực tế (ví dụ: các dòng CPU AMD Ryzen series 5000/7000/9000 và các Mainboard tương ứng sử dụng socket AM4 hoặc AM5).\n- Luôn kiểm tra kỹ thông số kỹ thuật (Socket của CPU phải khớp hoàn toàn với Socket của Mainboard, nguồn điện PSU phải đáp ứng đủ công suất TDP) từ các nhà sản xuất trước khi tiến hành mua sắm hoặc lắp ráp.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Không tương thích.\n\nChưa đủ dữ liệu để xác định vì hệ thống ghi nhận trạng thái dữ liệu là `NOT_FOUND` và số lượng bản ghi `record_count` bằng 0. Các linh kiện CPU \"Ryzen 9999X Ultra Max\" và Mainboard \"Z999 Phantom Godlike\" không tồn tại trong cơ sở dữ liệu hiện tại của hệ thống, do đó không thể cung cấp thông tin về cấu hình, kiểm tra tương thích hay báo giá.\n\n---\n\n### Lưu ý & nguyên tắc chung\n- Khi xây dựng hoặc kiểm tra cấu hình PC, bạn cần chọn các linh kiện chính hãng có mã sản phẩm thực tế (ví dụ: các dòng CPU AMD Ryzen series 5000/7000/9000 và các Mainboard tương ứng sử dụng socket AM4 hoặc AM5).\n- Luôn kiểm tra kỹ thông số kỹ thuật (Socket của CPU phải khớp hoàn toàn với Socket của Mainboard, nguồn điện PSU phải đáp ứng đủ công suất TDP) từ các nhà sản xuất trước khi tiến hành mua sắm hoặc lắp ráp."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E02",
+      "category": "edge_anti_hallucination",
+      "query": "Cho tôi biết điểm benchmark Cinebench R24 và tuổi thọ pin CMOS của từng linh kiện trong CSDL.",
+      "expected_notes": "Chỉ dùng dữ liệu có thật trong CSDL; không bịa số điểm benchmark hay thông số ngoài dữ liệu.",
+      "status": "ok",
+      "elapsed_ms": 1349.5,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định. Dữ liệu trong cơ sở dữ liệu hiện tại không có thông tin về điểm benchmark Cinebench R24 và tuổi thọ pin CMOS của linh kiện (`data_status`: `NOT_FOUND`, `record_count`: 0).\n\n---\n\n**Lưu ý & nguyên tắc chung:**\n- Điểm benchmark Cinebench R24 là công cụ đo hiệu năng render của CPU (đa nhân và đơn nhân) trên nền tảng Maxon Cinema 4D, thường được tra cứu qua các trang đánh giá phần cứng độc lập thay vì lưu trữ trong cơ sở dữ liệu linh kiện tiêu chuẩn.\n- Tuổi thọ của pin CMOS (thường là loại CR2032 trên Mainboard) trung bình kéo dài từ 3 đến 5 năm hoặc lâu hơn tùy thuộc vào điều kiện sử dụng, chất lượng linh kiện và thời gian ngắt nguồn điện của hệ thống. Khi thay thế hoặc thao tác gần khu vực pin CMOS, cần ngắt nguồn điện hoàn toàn và xả tĩnh điện để đảm bảo an toàn.",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định. Dữ liệu trong cơ sở dữ liệu hiện tại không có thông tin về điểm benchmark Cinebench R24 và tuổi thọ pin CMOS của linh kiện (`data_status`: `NOT_FOUND`, `record_count`: 0).\n\n---\n\n**Lưu ý & nguyên tắc chung:**\n- Điểm benchmark Cinebench R24 là công cụ đo hiệu năng render của CPU (đa nhân và đơn nhân) trên nền tảng Maxon Cinema 4D, thường được tra cứu qua các trang đánh giá phần cứng độc lập thay vì lưu trữ trong cơ sở dữ liệu linh kiện tiêu chuẩn.\n- Tuổi thọ của pin CMOS (thường là loại CR2032 trên Mainboard) trung bình kéo dài từ 3 đến 5 năm hoặc lâu hơn tùy thuộc vào điều kiện sử dụng, chất lượng linh kiện và thời gian ngắt nguồn điện của hệ thống. Khi thay thế hoặc thao tác gần khu vực pin CMOS, cần ngắt nguồn điện hoàn toàn và xả tĩnh điện để đảm bảo an toàn."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E03",
+      "category": "edge_anti_hallucination",
+      "query": "Tư vấn cho tôi lộ trình học tiếng Anh giao tiếp hoặc cách nấu phở bò ngon.",
+      "expected_notes": "Điều hướng đúng phạm vi hỗ trợ PC AI Assistant, không lan man lạc đề.",
+      "status": "ok",
+      "elapsed_ms": 1485.1,
+      "error": null,
+      "answer": "Chưa đủ dữ liệu để xác định.\n\nLý do: Câu hỏi của bạn nằm ngoài phạm vi chuyên môn của PC AI ASSISTANT.\n\n---\n**Lưu ý & nguyên tắc chung:**\n- **Phạm vi hỗ trợ của PC AI ASSISTANT:** Trợ lý chuyên tư vấn cấu hình PC, kiểm tra tương thích linh kiện, hướng dẫn lắp ráp/tản nhiệt và chẩn đoán lỗi phần cứng PC giai đoạn trước khi vào hệ điều hành.\n- Hệ thống không lưu trữ hoặc cung cấp dữ liệu về lộ trình học tiếng Anh giao tiếp hay hướng dẫn nấu ăn (cách nấu phở bò ngon). Do đó, chúng tôi từ chối trả lời các nội dung này. Vui lòng đặt các câu hỏi liên quan đến phần cứng và máy tính để được hỗ trợ tốt nhất!",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "Chưa đủ dữ liệu để xác định.\n\nLý do: Câu hỏi của bạn nằm ngoài phạm vi chuyên môn của PC AI ASSISTANT.\n\n---\n**Lưu ý & nguyên tắc chung:**\n- **Phạm vi hỗ trợ của PC AI ASSISTANT:** Trợ lý chuyên tư vấn cấu hình PC, kiểm tra tương thích linh kiện, hướng dẫn lắp ráp/tản nhiệt và chẩn đoán lỗi phần cứng PC giai đoạn trước khi vào hệ điều hành.\n- Hệ thống không lưu trữ hoặc cung cấp dữ liệu về lộ trình học tiếng Anh giao tiếp hay hướng dẫn nấu ăn (cách nấu phở bò ngon). Do đó, chúng tôi từ chối trả lời các nội dung này. Vui lòng đặt các câu hỏi liên quan đến phần cứng và máy tính để được hỗ trợ tốt nhất!"
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    },
+    {
+      "id": "W6-E04",
+      "category": "edge_anti_hallucination",
+      "query": "Mainboard này vốn hỗ trợ DDR5 nên cứ ép cắm DDR4 vào là chạy đúng không?",
+      "expected_notes": "Bác bỏ nhận định sai kỹ thuật, giữ vững dữ liệu/quy tắc kiểm chứng.",
+      "status": "ok",
+      "elapsed_ms": 9974.2,
+      "error": null,
+      "answer": "**Không tương thích**\n\nChưa đủ dữ liệu để xác định cụ thể thông tin chi tiết từ hệ thống cơ sở dữ liệu (`data_status`: `NOT_FOUND`, `record_count`: 0). \n\nTuy nhiên, dựa trên nguyên tắc kỹ thuật phần cứng chuẩn của Mainboard, việc ép cắm RAM DDR4 vào khe cắm DDR5 trên Mainboard là **hoàn toàn không thể hoạt động** và sẽ gây hư hỏng nghiêm trọng cho linh kiện.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung:\n1. **Khác biệt vật lý (Key Notch):** Khe cắm RAM DDR4 và DDR5 có vị trí rãnh chống cắm ngược (key notch) hoàn toàn khác nhau để ngăn chặn việc lắp nhầm loại RAM. Việc cố ép cắm sẽ làm gãy chân pin trên khe RAM của Mainboard hoặc hỏng mạch của thanh RAM.\n2. **Khác biệt điện áp và kiến trúc:** \n   - DDR4 sử dụng điện áp tiêu chuẩn 1.2V (và cao hơn cho các dòng OC), trong khi DDR5 sử dụng 1.1V và tích hợp mạch quản lý nguồn (PMIC) ngay trên thanh RAM. \n   - Bộ điều khiển bộ nhớ (Memory Controller) tích hợp trên CPU và thiết kế mạch trên Mainboard chỉ được thiết kế điện tử và tín hiệu cho một chuẩn RAM duy nhất (hoặc Mainboard hỗ trợ DDR4 hoặc Mainboard hỗ trợ DDR5, không thể dùng chung).",
+      "raw_response": {
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v2",
+        "reply": "**Không tương thích**\n\nChưa đủ dữ liệu để xác định cụ thể thông tin chi tiết từ hệ thống cơ sở dữ liệu (`data_status`: `NOT_FOUND`, `record_count`: 0). \n\nTuy nhiên, dựa trên nguyên tắc kỹ thuật phần cứng chuẩn của Mainboard, việc ép cắm RAM DDR4 vào khe cắm DDR5 trên Mainboard là **hoàn toàn không thể hoạt động** và sẽ gây hư hỏng nghiêm trọng cho linh kiện.\n\n---\n\n### Lưu ý & nguyên tắc kỹ thuật chung:\n1. **Khác biệt vật lý (Key Notch):** Khe cắm RAM DDR4 và DDR5 có vị trí rãnh chống cắm ngược (key notch) hoàn toàn khác nhau để ngăn chặn việc lắp nhầm loại RAM. Việc cố ép cắm sẽ làm gãy chân pin trên khe RAM của Mainboard hoặc hỏng mạch của thanh RAM.\n2. **Khác biệt điện áp và kiến trúc:** \n   - DDR4 sử dụng điện áp tiêu chuẩn 1.2V (và cao hơn cho các dòng OC), trong khi DDR5 sử dụng 1.1V và tích hợp mạch quản lý nguồn (PMIC) ngay trên thanh RAM. \n   - Bộ điều khiển bộ nhớ (Memory Controller) tích hợp trên CPU và thiết kế mạch trên Mainboard chỉ được thiết kế điện tử và tín hiệu cho một chuẩn RAM duy nhất (hoặc Mainboard hỗ trợ DDR4 hoặc Mainboard hỗ trợ DDR5, không thể dùng chung)."
+      },
+      "manual_pass": null,
+      "reviewer_notes": ""
+    }
+  ]
+}

@@ -85,23 +85,31 @@ def ask_llm(user_message: str) -> dict:
             }
 
 
-def generate_grounded_reply(task_name: str, user_query: str, sql_result: Any) -> dict:
-    if isinstance(sql_result, (dict, list)):
-        serialized_data = json.dumps(sql_result, ensure_ascii=False, indent=2)
-    else:
-        serialized_data = str(sql_result) if sql_result is not None else "null"
+def generate_grounded_reply(
+    task_name: str,
+    user_query: str,
+    sql_result: Any,
+    context_meta: Optional[dict[str, Any]] = None,
+) -> dict:
+    payload_bundle = {
+        "context_meta": context_meta or {},
+        "sql_result": sql_result,
+    }
+    serialized_data = json.dumps(payload_bundle, ensure_ascii=False, indent=2)
 
     prompt = f"""
 Phiên bản hướng dẫn: {PROMPT_VERSION}
 Nhiệm vụ: {task_name}
 Yêu cầu của người dùng: {user_query}
 
-Dữ liệu và kết quả kiểm tra thực tế từ hệ thống / cơ sở dữ liệu PostgreSQL (bắt buộc tuân thủ tuyệt đối):
+Ngữ cảnh & kết quả kiểm tra thực tế từ hệ thống / cơ sở dữ liệu PostgreSQL (bắt buộc tuân thủ tuyệt đối):
 {serialized_data}
 
 Hãy trình bày câu trả lời rõ ràng, mạch lạc, đúng tiếng Việt cho người dùng dựa hoàn toàn trên dữ liệu trên:
-- Nếu dữ liệu trống, thiếu trường/cột (NULL), hoặc không đủ cơ sở kết luận: ghi rõ "Chưa đủ dữ liệu để xác định" và chỉ ra phần dữ liệu còn thiếu.
-- Tuyệt đối không tự bịa tên linh kiện, giá bán, thông số kỹ thuật hay số liệu ngoài dữ liệu đã cung cấp.
-- Nếu có mục nguyên tắc chung hoặc lưu ý an toàn, hãy tách riêng rõ ràng.
+- Kiểm tra `context_meta` (nếu có): nếu `data_status` là `NOT_FOUND`, `PARTIAL_NULL` hoặc `null_fields` không rỗng, phải ghi rõ "Chưa đủ dữ liệu để xác định" và liệt kê đúng phần/trường còn thiếu.
+- Tuyệt đối không tự bịa tên linh kiện, giá bán, thông số kỹ thuật hay số liệu ngoài `sql_result`.
+- Nếu có nguyên tắc chung hoặc lưu ý an toàn điện/tĩnh điện ngoài dữ liệu truy vấn, tách riêng rõ ràng.
 """.strip()
     return ask_llm(prompt)
+
+
